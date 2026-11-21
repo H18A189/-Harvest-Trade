@@ -49,6 +49,21 @@ public final class FoodProvenance extends SavedData {
             return CookingRules.signatureMatches(key,String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem())),canonical(unsigned(stack)),proof.getByteArray("Signature"))?Optional.of(quality):Optional.empty();
         }catch(IllegalArgumentException invalid){return Optional.empty();}
     }
+    public enum Origin { MANUAL, ALLOWED_AUTOMATIC, UNCONFIRMED, INVALID }
+    public record Assessment(Origin origin,Optional<FoodMarket.Quality> quality) {
+        public boolean eligibleForFutureTrade(){return (origin==Origin.MANUAL || origin==Origin.ALLOWED_AUTOMATIC) && quality.isPresent();}
+    }
+    /** External C is a server policy for this item ID, not a claim about a particular machine. */
+    public Assessment assess(ItemStack stack){
+        if(stack.isEmpty() || product(stack).isEmpty())return new Assessment(Origin.UNCONFIRMED,Optional.empty());
+        if(stack.getTag()!=null && stack.getTag().contains(TAG)){
+            var manual=verify(stack);
+            return manual.isPresent()?new Assessment(Origin.MANUAL,manual):new Assessment(Origin.INVALID,Optional.empty());
+        }
+        if(harvesttrade.production.ProductionControl.config.externalAllowed(String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem()))))return new Assessment(Origin.ALLOWED_AUTOMATIC,Optional.of(FoodMarket.Quality.C));
+        return new Assessment(Origin.UNCONFIRMED,Optional.empty());
+    }
+    public Optional<FoodMarket.Quality> tradeQuality(ItemStack stack){var assessment=assess(stack);return assessment.eligibleForFutureTrade()?assessment.quality():Optional.empty();}
     public static String fingerprint(ItemStack stack){
         try{return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest((String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem()))+"\n"+canonical(stack.getTag()==null?new CompoundTag():stack.getTag())).getBytes(StandardCharsets.UTF_8)));}
         catch(NoSuchAlgorithmException failure){throw new IllegalStateException(failure);}

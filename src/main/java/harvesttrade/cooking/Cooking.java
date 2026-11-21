@@ -32,7 +32,7 @@ import net.minecraftforge.registries.*;
 public final class Cooking {
     private static final DeferredRegister<MenuType<?>> MENUS=DeferredRegister.create(ForgeRegistries.MENU_TYPES,"harvesttrade");
     public static final RegistryObject<MenuType<Menu>> MENU=MENUS.register("manual_cooking",()->IForgeMenuType.create(Menu::new));
-    public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(ResourceLocation.tryParse("harvesttrade:cooking"),()->"3","3"::equals,"3"::equals);
+    public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(ResourceLocation.tryParse("harvesttrade:cooking"),()->"4","4"::equals,"4"::equals);
     public record Settings(int hits,int cycleTicks,int greenWidth,int yellowWidth,int maxPortions,int lagAllowanceTicks,int timeoutTicks) {
         public Settings {
             if(hits<1 || hits>16 || cycleTicks<20 || cycleTicks>400 || greenWidth<1 || greenWidth>yellowWidth || yellowWidth>1000 || maxPortions<1 || maxPortions>64 || lagAllowanceTicks<0 || lagAllowanceTicks>2 || timeoutTicks<cycleTicks || timeoutTicks>2400)throw new IllegalArgumentException("Invalid cooking settings");
@@ -165,7 +165,7 @@ public final class Cooking {
         }
         private boolean known(ServerPlayer player,Choice choice){return MentorRules.knows(player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG),String.valueOf(ForgeRegistries.ITEMS.getKey(choice.result().getItem())));}
         private int capacity(ServerPlayer player,Choice candidate){
-            if(candidate==null || !known(player,candidate) || !candidate.equipment().contains(stationId) || candidate.pot() && !heated(level,pos) || player.server.getRecipeManager().byKey(ResourceLocation.tryParse(candidate.id())).orElse(null)!=candidate.source())return 0;
+            if(candidate==null || !known(player,candidate) || !candidate.equipment().contains(stationId) || candidate.pot() && !heated(level,pos) || !harvesttrade.production.ProductionControl.current(player.server.getRecipeManager(),candidate.source()))return 0;
             int[] counts=new int[9];boolean[] occupied=new boolean[9];
             for(int slot=0;slot<9;slot++){var ingredient=candidate.inputs().get(slot);var stack=inputs.getItem(slot);occupied[slot]=!ingredient.isEmpty();if(occupied[slot] && !ingredient.test(stack))return 0;counts[slot]=stack.getCount();}
             return LayoutRules.available(counts,occupied,candidate.result().getCount(),serverLimit(player));

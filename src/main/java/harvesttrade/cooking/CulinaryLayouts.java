@@ -51,7 +51,7 @@ public final class CulinaryLayouts {
     public static List<Cooking.Choice> compile(ServerPlayer player){
         List<Cooking.Choice> choices=new ArrayList<>();
         for(var layout:config.layouts()){
-            var optional=player.server.getRecipeManager().byKey(ResourceLocation.tryParse(layout.recipe()));if(optional.isEmpty())continue;
+            var optional=harvesttrade.production.ProductionControl.source(player.server.getRecipeManager(),ResourceLocation.tryParse(layout.recipe()));if(optional.isEmpty())continue;
             var recipe=optional.get();var result=recipe.getResultItem(player.server.registryAccess());
             if(result.isEmpty() || FoodProvenance.product(result).isEmpty())continue;
             String serializer=String.valueOf(ForgeRegistries.RECIPE_SERIALIZERS.getKey(recipe.getSerializer()));boolean pot=serializer.equals("farmersdelight:cooking");

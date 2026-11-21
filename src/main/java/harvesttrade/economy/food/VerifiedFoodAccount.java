@@ -16,7 +16,7 @@ final class VerifiedFoodAccount implements FoodMarket.Account {
         Map<Integer,Integer> plan=new LinkedHashMap<>();
         for(int slot=0;slot<inventory.items.size() && remaining>0;slot++){
             var stack=inventory.getItem(slot);
-            if(FoodProvenance.product(stack).orElse(null)!=product || proof.verify(stack).orElse(null)!=quality)continue;
+            if(FoodProvenance.product(stack).orElse(null)!=product || proof.tradeQuality(stack).orElse(null)!=quality)continue;
             int take=Math.min(remaining,stack.getCount());plan.put(slot,take);remaining-=take;
         }
         if(remaining>0 || !new TestWalletCurrency().tryCreditMicrocoins(player,payment))return false;

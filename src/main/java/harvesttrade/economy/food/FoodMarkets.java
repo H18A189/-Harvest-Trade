@@ -35,7 +35,7 @@ public final class FoodMarkets extends SavedData {
 
     public FoodMarket.Quote quoteVerified(ServerLevel level, BlockPos desk, net.minecraft.world.item.ItemStack stack, int amount) {
         requireThread(level);
-        var quality=harvesttrade.cooking.FoodProvenance.get(level).verify(stack).orElseThrow(()->new IllegalArgumentException("Unverified food origin"));
+        var quality=harvesttrade.cooking.FoodProvenance.get(level).tradeQuality(stack).orElseThrow(()->new IllegalArgumentException("Unverified food origin"));
         var product=harvesttrade.cooking.FoodProvenance.product(stack).orElseThrow();
         return quote(level,desk,product,quality,amount);
     }

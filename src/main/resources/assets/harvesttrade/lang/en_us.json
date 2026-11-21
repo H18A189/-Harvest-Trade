@@ -118,5 +118,9 @@
   "book.harvesttrade.flavor.mixed_salad": "Crisp vegetables from the garden, fresh and welcome at the village table.",
   "book.harvesttrade.flavor.chicken_sandwich": "A hearty travelling lunch with tender chicken and fresh vegetables.",
   "book.harvesttrade.flavor.beef_stew": "A slowly heated stew for a cool evening after a long working day.",
-  "gui.harvesttrade.concept": "CONCEPT · not a gameplay feature"
+  "gui.harvesttrade.concept": "CONCEPT · not a gameplay feature",
+  "cooking.harvesttrade.origin.0": "Verified manual cooking",
+  "cooking.harvesttrade.origin.1": "Allowed external production: grade C policy",
+  "cooking.harvesttrade.origin.2": "Unconfirmed origin",
+  "cooking.harvesttrade.origin.3": "Invalid provenance data"
 }

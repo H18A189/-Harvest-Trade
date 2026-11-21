@@ -118,5 +118,9 @@
   "book.harvesttrade.flavor.mixed_salad": "Хрустящие овощи с грядки. Свежий салат украшает деревенский стол.",
   "book.harvesttrade.flavor.chicken_sandwich": "Сытный дорожный обед с нежной курицей и свежими овощами.",
   "book.harvesttrade.flavor.beef_stew": "Медленно прогретое рагу для прохладного вечера после трудового дня.",
-  "gui.harvesttrade.concept": "КОНЦЕПТ · не игровая функция"
+  "gui.harvesttrade.concept": "КОНЦЕПТ · не игровая функция",
+  "cooking.harvesttrade.origin.0": "Подтверждено ручное приготовление",
+  "cooking.harvesttrade.origin.1": "Разрешённое внешнее производство: политика C",
+  "cooking.harvesttrade.origin.2": "Происхождение не подтверждено",
+  "cooking.harvesttrade.origin.3": "Недействительные данные происхождения"
 }

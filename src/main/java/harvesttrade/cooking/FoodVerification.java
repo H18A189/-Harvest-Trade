@@ -15,9 +15,9 @@ public final class FoodVerification {
         static void write(Inspect packet,FriendlyByteBuf buf){buf.writeInt(packet.container);buf.writeInt(packet.slot);}
         static Inspect read(FriendlyByteBuf buf){return new Inspect(buf.readInt(),buf.readInt());}
     }
-    public record Verdict(String fingerprint,int quality){
-        static void write(Verdict packet,FriendlyByteBuf buf){buf.writeUtf(packet.fingerprint,64);buf.writeInt(packet.quality);}
-        static Verdict read(FriendlyByteBuf buf){return new Verdict(buf.readUtf(64),buf.readInt());}
+    public record Verdict(String fingerprint,int quality,int origin){
+        static void write(Verdict packet,FriendlyByteBuf buf){buf.writeUtf(packet.fingerprint,64);buf.writeInt(packet.quality);buf.writeInt(packet.origin);}
+        static Verdict read(FriendlyByteBuf buf){return new Verdict(buf.readUtf(64),buf.readInt(),buf.readInt());}
     }
     public static final class Verified extends Event {
         public final Verdict verdict;
@@ -31,8 +31,8 @@ public final class FoodVerification {
                 if(packet.container!=menu.containerId || packet.slot<0 || packet.slot>=menu.slots.size() || !menu.stillValid(player))return;
                 long now=player.serverLevel().getGameTime();if(lastInspection.getOrDefault(player,Long.MIN_VALUE)==now)return;lastInspection.put(player,now);
                 var stack=menu.getSlot(packet.slot).getItem();if(stack.isEmpty())return;
-                int quality=FoodProvenance.get(player.serverLevel()).verify(stack).map(Enum::ordinal).orElse(-1);
-                channel.send(PacketDistributor.PLAYER.with(()->player),new Verdict(FoodProvenance.fingerprint(stack),quality));
+                var assessment=FoodProvenance.get(player.serverLevel()).assess(stack);int quality=assessment.quality().map(Enum::ordinal).orElse(-1);
+                channel.send(PacketDistributor.PLAYER.with(()->player),new Verdict(FoodProvenance.fingerprint(stack),quality,assessment.origin().ordinal()));
             });ctx.setPacketHandled(true);
         },Optional.of(NetworkDirection.PLAY_TO_SERVER));
         channel.registerMessage(2,Verdict.class,Verdict::write,Verdict::read,(packet,context)->{

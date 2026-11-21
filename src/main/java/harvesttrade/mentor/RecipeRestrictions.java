@@ -38,6 +38,7 @@ public final class RecipeRestrictions {
                     if(!Files.exists(file)) Files.writeString(file,gson.toJson(new Config(true,List.of("minecraft:bowl","farmersdelight:cutting_board","farmersdelight:skillet","farmersdelight:cooking_pot","farmersdelight:stove","brewinandchewin:keg"),List.of(),List.of("minecraft:bowl","fruitsdelight:durian_lower_to_bowl","fruitsdelight:durian_upper_to_bowl"))));
                     Config config=gson.fromJson(Files.readString(file),Config.class);
                     Objects.requireNonNull(config.restrictedItems());Objects.requireNonNull(config.preserveRecipeIds());Objects.requireNonNull(config.disableRecipeIds());
+                    harvesttrade.production.ProductionControl.capture(manager,registries);
                     List<Recipe<?>> kept=new ArrayList<>();List<String> removed=new ArrayList<>(),review=new ArrayList<>();
                     for(Recipe<?> recipe:manager.getRecipes()) {
                         String id=recipe.getId().toString();String serializer=String.valueOf(ForgeRegistries.RECIPE_SERIALIZERS.getKey(recipe.getSerializer()));
@@ -54,6 +55,7 @@ public final class RecipeRestrictions {
                         else {kept.add(recipe);if(!Collections.disjoint(config.restrictedItems(),results) && !serializer.equals("create:emptying"))review.add(id+": retained; transformation/unknown serializer requires review");}
                     }
                     manager.replaceRecipes(kept);
+                    harvesttrade.production.ProductionControl.filter(manager,registries,"resource-reload");
                     var report=new LinkedHashMap<String,Object>();report.put("removed",removed);report.put("requires_review",review);report.put("remaining",kept.size());
                     Files.writeString(FMLPaths.GAMEDIR.get().resolve("harvesttrade-supply-restrictions-report.json"),gson.toJson(report));
                     com.mojang.logging.LogUtils.getLogger().info("SUPPLY_RESTRICTIONS removed {} recipes, review {}",removed.size(),review.size());

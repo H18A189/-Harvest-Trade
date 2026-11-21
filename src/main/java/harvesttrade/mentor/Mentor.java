@@ -116,7 +116,7 @@ public final class Mentor {
             var key=ResourceLocation.tryParse(id);
             if(!ForgeRegistries.ITEMS.containsKey(key)) return false;
             var item=ForgeRegistries.ITEMS.getValue(key);
-            return player.server.getRecipeManager().getRecipes().stream().anyMatch(recipe -> {
+            return harvesttrade.production.ProductionControl.sourceRecipes(player.server.getRecipeManager()).stream().anyMatch(recipe -> {
                 try { return recipe.getResultItem(player.server.registryAccess()).is(item); }
                 catch (RuntimeException unsupported) { return false; }
             });
