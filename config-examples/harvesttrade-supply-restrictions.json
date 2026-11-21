@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "restrictedItems": [
+    "minecraft:bowl",
+    "farmersdelight:cutting_board",
+    "farmersdelight:skillet",
+    "farmersdelight:cooking_pot",
+    "farmersdelight:stove",
+    "brewinandchewin:keg"
+  ],
+  "preserveRecipeIds": [],
+  "disableRecipeIds": [
+    "minecraft:bowl",
+    "fruitsdelight:durian_lower_to_bowl",
+    "fruitsdelight:durian_upper_to_bowl"
+  ]
+}

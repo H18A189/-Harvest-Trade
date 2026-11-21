@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "items": {
+    "farmersdelight:minced_beef": "SEMI_FINISHED",
+    "farmersdelight:skillet": "PURCHASED_SUPPLY",
+    "farmersdelight:cutting_board": "PURCHASED_SUPPLY",
+    "minecraft:wheat": "AGRICULTURAL_RAW",
+    "minecraft:bowl": "PURCHASED_SUPPLY",
+    "farmersdelight:cooking_pot": "PURCHASED_SUPPLY",
+    "minecraft:potato": "AGRICULTURAL_RAW",
+    "minecraft:bread": "BASIC_INGREDIENT",
+    "farmersdelight:wheat_dough": "SEMI_FINISHED",
+    "farmersdelight:fried_egg": "BASIC_INGREDIENT",
+    "minecraft:beef": "AGRICULTURAL_RAW",
+    "farmersdelight:egg_sandwich": "AUTOMATABLE_FOOD",
+    "minecraft:carrot": "AGRICULTURAL_RAW",
+    "farmersdelight:mixed_salad": "MANUAL_FOOD",
+    "farmersdelight:stove": "PURCHASED_SUPPLY",
+    "farmersdelight:beef_stew": "MANUAL_FOOD",
+    "create:wheat_flour": "BASIC_INGREDIENT",
+    "brewinandchewin:keg": "PURCHASED_SUPPLY",
+    "create:dough": "SEMI_FINISHED",
+    "farmersdelight:chicken_sandwich": "MANUAL_FOOD"
+  },
+  "restrictedIntermediates": [
+    "create_central_kitchen:incomplete_chicken_sandwich"
+  ],
+  "restrictedFluids": [],
+  "preserveRecipeIds": [],
+  "disableRecipeIds": []
+}

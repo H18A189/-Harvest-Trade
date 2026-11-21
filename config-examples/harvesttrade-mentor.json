@@ -1,0 +1,143 @@
+[
+  {
+    "id": "egg",
+    "title": "offer.harvesttrade.egg",
+    "description": "offer.harvesttrade.starter",
+    "recipes": [
+      "farmersdelight:egg_sandwich"
+    ],
+    "microcoins": 0,
+    "icon": "farmersdelight:egg_sandwich",
+    "tab": "recipes",
+    "quantity": 1
+  },
+  {
+    "id": "salad",
+    "title": "offer.harvesttrade.salad",
+    "description": "offer.harvesttrade.starter",
+    "recipes": [
+      "farmersdelight:mixed_salad"
+    ],
+    "microcoins": 0,
+    "icon": "farmersdelight:mixed_salad",
+    "tab": "recipes",
+    "quantity": 1
+  },
+  {
+    "id": "chicken",
+    "title": "offer.harvesttrade.chicken",
+    "description": "offer.harvesttrade.single",
+    "recipes": [
+      "farmersdelight:chicken_sandwich"
+    ],
+    "microcoins": 700000,
+    "icon": "farmersdelight:chicken_sandwich",
+    "tab": "recipes",
+    "quantity": 1
+  },
+  {
+    "id": "beef",
+    "title": "offer.harvesttrade.beef",
+    "description": "offer.harvesttrade.single",
+    "recipes": [
+      "farmersdelight:beef_stew"
+    ],
+    "microcoins": 1200000,
+    "icon": "farmersdelight:beef_stew",
+    "tab": "recipes",
+    "quantity": 1
+  },
+  {
+    "id": "beginner",
+    "title": "offer.harvesttrade.beginner",
+    "description": "offer.harvesttrade.bundle",
+    "recipes": [
+      "farmersdelight:chicken_sandwich",
+      "farmersdelight:beef_stew"
+    ],
+    "microcoins": 1710000,
+    "icon": "minecraft:book",
+    "tab": "recipes",
+    "quantity": 1
+  },
+  {
+    "id": "bowls",
+    "title": "item.minecraft.bowl",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 10000,
+    "icon": "minecraft:bowl",
+    "tab": "supplies",
+    "quantity": 16
+  },
+  {
+    "id": "bowls64",
+    "title": "item.minecraft.bowl",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 40000,
+    "icon": "minecraft:bowl",
+    "tab": "supplies",
+    "quantity": 64
+  },
+  {
+    "id": "bowls32",
+    "title": "item.minecraft.bowl",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 20000,
+    "icon": "minecraft:bowl",
+    "tab": "supplies",
+    "quantity": 32
+  },
+  {
+    "id": "board",
+    "title": "block.farmersdelight.cutting_board",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 200000,
+    "icon": "farmersdelight:cutting_board",
+    "tab": "supplies",
+    "quantity": 1
+  },
+  {
+    "id": "skillet",
+    "title": "block.farmersdelight.skillet",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 350000,
+    "icon": "farmersdelight:skillet",
+    "tab": "supplies",
+    "quantity": 1
+  },
+  {
+    "id": "pot",
+    "title": "block.farmersdelight.cooking_pot",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 800000,
+    "icon": "farmersdelight:cooking_pot",
+    "tab": "supplies",
+    "quantity": 1
+  },
+  {
+    "id": "stove",
+    "title": "block.farmersdelight.stove",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 1000000,
+    "icon": "farmersdelight:stove",
+    "tab": "supplies",
+    "quantity": 1
+  },
+  {
+    "id": "keg",
+    "title": "block.brewinandchewin.keg",
+    "description": "offer.harvesttrade.p3",
+    "recipes": [],
+    "microcoins": 1500000,
+    "icon": "brewinandchewin:keg",
+    "tab": "supplies",
+    "quantity": 1
+  }
+]

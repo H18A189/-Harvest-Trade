@@ -1,0 +1,45 @@
+{
+  "ranks": [
+    {
+      "xp": 0,
+      "portions": 4
+    },
+    {
+      "xp": 80,
+      "portions": 8
+    },
+    {
+      "xp": 250,
+      "portions": 16
+    },
+    {
+      "xp": 600,
+      "portions": 24
+    },
+    {
+      "xp": 1100,
+      "portions": 32
+    },
+    {
+      "xp": 2000,
+      "portions": 48
+    },
+    {
+      "xp": 3500,
+      "portions": 64
+    }
+  ],
+  "difficulty": {
+    "farmersdelight:chicken_sandwich": 1.5,
+    "farmersdelight:egg_sandwich": 1.0,
+    "farmersdelight:beef_stew": 2.0,
+    "farmersdelight:mixed_salad": 1.0
+  },
+  "qualityXp": {
+    "D": 0.5,
+    "B": 1.0,
+    "C": 0.75,
+    "A": 1.25,
+    "S": 1.5
+  }
+}

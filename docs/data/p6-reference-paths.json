@@ -1,0 +1,349 @@
+{
+  "source": "previous existing runtime export, targeted subset only; not a new export",
+  "fluidFormsFound": [],
+  "recipes": [
+    {
+      "id": "sliceanddice:cooking/farmersdelight/cooking/beef_stew_0",
+      "serializer": "create:mixing",
+      "result": {
+        "id": "farmersdelight:beef_stew",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": null,
+      "requiresReview": true
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "serializer": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "farmersdelight:mixed_salad",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "tag": "forge:salad_ingredients"
+          },
+          {
+            "tag": "forge:crops/tomato"
+          },
+          {
+            "tag": "forge:crops/beetroot"
+          },
+          {
+            "item": "minecraft:bowl"
+          }
+        ],
+        "result": {
+          "item": "farmersdelight:mixed_salad"
+        }
+      },
+      "requiresReview": false
+    },
+    {
+      "id": "mynethersdelight:crafting/hotdog_with_mixed_salad",
+      "serializer": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "mynethersdelight:hotdog_with_mixed_salad",
+        "count": 2,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "item": "farmersdelight:mixed_salad"
+          },
+          {
+            "item": "mynethersdelight:hotdog"
+          },
+          {
+            "item": "mynethersdelight:hotdog"
+          }
+        ],
+        "result": {
+          "count": 2,
+          "item": "mynethersdelight:hotdog_with_mixed_salad"
+        }
+      },
+      "requiresReview": false
+    },
+    {
+      "id": "farmersdelight:chicken_sandwich",
+      "serializer": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "farmersdelight:chicken_sandwich",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "tag": "forge:bread"
+          },
+          {
+            "tag": "forge:cooked_chicken"
+          },
+          {
+            "tag": "forge:salad_ingredients"
+          },
+          {
+            "tag": "forge:crops/carrot"
+          }
+        ],
+        "result": {
+          "item": "farmersdelight:chicken_sandwich"
+        }
+      },
+      "requiresReview": false
+    },
+    {
+      "id": "create_central_kitchen:sequenced_assembly/egg_sandwich",
+      "serializer": "create:sequenced_assembly",
+      "result": {
+        "id": "farmersdelight:egg_sandwich",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "create:sequenced_assembly",
+        "ingredient": {
+          "tag": "forge:bread"
+        },
+        "loops": 2,
+        "results": [
+          {
+            "item": "farmersdelight:egg_sandwich"
+          }
+        ],
+        "sequence": [
+          {
+            "type": "create:deploying",
+            "ingredients": [
+              {
+                "item": "create_central_kitchen:incomplete_egg_sandwich"
+              },
+              {
+                "tag": "forge:cooked_eggs"
+              }
+            ],
+            "results": [
+              {
+                "item": "create_central_kitchen:incomplete_egg_sandwich"
+              }
+            ]
+          }
+        ],
+        "transitionalItem": {
+          "item": "create_central_kitchen:incomplete_egg_sandwich"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "id": "farmersdelight:egg_sandwich",
+      "serializer": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "farmersdelight:egg_sandwich",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "tag": "forge:bread"
+          },
+          {
+            "tag": "forge:cooked_eggs"
+          },
+          {
+            "tag": "forge:cooked_eggs"
+          }
+        ],
+        "result": {
+          "item": "farmersdelight:egg_sandwich"
+        }
+      },
+      "requiresReview": false
+    },
+    {
+      "id": "create_central_kitchen:sequenced_assembly/chicken_sandwich",
+      "serializer": "create:sequenced_assembly",
+      "result": {
+        "id": "farmersdelight:chicken_sandwich",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "create:sequenced_assembly",
+        "ingredient": {
+          "tag": "forge:bread"
+        },
+        "loops": 1,
+        "results": [
+          {
+            "item": "farmersdelight:chicken_sandwich"
+          }
+        ],
+        "sequence": [
+          {
+            "type": "create:deploying",
+            "ingredients": [
+              {
+                "item": "create_central_kitchen:incomplete_chicken_sandwich"
+              },
+              {
+                "tag": "forge:cooked_chicken"
+              }
+            ],
+            "results": [
+              {
+                "item": "create_central_kitchen:incomplete_chicken_sandwich"
+              }
+            ]
+          },
+          {
+            "type": "create:deploying",
+            "ingredients": [
+              {
+                "item": "create_central_kitchen:incomplete_chicken_sandwich"
+              },
+              {
+                "tag": "forge:salad_ingredients"
+              }
+            ],
+            "results": [
+              {
+                "item": "create_central_kitchen:incomplete_chicken_sandwich"
+              }
+            ]
+          },
+          {
+            "type": "create:deploying",
+            "ingredients": [
+              {
+                "item": "create_central_kitchen:incomplete_chicken_sandwich"
+              },
+              {
+                "item": "minecraft:carrot"
+              }
+            ],
+            "results": [
+              {
+                "item": "create_central_kitchen:incomplete_chicken_sandwich"
+              }
+            ]
+          }
+        ],
+        "transitionalItem": {
+          "item": "create_central_kitchen:incomplete_chicken_sandwich"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "id": "farmersdelight:cooking/beef_stew",
+      "serializer": "farmersdelight:cooking",
+      "result": {
+        "id": "farmersdelight:beef_stew",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "farmersdelight:cooking",
+        "cookingtime": 200,
+        "experience": 1.0,
+        "ingredients": [
+          {
+            "tag": "forge:raw_beef"
+          },
+          {
+            "tag": "forge:crops/carrot"
+          },
+          {
+            "tag": "forge:crops/potato"
+          }
+        ],
+        "recipe_book_tab": "meals",
+        "result": {
+          "item": "farmersdelight:beef_stew"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "id": "farmerscroptopia:farmersdelight/beef_stew",
+      "serializer": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "farmersdelight:beef_stew",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "croptopia:cooking_pot"
+          },
+          {
+            "item": "minecraft:bowl"
+          },
+          {
+            "tag": "forge:raw_beef"
+          },
+          {
+            "item": "minecraft:carrot"
+          },
+          {
+            "item": "minecraft:potato"
+          }
+        ],
+        "category": "meals",
+        "result": {
+          "item": "farmersdelight:beef_stew"
+        }
+      },
+      "requiresReview": false
+    },
+    {
+      "id": "veggiesdelight:compat/farmersdelight/mixed_salad",
+      "serializer": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "farmersdelight:mixed_salad",
+        "count": 1,
+        "empty": false
+      },
+      "resourceJson": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [
+          {
+            "tag": "forge:crops/cabbage"
+          },
+          {
+            "item": "farmersdelight:tomato"
+          },
+          {
+            "item": "veggiesdelight:cauliflower_floret"
+          },
+          {
+            "item": "minecraft:bowl"
+          }
+        ],
+        "result": {
+          "item": "farmersdelight:mixed_salad"
+        }
+      },
+      "requiresReview": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "hits": 4,
+  "cycleTicks": 40,
+  "greenWidth": 160,
+  "yellowWidth": 500,
+  "maxPortions": 64,
+  "lagAllowanceTicks": 1,
+  "timeoutTicks": 200,
+  "schema": 2
+}
