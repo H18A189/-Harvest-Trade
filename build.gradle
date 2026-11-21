@@ -1,0 +1,107 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    def metadata = [
+        minecraft_version_range: minecraft_version_range,
+        forge_version_range: forge_version_range,
+        loader_version_range: loader_version_range,
+        mod_id: mod_id,
+        mod_name: mod_name,
+        mod_version: mod_version,
+        mod_license: mod_license,
+    ]
+    inputs.properties metadata
+    filteringCharset = 'UTF-8'
+    filesMatching('META-INF/mods.toml') {
+        expand metadata
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar', Jar).configure {
+    finalizedBy 'reobfJar'
+}
+
+tasks.register('verifyMarketMath', JavaExec) {
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'harvesttrade.economy.MarketMathTest'
+}
+
+tasks.named('check').configure {
+    dependsOn tasks.named('verifyMarketMath')
+}
+tasks.register('verifyFoodMarket', JavaExec) {
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'harvesttrade.economy.food.FoodMarketTest'
+}
+tasks.named('check').configure { dependsOn tasks.named('verifyFoodMarket') }
+
+tasks.register('verifyMentor', JavaExec) {
+ dependsOn tasks.named('testClasses')
+ classpath = sourceSets.test.runtimeClasspath
+ mainClass = 'harvesttrade.mentor.MentorRulesTest'
+}
+tasks.named('check').configure { dependsOn tasks.named('verifyMentor') }
+
+tasks.register('verifySupplies', JavaExec) {
+ dependsOn tasks.named('testClasses')
+ classpath = sourceSets.test.runtimeClasspath
+ mainClass = 'harvesttrade.mentor.P3Test'
+}
+tasks.named('check').configure { dependsOn tasks.named('verifySupplies') }
+
+tasks.register('verifyCooking', JavaExec) {
+ dependsOn tasks.named('testClasses')
+ classpath = sourceSets.test.runtimeClasspath
+ mainClass = 'harvesttrade.cooking.CookingMathTest'
+}
+tasks.named('check').configure { dependsOn tasks.named('verifyCooking') }
+
+tasks.register('verifyChef', JavaExec) {
+ dependsOn tasks.named('testClasses')
+ classpath = sourceSets.test.runtimeClasspath
+ mainClass = 'harvesttrade.cooking.ChefRulesTest'
+}
+tasks.named('check').configure { dependsOn tasks.named('verifyChef') }
+
+tasks.register('verifyLayouts', JavaExec) { dependsOn tasks.named('testClasses'); classpath = sourceSets.test.runtimeClasspath; mainClass = 'harvesttrade.cooking.LayoutRulesTest' }
+tasks.named('check').configure { dependsOn tasks.named('verifyLayouts') }

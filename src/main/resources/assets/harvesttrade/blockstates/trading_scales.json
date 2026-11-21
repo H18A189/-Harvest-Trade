@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "harvesttrade:block/trading_scales" },
+    "facing=east": { "model": "harvesttrade:block/trading_scales", "y": 90 },
+    "facing=south": { "model": "harvesttrade:block/trading_scales", "y": 180 },
+    "facing=west": { "model": "harvesttrade:block/trading_scales", "y": 270 }
+  }
+}

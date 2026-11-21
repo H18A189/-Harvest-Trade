@@ -1,0 +1,290 @@
+{
+  "status": "design_and_reference_model_only_not_game_config",
+  "currency": {
+    "microcoins_per_coin": 10000,
+    "rounding": "nearest half up per sold unit; never round each batch to whole coins",
+    "migration": "preserve old ledger exactly; inspect real implementation first; raw 1/12 approximate at this scale, separate later decision"
+  },
+  "market": {
+    "target_food_portions": 256,
+    "target_one_dish": 128,
+    "daily_consumption": 64,
+    "initial_budget_coins": 140,
+    "daily_budget_replenishment_coins": 80,
+    "per_unit_curve": [
+      [
+        0,
+        1.1
+      ],
+      [
+        32,
+        1.0
+      ],
+      [
+        64,
+        0.9
+      ],
+      [
+        96,
+        0.8
+      ],
+      [
+        128,
+        0.7
+      ],
+      [
+        192,
+        0.35
+      ],
+      [
+        256,
+        0
+      ]
+    ],
+    "shared_budget_cap_coins": 140,
+    "hard_stock_cap_total": 256,
+    "scope": "one natural village shared by all buyers and players; food stock and budget separate from current raw market",
+    "consumption_policy_candidate": "64 units per elapsed 24000 server world gameTime ticks, proportional largest remainder by stable product id; no bonus for sleep/time set; offline wall time not counted; cap stock and money",
+    "transaction": "server-side atomic quote revalidation stock/budget/inventory; no partial payment; partial accepted quantities clearly shown and confirmed; preserve existing 1/16/64 UX; no D20 in this phase"
+  },
+  "quality": {
+    "S": 1.4,
+    "A": 1.2,
+    "B": 1.0,
+    "C": 0.8,
+    "D": 0.6
+  },
+  "food": [
+    {
+      "item_id": "farmersdelight:egg_sandwich",
+      "base_price_microcoins": 10000,
+      "book_price_coins": 0,
+      "portion_units_per_item": 1,
+      "max_stack": 64,
+      "recipe_ids_observed": [
+        "create_central_kitchen:sequenced_assembly/egg_sandwich",
+        "farmersdelight:egg_sandwich"
+      ],
+      "machine_recipe_ids_observed": [
+        "create_central_kitchen:sequenced_assembly/egg_sandwich"
+      ],
+      "quality_policy": "manual_A_to_D_and_S; automated_C_only",
+      "trade_requires_verified_provenance": true
+    },
+    {
+      "item_id": "farmersdelight:mixed_salad",
+      "base_price_microcoins": 10000,
+      "book_price_coins": 0,
+      "portion_units_per_item": 1,
+      "max_stack": 16,
+      "recipe_ids_observed": [
+        "farmersdelight:mixed_salad",
+        "veggiesdelight:compat/farmersdelight/mixed_salad"
+      ],
+      "machine_recipe_ids_observed": [],
+      "quality_policy": "manual_only",
+      "trade_requires_verified_provenance": true
+    },
+    {
+      "item_id": "farmersdelight:chicken_sandwich",
+      "base_price_microcoins": 15000,
+      "book_price_coins": 70,
+      "portion_units_per_item": 1,
+      "max_stack": 64,
+      "recipe_ids_observed": [
+        "farmersdelight:chicken_sandwich",
+        "create_central_kitchen:sequenced_assembly/chicken_sandwich"
+      ],
+      "machine_recipe_ids_observed": [
+        "create_central_kitchen:sequenced_assembly/chicken_sandwich"
+      ],
+      "quality_policy": "manual_only",
+      "trade_requires_verified_provenance": true
+    },
+    {
+      "item_id": "farmersdelight:beef_stew",
+      "base_price_microcoins": 18000,
+      "book_price_coins": 120,
+      "portion_units_per_item": 1,
+      "max_stack": 16,
+      "recipe_ids_observed": [
+        "sliceanddice:cooking/farmersdelight/cooking/beef_stew_0",
+        "farmersdelight:cooking/beef_stew",
+        "farmerscroptopia:farmersdelight/beef_stew"
+      ],
+      "machine_recipe_ids_observed": [
+        "sliceanddice:cooking/farmersdelight/cooking/beef_stew_0"
+      ],
+      "quality_policy": "manual_only",
+      "trade_requires_verified_provenance": true
+    }
+  ],
+  "starter_paths": {
+    "egg": "3 wheat -> bread; 2 eggs -> 2 fried eggs in vanilla furnace/campfire; then sandwich",
+    "salad": "whole cabbage + tomato + beetroot + bowl; buy bowls with proceeds from egg sandwich or raw crops; no paid cutting board needed"
+  },
+  "bowls": {
+    "item_id": "minecraft:bowl",
+    "quantity": 16,
+    "price_microcoins": 10000,
+    "disable_creation_recipes_observed": [
+      "minecraft:bowl",
+      "fruitsdelight:durian_lower_to_bowl",
+      "fruitsdelight:durian_upper_to_bowl"
+    ],
+    "other_generic_result_bowl_recipes_require_preserving_container_semantics": [
+      "fruitsdelight:emptying/persimmon_jello_emptying",
+      "fruitsdelight:emptying/lychee_jello_emptying",
+      "fruitsdelight:emptying/apple_jello_emptying",
+      "fruitsdelight:emptying/cranberry_jello_emptying",
+      "create_central_kitchen:emptying/tomato_sauce",
+      "fruitsdelight:emptying/durian_jello_emptying",
+      "fruitsdelight:emptying/hamimelon_jello_emptying",
+      "fruitsdelight:emptying/mangosteen_jello_emptying",
+      "fruitsdelight:emptying/melon_jello_emptying",
+      "fruitsdelight:emptying/pineapple_jello_emptying",
+      "fruitsdelight:emptying/pear_jello_emptying",
+      "fruitsdelight:emptying/orange_jello_emptying",
+      "fruitsdelight:emptying/hawberry_jello_emptying",
+      "fruitsdelight:emptying/mango_jello_emptying",
+      "fruitsdelight:emptying/sweetberry_jello_emptying",
+      "fruitsdelight:emptying/chorus_jello_emptying",
+      "fruitsdelight:emptying/kiwi_jello_emptying",
+      "fruitsdelight:emptying/peach_jello_emptying",
+      "fruitsdelight:emptying/bayberry_jello_emptying",
+      "fruitsdelight:emptying/lemon_jello_emptying",
+      "fruitsdelight:emptying/glowberry_jello_emptying",
+      "fruitsdelight:emptying/fig_jello_emptying",
+      "fruitsdelight:emptying/blueberry_jello_emptying"
+    ],
+    "retain_consumption_and_emptying_returns": true
+  },
+  "equipment_prices_candidate": {
+    "farmersdelight:cutting_board": 20,
+    "farmersdelight:skillet": 35,
+    "farmersdelight:cooking_pot": 80,
+    "farmersdelight:stove": 100,
+    "brewinandchewin:keg": 150,
+    "croptopia:cooking_pot": 80,
+    "croptopia:frying_pan": 35,
+    "croptopia:food_press": 50,
+    "croptopia:mortar_and_pestle": 20
+  },
+  "book": {
+    "type": "physical transferable reusable, permanent player unlock keyed by recipe family/result",
+    "first_paid_coins": 70,
+    "bundle_discount_percent": 10,
+    "implementation_in_pilot": false
+  },
+  "phase": "P1 market math and persistence only. Keep all new trade entries disabled by default until P2 controlled provenance and actual production gating. Use dev fixtures to test sales, not public creative bypasses. P2 cooking/book gating then limited beta.",
+  "checks": {
+    "starter_scenarios": [
+      {
+        "meal": "egg",
+        "quality": "S",
+        "first_book_min_units": 49,
+        "sold_128": 107,
+        "cash_after_containers_128": 139.9707
+      },
+      {
+        "meal": "salad",
+        "quality": "S",
+        "first_book_min_units": 52,
+        "sold_128": 107,
+        "cash_after_containers_128": 131.9707
+      },
+      {
+        "meal": "egg",
+        "quality": "A",
+        "first_book_min_units": 58,
+        "sold_128": 128,
+        "cash_after_containers_128": 138.4832
+      },
+      {
+        "meal": "salad",
+        "quality": "A",
+        "first_book_min_units": 62,
+        "sold_128": 128,
+        "cash_after_containers_128": 130.4832
+      },
+      {
+        "meal": "egg",
+        "quality": "B",
+        "first_book_min_units": 71,
+        "sold_128": 128,
+        "cash_after_containers_128": 115.4016
+      },
+      {
+        "meal": "salad",
+        "quality": "B",
+        "first_book_min_units": 77,
+        "sold_128": 128,
+        "cash_after_containers_128": 107.4016
+      },
+      {
+        "meal": "egg",
+        "quality": "C",
+        "first_book_min_units": 92,
+        "sold_128": 128,
+        "cash_after_containers_128": 92.32
+      },
+      {
+        "meal": "salad",
+        "quality": "C",
+        "first_book_min_units": 103,
+        "sold_128": 128,
+        "cash_after_containers_128": 84.32
+      },
+      {
+        "meal": "egg",
+        "quality": "D",
+        "first_book_min_units": null,
+        "sold_128": 128,
+        "cash_after_containers_128": 69.2416
+      },
+      {
+        "meal": "salad",
+        "quality": "D",
+        "first_book_min_units": null,
+        "sold_128": 128,
+        "cash_after_containers_128": 61.241600000000005
+      }
+    ],
+    "shared_market_scenario": {
+      "sales": [
+        [
+          128,
+          1154016
+        ],
+        [
+          23,
+          245097
+        ]
+      ],
+      "stock": {
+        "egg": 128,
+        "salad": 23
+      },
+      "remaining_budget_microcoins": 887,
+      "next_day_stock": {
+        "egg": 74,
+        "salad": 13
+      },
+      "next_day_budget_microcoins": 800887
+    },
+    "passed": [
+      "5 quality levels batch split invariance",
+      "shared budget across two dishes",
+      "64 proportional daily consumption",
+      "full aggregate stock rejects new dish",
+      "insufficient budget rejects rather than discounts"
+    ]
+  },
+  "limitations": [
+    "No actual game or Java tests executed here",
+    "Trade flags disabled; proposed implementation depends on existing code",
+    "All food categories/ingredient costs from V2 remain provisional; special serializers and feast behavior require adapters",
+    "No proof of complete machine/loot bypass coverage",
+    "No automatic migration of crop prices or Numismatics conversion"
+  ]
+}

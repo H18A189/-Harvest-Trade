@@ -1,0 +1,898 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": true,
+  "textures": {
+    "particle": "#planks",
+    "planks": "harvesttrade:block/trading_scales_planks",
+    "grain": "harvesttrade:block/trading_scales_grain",
+    "case": "harvesttrade:block/trading_scales_case",
+    "brass": "harvesttrade:block/trading_scales_brass",
+    "iron": "harvesttrade:block/trading_scales_iron",
+    "rope": "harvesttrade:block/trading_scales_rope",
+    "cloth": "harvesttrade:block/trading_scales_cloth",
+    "sack": "harvesttrade:block/trading_scales_sack",
+    "wheat": "harvesttrade:block/trading_scales_wheat",
+    "paper": "harvesttrade:block/trading_scales_paper",
+    "glass": "harvesttrade:block/trading_scales_glass",
+    "green": "harvesttrade:block/trading_scales_green"
+  },
+  "elements": [
+    {
+      "name": "Oak counter",
+      "from": [0.65, 6, 1],
+      "to": [15.35, 7.65, 15],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#planks"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Square oak leg",
+      "from": [1.1, 0, 2.0],
+      "to": [2.9000000000000004, 6, 3.8],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Dark protective foot",
+      "from": [1.02, 0, 1.92],
+      "to": [2.98, 0.8, 3.88],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Square oak leg",
+      "from": [1.1, 0, 12.4],
+      "to": [2.9000000000000004, 6, 14.200000000000001],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Dark protective foot",
+      "from": [1.02, 0, 12.32],
+      "to": [2.98, 0.8, 14.280000000000001],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Square oak leg",
+      "from": [13.1, 0, 2.0],
+      "to": [14.9, 6, 3.8],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Dark protective foot",
+      "from": [13.02, 0, 1.92],
+      "to": [14.98, 0.8, 3.88],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Square oak leg",
+      "from": [13.1, 0, 12.4],
+      "to": [14.9, 6, 14.200000000000001],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Dark protective foot",
+      "from": [13.02, 0, 12.32],
+      "to": [14.98, 0.8, 14.280000000000001],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Back stretcher",
+      "from": [2.8, 2.7, 12.9],
+      "to": [13.2, 4.05, 14.0],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Left stretcher",
+      "from": [1.4, 2.7, 3.55],
+      "to": [2.65, 4.05, 12.6],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Right stretcher",
+      "from": [13.35, 2.7, 3.55],
+      "to": [14.6, 4.05, 12.6],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Produce chest",
+      "from": [3.05, 0, 2.05],
+      "to": [10.3, 4.15, 8.6],
+      "faces": {
+        "north": {"texture": "#case", "uv": [0, 0, 16, 16]},
+        "east": {"texture": "#case", "uv": [0, 0, 16, 16]},
+        "south": {"texture": "#case", "uv": [0, 0, 16, 16]},
+        "west": {"texture": "#case", "uv": [0, 0, 16, 16]},
+        "up": {"texture": "#case", "uv": [0, 0, 16, 16]},
+        "down": {"texture": "#case", "uv": [0, 0, 16, 16]}
+      }
+    },
+    {
+      "name": "Chest lid",
+      "from": [2.95, 3.75, 1.92],
+      "to": [10.4, 4.55, 8.73],
+      "faces": {
+        "north": {"texture": "#planks"},
+        "east": {"texture": "#planks"},
+        "south": {"texture": "#planks"},
+        "west": {"texture": "#planks"},
+        "up": {"texture": "#planks"},
+        "down": {"texture": "#planks"}
+      }
+    },
+    {
+      "name": "Riveted chest fitting",
+      "from": [3.25, 1.0, 1.88],
+      "to": [4.05, 4.15, 2.08],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Riveted chest fitting",
+      "from": [9.2, 1.0, 1.88],
+      "to": [10.0, 4.15, 2.08],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Brass latch",
+      "from": [6.1, 2.35, 1.78],
+      "to": [7.08, 3.9, 2.08],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Latch keyhole",
+      "from": [6.43, 2.73, 1.73],
+      "to": [6.76, 3.13, 1.79],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Marked grain sack",
+      "from": [10.65, 0, 2.1],
+      "to": [12.97, 3.0, 5.8],
+      "faces": {
+        "north": {"texture": "#sack", "uv": [0, 0, 16, 16]},
+        "east": {"texture": "#sack", "uv": [0, 0, 16, 16]},
+        "south": {"texture": "#sack", "uv": [0, 0, 16, 16]},
+        "west": {"texture": "#sack", "uv": [0, 0, 16, 16]},
+        "up": {"texture": "#sack", "uv": [0, 0, 16, 16]},
+        "down": {"texture": "#sack", "uv": [0, 0, 16, 16]}
+      }
+    },
+    {
+      "name": "Folded sack rim",
+      "from": [10.6, 2.9, 2.05],
+      "to": [13.02, 3.35, 5.85],
+      "faces": {
+        "north": {"texture": "#paper"},
+        "east": {"texture": "#paper"},
+        "south": {"texture": "#paper"},
+        "west": {"texture": "#paper"},
+        "up": {"texture": "#paper"},
+        "down": {"texture": "#paper"}
+      }
+    },
+    {
+      "name": "Grain above the rim",
+      "from": [10.9, 3.35, 2.35],
+      "to": [12.7, 3.58, 5.52],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Counter runner",
+      "from": [5.7, 7.65, 0.93],
+      "to": [9.3, 7.78, 8.97],
+      "faces": {
+        "north": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "east": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "south": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "west": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "up": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "down": {"texture": "#cloth", "uv": [0, 0, 16, 16]}
+      }
+    },
+    {
+      "name": "Hanging runner",
+      "from": [5.7, 4.95, 0.81],
+      "to": [9.3, 7.78, 1.01],
+      "faces": {
+        "north": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "east": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "south": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "west": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "up": {"texture": "#cloth", "uv": [0, 0, 16, 16]},
+        "down": {"texture": "#cloth", "uv": [0, 0, 16, 16]}
+      }
+    },
+    {
+      "name": "Balance foot",
+      "from": [6.02, 7.78, 4.5],
+      "to": [9.98, 8.27, 7],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Brass plinth",
+      "from": [6.64, 8.27, 4.77],
+      "to": [9.36, 8.96, 6.73],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Balance post",
+      "from": [7.39, 8.96, 5.14],
+      "to": [8.61, 15.6, 6.39],
+      "faces": {
+        "north": {"texture": "#grain"},
+        "east": {"texture": "#grain"},
+        "south": {"texture": "#grain"},
+        "west": {"texture": "#grain"},
+        "up": {"texture": "#grain"},
+        "down": {"texture": "#grain"}
+      }
+    },
+    {
+      "name": "Brass cap",
+      "from": [7.15, 15.3, 4.9],
+      "to": [8.85, 16, 6.63],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Balance beam",
+      "from": [3.4, 14.14, 5.17],
+      "to": [12.6, 15.02, 6.38],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Central pivot",
+      "from": [7.22, 13.82, 4.86],
+      "to": [8.78, 15.12, 6.62],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Pivot pin",
+      "from": [7.7, 14.19, 4.76],
+      "to": [8.3, 14.8, 4.92],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Beam end collar",
+      "from": [3.5300000000000002, 13.93, 4.98],
+      "to": [4.47, 15.16, 6.56],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Sloping pan hanger",
+      "from": [3.77, 10.54, 5.62],
+      "to": [4.03, 14.18, 5.92],
+      "rotation": {"origin": [3.9, 14.18, 5.77], "axis": "z", "angle": -22.5, "rescale": false},
+      "faces": {
+        "north": {"texture": "#rope"},
+        "east": {"texture": "#rope"},
+        "south": {"texture": "#rope"},
+        "west": {"texture": "#rope"},
+        "up": {"texture": "#rope"},
+        "down": {"texture": "#rope"}
+      }
+    },
+    {
+      "name": "Sloping pan hanger",
+      "from": [3.9699999999999998, 10.54, 5.62],
+      "to": [4.2299999999999995, 14.18, 5.92],
+      "rotation": {"origin": [4.1, 14.18, 5.77], "axis": "z", "angle": 22.5, "rescale": false},
+      "faces": {
+        "north": {"texture": "#rope"},
+        "east": {"texture": "#rope"},
+        "south": {"texture": "#rope"},
+        "west": {"texture": "#rope"},
+        "up": {"texture": "#rope"},
+        "down": {"texture": "#rope"}
+      }
+    },
+    {
+      "name": "Front pan hanger",
+      "from": [3.87, 10.55, 5.62],
+      "to": [4.13, 14.18, 5.92],
+      "rotation": {"origin": [4.0, 14.18, 5.77], "axis": "x", "angle": 22.5, "rescale": false},
+      "faces": {
+        "north": {"texture": "#rope"},
+        "east": {"texture": "#rope"},
+        "south": {"texture": "#rope"},
+        "west": {"texture": "#rope"},
+        "up": {"texture": "#rope"},
+        "down": {"texture": "#rope"}
+      }
+    },
+    {
+      "name": "Pan floor",
+      "from": [2.13, 10.3, 4.01],
+      "to": [5.87, 10.83, 7.53],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan front lip",
+      "from": [2.13, 10.74, 4.01],
+      "to": [5.87, 11.12, 4.43],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan back lip",
+      "from": [2.13, 10.74, 7.12],
+      "to": [5.87, 11.12, 7.53],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan left lip",
+      "from": [2.13, 10.74, 4.43],
+      "to": [2.5300000000000002, 11.12, 7.12],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan right lip",
+      "from": [5.47, 10.74, 4.43],
+      "to": [5.87, 11.12, 7.12],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Beam end collar",
+      "from": [11.53, 13.93, 4.98],
+      "to": [12.47, 15.16, 6.56],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Sloping pan hanger",
+      "from": [11.77, 10.54, 5.62],
+      "to": [12.030000000000001, 14.18, 5.92],
+      "rotation": {"origin": [11.9, 14.18, 5.77], "axis": "z", "angle": -22.5, "rescale": false},
+      "faces": {
+        "north": {"texture": "#rope"},
+        "east": {"texture": "#rope"},
+        "south": {"texture": "#rope"},
+        "west": {"texture": "#rope"},
+        "up": {"texture": "#rope"},
+        "down": {"texture": "#rope"}
+      }
+    },
+    {
+      "name": "Sloping pan hanger",
+      "from": [11.969999999999999, 10.54, 5.62],
+      "to": [12.23, 14.18, 5.92],
+      "rotation": {"origin": [12.1, 14.18, 5.77], "axis": "z", "angle": 22.5, "rescale": false},
+      "faces": {
+        "north": {"texture": "#rope"},
+        "east": {"texture": "#rope"},
+        "south": {"texture": "#rope"},
+        "west": {"texture": "#rope"},
+        "up": {"texture": "#rope"},
+        "down": {"texture": "#rope"}
+      }
+    },
+    {
+      "name": "Front pan hanger",
+      "from": [11.87, 10.55, 5.62],
+      "to": [12.13, 14.18, 5.92],
+      "rotation": {"origin": [12.0, 14.18, 5.77], "axis": "x", "angle": 22.5, "rescale": false},
+      "faces": {
+        "north": {"texture": "#rope"},
+        "east": {"texture": "#rope"},
+        "south": {"texture": "#rope"},
+        "west": {"texture": "#rope"},
+        "up": {"texture": "#rope"},
+        "down": {"texture": "#rope"}
+      }
+    },
+    {
+      "name": "Pan floor",
+      "from": [10.129999999999999, 10.3, 4.01],
+      "to": [13.870000000000001, 10.83, 7.53],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan front lip",
+      "from": [10.129999999999999, 10.74, 4.01],
+      "to": [13.870000000000001, 11.12, 4.43],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan back lip",
+      "from": [10.129999999999999, 10.74, 7.12],
+      "to": [13.870000000000001, 11.12, 7.53],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan left lip",
+      "from": [10.129999999999999, 10.74, 4.43],
+      "to": [10.53, 11.12, 7.12],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Pan right lip",
+      "from": [13.47, 10.74, 4.43],
+      "to": [13.870000000000001, 11.12, 7.12],
+      "faces": {
+        "north": {"texture": "#brass"},
+        "east": {"texture": "#brass"},
+        "south": {"texture": "#brass"},
+        "west": {"texture": "#brass"},
+        "up": {"texture": "#brass"},
+        "down": {"texture": "#brass"}
+      }
+    },
+    {
+      "name": "Open paper ledger",
+      "from": [9.7, 7.65, 8.3],
+      "to": [12.07, 7.94, 10.04],
+      "faces": {
+        "north": {"texture": "#paper", "uv": [0, 0, 16, 16]},
+        "east": {"texture": "#paper", "uv": [0, 0, 16, 16]},
+        "south": {"texture": "#paper", "uv": [0, 0, 16, 16]},
+        "west": {"texture": "#paper", "uv": [0, 0, 16, 16]},
+        "up": {"texture": "#paper", "uv": [0, 0, 16, 16]},
+        "down": {"texture": "#paper", "uv": [0, 0, 16, 16]}
+      }
+    },
+    {
+      "name": "Ledger spine",
+      "from": [10.83, 7.92, 8.28],
+      "to": [10.95, 8.03, 10.02],
+      "faces": {
+        "north": {"texture": "#sack"},
+        "east": {"texture": "#sack"},
+        "south": {"texture": "#sack"},
+        "west": {"texture": "#sack"},
+        "up": {"texture": "#sack"},
+        "down": {"texture": "#sack"}
+      }
+    },
+    {
+      "name": "Iron calibration weight",
+      "from": [3.7, 7.65, 2.12],
+      "to": [5.3, 8.3, 3.76],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Weight handle",
+      "from": [4.23, 8.3, 2.55],
+      "to": [4.79, 8.93, 3.36],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Wheat straw",
+      "from": [1.89, 7.65, 9.68],
+      "to": [2.17, 10.34, 9.92],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat ear",
+      "from": [1.74, 10.2, 9.5],
+      "to": [2.33, 10.879999999999999, 10.09],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat straw",
+      "from": [2.55, 7.65, 9.54],
+      "to": [2.83, 10.91, 9.78],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat ear",
+      "from": [2.4, 10.77, 9.36],
+      "to": [2.9899999999999998, 11.45, 9.95],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat straw",
+      "from": [3.17, 7.65, 10.13],
+      "to": [3.45, 10.68, 10.370000000000001],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat ear",
+      "from": [3.02, 10.54, 9.950000000000001],
+      "to": [3.61, 11.219999999999999, 10.540000000000001],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat straw",
+      "from": [2.13, 7.65, 10.49],
+      "to": [2.41, 10.15, 10.73],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat ear",
+      "from": [1.98, 10.01, 10.31],
+      "to": [2.57, 10.690000000000001, 10.9],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat straw",
+      "from": [2.82, 7.65, 11.06],
+      "to": [3.0999999999999996, 10.46, 11.3],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Wheat ear",
+      "from": [2.67, 10.32, 10.88],
+      "to": [3.26, 11.0, 11.47],
+      "faces": {
+        "north": {"texture": "#wheat"},
+        "east": {"texture": "#wheat"},
+        "south": {"texture": "#wheat"},
+        "west": {"texture": "#wheat"},
+        "up": {"texture": "#wheat"},
+        "down": {"texture": "#wheat"}
+      }
+    },
+    {
+      "name": "Green sheaf tie",
+      "from": [1.79, 8.43, 9.42],
+      "to": [3.55, 8.7, 11.4],
+      "faces": {
+        "north": {"texture": "#green"},
+        "east": {"texture": "#green"},
+        "south": {"texture": "#green"},
+        "west": {"texture": "#green"},
+        "up": {"texture": "#green"},
+        "down": {"texture": "#green"}
+      }
+    },
+    {
+      "name": "Lantern base",
+      "from": [12.74, 7.65, 8.8],
+      "to": [14.64, 8, 10.7],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Lantern glass",
+      "from": [12.92, 8, 8.97],
+      "to": [14.47, 9.49, 10.51],
+      "faces": {
+        "north": {"texture": "#glass", "uv": [0, 0, 16, 16]},
+        "east": {"texture": "#glass", "uv": [0, 0, 16, 16]},
+        "south": {"texture": "#glass", "uv": [0, 0, 16, 16]},
+        "west": {"texture": "#glass", "uv": [0, 0, 16, 16]},
+        "up": {"texture": "#glass", "uv": [0, 0, 16, 16]},
+        "down": {"texture": "#glass", "uv": [0, 0, 16, 16]}
+      }
+    },
+    {
+      "name": "Lantern hood",
+      "from": [12.73, 9.48, 8.79],
+      "to": [14.65, 9.81, 10.7],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    },
+    {
+      "name": "Lantern grip",
+      "from": [13.39, 9.81, 9.28],
+      "to": [13.96, 10.22, 10.2],
+      "faces": {
+        "north": {"texture": "#iron"},
+        "east": {"texture": "#iron"},
+        "south": {"texture": "#iron"},
+        "west": {"texture": "#iron"},
+        "up": {"texture": "#iron"},
+        "down": {"texture": "#iron"}
+      }
+    }
+  ]
+}

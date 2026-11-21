@@ -1,0 +1,34 @@
+# Reproducible sources only; release binaries belong in GitHub Releases.
+/.gradle/
+/build/
+/run/
+/logs/
+/reference_mods/
+/verification/
+/.idea/
+/.vscode/
+*.iml
+.classpath
+.project
+.settings/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+*.7z
+*.log
+*.dat
+*.dat_old
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*credentials*
+*secrets*
+*.local.*
+__pycache__/
+# Keep only curated economic design inputs, never raw registry dumps or test installations.
+/economy_analysis/*
+!/economy_analysis/harvest_trade_economy_draft_v3.json
+!/economy_analysis/harvest_trade_pilot_rules.json
+!/economy_analysis/harvest_trade_economy_v3_report.md
