@@ -47,6 +47,9 @@ public final class ProductionControl {
                         else {Object stack=value instanceof ItemStack?value:value.getClass().getMethod("getStack").invoke(value);if(stack instanceof ItemStack item)add(items,item);}
                     }
                 }catch(NoSuchMethodException absent){ }
+                // Create sequenced assembly exposes the complete weighted pool as a public field.
+                try{Object pool=recipe.getClass().getField("resultPool").get(recipe);if(pool instanceof Iterable<?> all)for(Object value:all){Object stack=value.getClass().getMethod("getStack").invoke(value);if(stack instanceof ItemStack item)add(items,item);}}catch(NoSuchFieldException absent){ }
+                try{Object transitional=recipe.getClass().getMethod("getTransitionalItem").invoke(recipe);if(transitional instanceof ItemStack item)add(items,item);}catch(NoSuchMethodException absent){ }
                 if(recipe.isSpecial() && items.isEmpty() && fluids.isEmpty())review.add(recipe.getId()+": dynamic result requires review ("+recipe.getClass().getName()+")");
             }catch(Exception unsupported){review.add(recipe.getId()+": output inspection requires review ("+unsupported.getClass().getSimpleName()+")");}
             if(ProductionRules.blocked(config,recipe.getId().toString(),items,fluids))removed.add(recipe.getId().toString());else kept.add(recipe);
