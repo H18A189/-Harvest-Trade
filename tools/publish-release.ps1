@@ -31,7 +31,7 @@ if($LASTEXITCODE -eq 0){if($remote -notin @("https://github.com/$Repository.git"
 # Push is deliberately fast-forward-only. Existing unrelated histories require review.
 git push --set-upstream origin main
 Assert-Exit 'Push main'
-foreach($version in @('0.2.7-alpha','0.2.8-alpha')){
+foreach($version in @('0.2.7-alpha','0.2.8-alpha','0.2.9-alpha')){
     $tag="v$version"
     git rev-parse --verify $tag | Out-Null
     Assert-Exit "Verify $tag"
@@ -53,6 +53,6 @@ foreach($version in @('0.2.7-alpha','0.2.8-alpha')){
 & $Gh repo edit $Repository --default-branch main --description 'Атмосферный фермерский, кулинарный и экономический мод для Minecraft' --add-topic minecraft --add-topic forge --add-topic farming --add-topic cooking --add-topic economy --add-topic farmers-delight --add-topic create
 Assert-Exit 'Repository presentation'
 & $Gh repo view $Repository --json url,isPrivate,defaultBranchRef
-& $Gh release view v0.2.8-alpha --repo $Repository --json url,tagName,isPrerelease,assets
+& $Gh release view v0.2.9-alpha --repo $Repository --json url,tagName,isPrerelease,assets
 Assert-Exit 'Published release verification'
 Write-Output 'Download release assets into a separate temporary folder and compare SHA-256 before reporting publication complete.'

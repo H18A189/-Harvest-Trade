@@ -6,7 +6,7 @@ A cozy medieval farming, cooking and village economy mod. Grow crops, read cookb
 
 [Русский](README.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Architecture](docs/architecture.md) · [Version recovery](docs/versioning.md)
 
-**Current local version: 0.2.8-alpha / P6. GitHub publication is pending authentication.** Verified starting checkpoint: 0.2.7-alpha. See [P6 verification](docs/p6.md) for actual results and remaining limitations. Download release JARs through the private repository's GitHub Releases tab; publication is reported only after verification.
+**Current local version: 0.2.9-alpha. GitHub publication is pending authentication.** Added Farmer’s Delight Stove mentor workplaces and localized, optional, depth-tested profession labels within 24 blocks. [Isolated full-pack test profile and evidence](docs/manual-testing.md). Legacy mentor desks remain supported, including without Farmer’s Delight. Only the crop stall has natural generation; a mentor house and innkeeper are not implemented. Verified starting checkpoint: 0.2.7-alpha. See [P6 verification](docs/p6.md) for actual results and remaining limitations. Download release JARs through the private repository's GitHub Releases tab; publication is reported only after verification.
 
 ## Requirements and installation
 
