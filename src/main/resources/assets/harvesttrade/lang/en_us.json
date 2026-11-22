@@ -122,5 +122,7 @@
   "cooking.harvesttrade.origin.0": "Verified manual cooking",
   "cooking.harvesttrade.origin.1": "Allowed external production: grade C policy",
   "cooking.harvesttrade.origin.2": "Unconfirmed origin",
-  "cooking.harvesttrade.origin.3": "Invalid provenance data"
+  "cooking.harvesttrade.origin.3": "Invalid provenance data",
+  "label.harvesttrade.crop_buyer": "Crop Buyer",
+  "label.harvesttrade.chef_mentor": "Chef Mentor"
 }

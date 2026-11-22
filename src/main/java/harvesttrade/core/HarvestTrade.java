@@ -21,6 +21,7 @@ public final class HarvestTrade {
         ScalesRegistry.register(context.getModEventBus());
         TradingRegistry.register(context.getModEventBus());
         ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, EconomyConfig.SPEC);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, harvesttrade.config.ClientConfig.SPEC, "harvesttrade-client.toml");
         LOGGER.info("Harvest & Trade initialized ({})", MOD_ID);
     }
 }

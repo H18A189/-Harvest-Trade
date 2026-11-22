@@ -47,7 +47,8 @@ public final class Mentor {
     public static final RegistryObject<Item> DESK_ITEM=ITEMS.register("mentor_desk", () -> new BlockItem(DESK.get(),new Item.Properties()));
     public static final RegistryObject<Item> BOOK=ITEMS.register("cookbook", Cookbook::new);
     public static final RegistryObject<PoiType> POI=POIS.register("mentor", () -> new PoiType(Set.copyOf(DESK.get().getStateDefinition().getPossibleStates()),1,1));
-    public static final RegistryObject<VillagerProfession> JOB=JOBS.register("chef_mentor", () -> new VillagerProfession("chef_mentor", p -> p.is(POI.getKey()), p -> p.is(POI.getKey()), com.google.common.collect.ImmutableSet.of(),com.google.common.collect.ImmutableSet.of(),SoundEvents.VILLAGER_WORK_LIBRARIAN));
+    public static final RegistryObject<PoiType> STOVE_POI=POIS.register("mentor_stove", () -> new PoiType(stoveStates(),1,1));
+    public static final RegistryObject<VillagerProfession> JOB=JOBS.register("chef_mentor", () -> new VillagerProfession("chef_mentor", Mentor::isMentorPoi, Mentor::isMentorPoi, com.google.common.collect.ImmutableSet.of(),com.google.common.collect.ImmutableSet.of(),SoundEvents.VILLAGER_WORK_LIBRARIAN));
     public static final RegistryObject<MenuType<Menu>> MENU=MENUS.register("mentor", () -> IForgeMenuType.create(Menu::new));
     public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(new ResourceLocation("harvesttrade","mentor"), () -> "1", "1"::equals,"1"::equals);
     public record Offer(String id, String title, String description, List<String> recipes, long microcoins, String icon, String tab, int quantity) {
@@ -57,6 +58,13 @@ public final class Mentor {
     }
     public static List<Offer> offers=List.of();
     private static final List<String> STARTERS=List.of("farmersdelight:egg_sandwich","farmersdelight:mixed_salad");
+
+    private static Set<net.minecraft.world.level.block.state.BlockState> stoveStates() {
+        var id=ResourceLocation.tryParse("farmersdelight:stove");
+        return ForgeRegistries.BLOCKS.containsKey(id)?Set.copyOf(ForgeRegistries.BLOCKS.getValue(id).getStateDefinition().getPossibleStates()):Set.of();
+    }
+    public static boolean isMentorPoi(net.minecraft.core.Holder<PoiType> poi){return poi.is(POI.getKey()) || poi.is(STOVE_POI.getKey());}
+    public static boolean isWorkstation(net.minecraft.world.level.block.state.BlockState state){return state.is(DESK.get()) || stoveStates().contains(state);}
 
     public static void register(net.minecraftforge.eventbus.api.IEventBus bus) {
         BLOCKS.register(bus);ITEMS.register(bus);POIS.register(bus);JOBS.register(bus);MENUS.register(bus);
@@ -127,7 +135,7 @@ public final class Mentor {
         if(!villager.isAlive() || villager.isBaby() || villager.isSleeping() || villager.getVillagerData().getProfession()!=JOB.get()
                 || !player.isAlive() || player.isSpectator() || player.level()!=villager.level() || player.distanceToSqr(villager)>64) return false;
         return villager.getBrain().getMemory(MemoryModuleType.JOB_SITE).filter(pos -> pos.dimension().equals(player.level().dimension())
-                && player.serverLevel().hasChunkAt(pos.pos()) && player.serverLevel().getBlockState(pos.pos()).is(DESK.get())).isPresent();
+                && player.serverLevel().hasChunkAt(pos.pos()) && isWorkstation(player.serverLevel().getBlockState(pos.pos()))).isPresent();
     }
 
     @SubscribeEvent public static void interact(PlayerInteractEvent.EntityInteract event) {

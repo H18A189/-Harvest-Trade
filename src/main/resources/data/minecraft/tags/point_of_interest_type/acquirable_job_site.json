@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "harvesttrade:trading_scales",
-    "harvesttrade:mentor"
+    "harvesttrade:mentor",
+    "harvesttrade:mentor_stove"
   ]
 }
