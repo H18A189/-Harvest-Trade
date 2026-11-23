@@ -42,18 +42,17 @@ public final class TradeService {
         int amount = batch.amount();
         long payment = batch.payment();
         if (amount == 0) return new Sale(Result.NO_DEMAND, 0, 0);
-        if (!CURRENCY.tryCredit(player, payment)) return new Sale(Result.PAYMENT_FAILED, 0, 0);
-
-        Inventory inventory = player.getInventory();
+        var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(player);
+        var after=before.stream().map(ItemStack::copy).toList();
         int remaining = amount;
-        for (int slot = 0; slot < inventory.items.size() && remaining > 0; slot++) {
-            ItemStack stack = inventory.getItem(slot);
+        for (int slot = 0; slot < after.size() && remaining > 0; slot++) {
+            ItemStack stack = after.get(slot);
             if (!stack.is(offer.item())) continue;
             int take = Math.min(remaining, stack.getCount());
-            inventory.removeItem(slot, take);
+            stack.shrink(take);
             remaining -= take;
         }
-        inventory.setChanged();
+        if(remaining!=0 || !harvesttrade.trading.PlayerTradeTransaction.commit(player,before,after,()->CURRENCY.tryCredit(player,payment)))return new Sale(Result.PAYMENT_FAILED,0,0);
         data.recordSale(market, offer, amount);
         return new Sale(Result.SOLD, amount, payment);
     }

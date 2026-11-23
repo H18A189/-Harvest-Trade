@@ -18,16 +18,15 @@ final class PlayerFoodFixture implements FoodMarket.Account {
         Item item = ForgeRegistries.ITEMS.getValue(ResourceLocation.tryParse(product.id));
         if (item == null || amount <= 0 || amount > FoodMarket.CAPACITY) return false;
         int count = player.getInventory().items.stream().filter(stack -> stack.is(item)).mapToInt(stack -> stack.getCount()).sum();
-        if (count < amount || !currency.tryCreditMicrocoins(player, payment)) return false;
+        if (count < amount) return false;
+        var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(player);var after=before.stream().map(net.minecraft.world.item.ItemStack::copy).toList();
         int remaining = amount;
         for (int slot = 0; slot < player.getInventory().items.size() && remaining > 0; slot++) {
-            var stack = player.getInventory().getItem(slot);
+            var stack = after.get(slot);
             if (!stack.is(item)) continue;
             int take = Math.min(remaining, stack.getCount());
-            player.getInventory().removeItem(slot, take); remaining -= take;
+            stack.shrink(take); remaining -= take;
         }
-        player.getInventory().setChanged();
-        player.inventoryMenu.broadcastChanges();
-        return true;
+        return remaining==0 && harvesttrade.trading.PlayerTradeTransaction.commit(player,before,after,()->currency.tryCreditMicrocoins(player,payment));
     }
 }

@@ -208,21 +208,20 @@ public final class Mentor {
             super.broadcastChanges();
         }
         void buy(ServerPlayer player,Buy packet){
-            if(!MentorRules.sessionMatches(containerId,token,expected,packet.container(),packet.token(),packet.sequence(),stillValid(player)))return;
+            if(!player.server.isSameThread())throw new IllegalStateException("Purchases require server thread");
+            if(player.containerMenu!=this || player.hasDisconnected() || !MentorRules.sessionMatches(containerId,token,expected,packet.container(),packet.token(),packet.sequence(),stillValid(player)))return;
             if(expected==Integer.MAX_VALUE)return;expected++;
             if(packet.row()<0 || packet.row()>=rows.size()){data.set(5,4);broadcastChanges();return;}
             var row=rows.get(packet.row());
             if(row.microcoins()==0 || !available(player,row)){data.set(5,4);broadcastChanges();return;}
             ItemStack stack=row.tab().equals("recipes")?book(player,row):new ItemStack(ForgeRegistries.ITEMS.getValue(ResourceLocation.tryParse(row.icon())));
             int quantity=row.tab().equals("recipes")?1:row.quantity();
-            var inventory=player.getInventory();
-            int[] counts=new int[inventory.items.size()],limits=new int[counts.length];boolean[] compatible=new boolean[counts.length];
-            for(int slot=0;slot<counts.length;slot++){var current=inventory.getItem(slot);counts[slot]=current.getCount();limits[slot]=current.getMaxStackSize();compatible[slot]=ItemStack.isSameItemSameTags(current,stack);}
-            int[] plan=SupplyMath.plan(counts,compatible,limits,quantity,stack.getMaxStackSize());
-            if(plan==null){data.set(5,3);broadcastChanges();return;}
+            var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(player);
+            var after=harvesttrade.trading.PlayerTradeTransaction.insert(player,before,stack,quantity);
+            if(after==null){data.set(5,3);broadcastChanges();return;}
             harvesttrade.currency.CurrencyAdapter currency = new harvesttrade.currency.TestWalletCurrency();
-            if(!currency.tryDebitMicrocoins(player,row.microcoins())){data.set(5,2);broadcastChanges();return;}
-            for(int slot=0;slot<plan.length;slot++)if(plan[slot]>0){var current=inventory.getItem(slot);if(current.isEmpty()){var added=stack.copy();added.setCount(plan[slot]);inventory.setItem(slot,added);}else current.grow(plan[slot]);}player.getInventory().setChanged();data.set(5,1);player.inventoryMenu.broadcastChanges();broadcastChanges();
+            boolean bought=harvesttrade.trading.PlayerTradeTransaction.commit(player,before,after,()->currency.tryDebitMicrocoins(player,row.microcoins()));
+            data.set(5,bought?1:2);broadcastChanges();
         }
     }
     public static long[] debit(long coins,int fraction,long price){return MentorRules.debit(coins,fraction,price);}

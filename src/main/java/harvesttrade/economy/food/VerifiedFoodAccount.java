@@ -19,7 +19,9 @@ final class VerifiedFoodAccount implements FoodMarket.Account {
             if(FoodProvenance.product(stack).orElse(null)!=product || proof.tradeQuality(stack).orElse(null)!=quality)continue;
             int take=Math.min(remaining,stack.getCount());plan.put(slot,take);remaining-=take;
         }
-        if(remaining>0 || !new TestWalletCurrency().tryCreditMicrocoins(player,payment))return false;
-        plan.forEach(inventory::removeItem);inventory.setChanged();player.inventoryMenu.broadcastChanges();return true;
+        if(remaining>0)return false;
+        var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(player);var after=before.stream().map(net.minecraft.world.item.ItemStack::copy).toList();
+        plan.forEach((slot,count)->after.get(slot).shrink(count));
+        return harvesttrade.trading.PlayerTradeTransaction.commit(player,before,after,()->new TestWalletCurrency().tryCreditMicrocoins(player,payment));
     }
 }
