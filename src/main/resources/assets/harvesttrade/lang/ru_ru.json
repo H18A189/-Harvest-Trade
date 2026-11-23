@@ -124,5 +124,7 @@
   "cooking.harvesttrade.origin.2": "Происхождение не подтверждено",
   "cooking.harvesttrade.origin.3": "Недействительные данные происхождения",
   "label.harvesttrade.crop_buyer": "Скупщик урожая",
-  "label.harvesttrade.chef_mentor": "Повар-наставник"
+  "label.harvesttrade.chef_mentor": "Повар-наставник",
+  "knowledge.harvesttrade.discovered": "Изучено блюдо: %s",
+  "knowledge.harvesttrade.legacy_book": "Чтобы изучить блюдо, попробуйте его или приготовьте самостоятельно. Старые книги показывают уже изученное."
 }

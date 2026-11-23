@@ -32,7 +32,8 @@ public final class RecipeBooks {
         channel.registerMessage(4,View.class,View::write,View::read,(packet,context)->{var ctx=context.get();ctx.enqueueWork(()->MinecraftForge.EVENT_BUS.post(new Opened(packet)));ctx.setPacketHandled(true);},Optional.of(NetworkDirection.PLAY_TO_CLIENT));
     }
     public static void open(ServerPlayer player,List<String> families){
-        var pages=Cooking.choices(player).stream().filter(c->families.contains(String.valueOf(net.minecraftforge.registries.ForgeRegistries.ITEMS.getKey(c.result().getItem())))).toList();
+        var persisted=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);
+        var pages=Cooking.choices(player).stream().filter(c->{String id=String.valueOf(net.minecraftforge.registries.ForgeRegistries.ITEMS.getKey(c.result().getItem()));return families.contains(id) && MentorRules.knows(persisted,id);}).toList();
         if(pages.isEmpty()){player.displayClientMessage(Component.translatable("book.harvesttrade.unavailable"),true);return;}
         List<String> difficulty=pages.stream().map(c->ChefProgress.config.difficulty().get(String.valueOf(net.minecraftforge.registries.ForgeRegistries.ITEMS.getKey(c.result().getItem()))).stripTrailingZeros().toPlainString()).toList();
         player.closeContainer();Cooking.CHANNEL.send(PacketDistributor.PLAYER.with(()->player),new View(pages,difficulty,CulinaryLayouts.config.normalXp().toPlainString(),CulinaryLayouts.config.carefulXp().toPlainString()));

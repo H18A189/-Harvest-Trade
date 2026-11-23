@@ -11,13 +11,18 @@ public final class MentorRules {
     public static final List<String> STARTERS=List.of("farmersdelight:egg_sandwich","farmersdelight:mixed_salad");
     private MentorRules() { }
     public static boolean knows(CompoundTag persisted,String family) {
-        return STARTERS.contains(family) || persisted.getList("harvesttrade_knowledge",Tag.TAG_STRING).stream().anyMatch(tag -> tag.getAsString().equals(family));
+        return persisted.getList("harvesttrade_knowledge",Tag.TAG_STRING).stream().anyMatch(tag -> tag.getAsString().equals(family));
     }
     public static void learn(CompoundTag persisted,List<String> families) {
-        var known=new TreeSet<>(STARTERS);
+        var known=new TreeSet<String>();
         persisted.getList("harvesttrade_knowledge",Tag.TAG_STRING).forEach(tag -> known.add(tag.getAsString()));
         known.addAll(families);
         var list=new ListTag();known.forEach(id -> list.add(StringTag.valueOf(id)));persisted.put("harvesttrade_knowledge",list);
+    }
+    public static void migrateKnowledge(CompoundTag persisted,boolean legacy){
+        if(persisted.contains("harvesttrade_knowledge_schema"))return;
+        if(legacy)learn(persisted,STARTERS);
+        persisted.putInt("harvesttrade_knowledge_schema",1);
     }
     public static byte[] sign(byte[] secret,String id,List<String> recipes) {
         try {var mac=Mac.getInstance("HmacSHA256");mac.init(new SecretKeySpec(secret,"HmacSHA256"));return mac.doFinal((id+"\n"+String.join("\n",recipes)).getBytes(StandardCharsets.UTF_8));}

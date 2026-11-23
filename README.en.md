@@ -2,11 +2,11 @@
 
 # Harvest & Trade
 
-A cozy medieval farming, cooking and village economy mod. Grow crops, read cookbooks, cook by hand and develop your chef skill.
+A cozy medieval farming, cooking and village economy mod. Grow crops, taste dishes, cook by hand and develop your chef skill.
 
 [Русский](README.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Architecture](docs/architecture.md) · [Version recovery](docs/versioning.md)
 
-**Current local version: 0.2.9-alpha. GitHub publication is pending authentication.** Added Farmer’s Delight Stove mentor workplaces and localized, optional, depth-tested profession labels within 24 blocks. [Isolated full-pack test profile and evidence](docs/manual-testing.md). Legacy mentor desks remain supported, including without Farmer’s Delight. Only the crop stall has natural generation; a mentor house and innkeeper are not implemented. Verified starting checkpoint: 0.2.7-alpha. See [P6 verification](docs/p6.md) for actual results and remaining limitations. Download release JARs through the private repository's GitHub Releases tab; publication is reported only after verification.
+**Current local version: 0.2.11-alpha. GitHub publication is pending authentication.** Purchases are fixed. Four pilots are discovered by eating or successful manual experiments; recipe sales are removed. **Native-block/JEI adapters and the full new stage 2 are unfinished**: [evidence and support matrix](docs/knowledge-pilot-0.2.11.md). Added Farmer’s Delight Stove mentor workplaces and localized, optional, depth-tested profession labels within 24 blocks. [Isolated full-pack test profile and evidence](docs/manual-testing.md). Legacy mentor desks remain supported, including without Farmer’s Delight. Only the crop stall has natural generation; a mentor house and innkeeper are not implemented. Verified starting checkpoint: 0.2.7-alpha. See [P6 verification](docs/p6.md) for actual results and remaining limitations. Download release JARs through the private repository's GitHub Releases tab; publication is reported only after verification.
 
 ## Requirements and installation
 
@@ -18,7 +18,7 @@ Back up your world; install the release JAR into an isolated Forge profile's mod
 
 - Official village stalls, trading scales and a villager crop buyer; market data belongs to the settlement.
 - Crop sales with dynamic prices/stock and a server wallet. Click sells one; Shift sells at most one actual stack.
-- Chef mentor, reusable readable cookbooks/collections, recipe knowledge, kitchen supplies.
+- Kitchen supplies; recipe sales removed. Four pilot dishes are discovered by eating or manual experiments. Legacy knowledge and reference books are preserved.
 - Manual ingredient placement, server recognition and shared book layouts; no dish selector or automatic filling.
 - Quick cooking or a four-hit careful minigame; five quality grades, persistent chef XP and batches up to 64 according to skill.
 - Server transactions and provenance checks. Public prepared-food trading remains **disabled**.
@@ -33,12 +33,14 @@ Farming, cutting, flour, dough, bread, intermediate products and ingredient flui
 |---|---|---|
 | Egg sandwich | Both modes | Allowed, server grade C policy, no chef XP/manual attestation |
 | Mixed salad | Both modes | Detected recipe paths blocked |
-| Chicken sandwich | Both modes, knowledge required | Detected recipe paths blocked |
-| Beef stew | Both modes, knowledge and heat required | Detected recipe paths blocked |
+| Chicken sandwich | Both modes, unknown experiments allowed | Detected recipe paths blocked |
+| Beef stew | Both modes, heat required; unknown experiments allowed | Detected recipe paths blocked |
 
 P3 supply restrictions remain. Used containers, bottles, buckets, furnaces, campfires and existing equipment loot are not globally disabled. Unknown dynamic serializers require review; this is not a complete food catalog or a guarantee for every possible modpack. [Test evidence](docs/p6.md).
 
 ## Gallery
+
+The following images are historical 0.2.7 screenshots; the old recipe-sales tab has since been removed. Current pilot cooking evidence is in [the 0.2.11 report](docs/knowledge-pilot-0.2.11.md).
 
 **Actual in-game 0.2.7-alpha screenshots.** The existing UI is preserved in 0.2.8.
 

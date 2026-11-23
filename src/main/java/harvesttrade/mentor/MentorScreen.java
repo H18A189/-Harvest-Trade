@@ -17,7 +17,7 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.registries.ForgeRegistries;
 
 public final class MentorScreen extends AbstractContainerScreen<Mentor.Menu>{
-    public int tab;private final int[] offsets={0,0},selected={0,0};private int visibleRows,half;private UiButton buy,read;
+    public int tab=1;private final int[] offsets={0,0},selected={0,0};private int visibleRows,half;private UiButton buy;
     public MentorScreen(Mentor.Menu menu,Inventory inventory,Component title){super(menu,inventory,title);imageWidth=384;imageHeight=238;}
     private List<Integer> indices(){List<Integer> rows=new ArrayList<>();for(int i=0;i<menu.rows.size();i++)if(menu.rows.get(i).tab().equals(tab==0?"recipes":"supplies"))rows.add(i);return rows;}
     public int selectedRow(){var rows=indices();return rows.isEmpty()?-1:rows.get(Math.min(selected[tab],rows.size()-1));}
@@ -26,12 +26,11 @@ public final class MentorScreen extends AbstractContainerScreen<Mentor.Menu>{
     private ItemStack icon(Mentor.Offer offer){var item=ForgeRegistries.ITEMS.getValue(ResourceLocation.tryParse(offer.icon()));return new ItemStack(item==null?Items.BOOK:item);}
     @Override protected void init(){
         imageWidth=Math.min(384,width-8);imageHeight=Math.min(238,height-4);half=imageWidth/2;visibleRows=Math.max(2,(imageHeight-92)/32);super.init();var rows=indices();offsets[tab]=Math.min(offsets[tab],Math.max(0,rows.size()-visibleRows));selected[tab]=Math.min(selected[tab],Math.max(0,rows.size()-1));
-        for(int i=0;i<2;i++){final int target=i;var bookmark=addRenderableWidget(new UiButton(leftPos+18+i*(half-36)/2,topPos+33,(half-38)/2,20,Component.translatable(i==0?"mentor.harvesttrade.recipes":"mentor.harvesttrade.supplies"),b->{tab=target;rebuildWidgets();}));bookmark.bookmark=true;bookmark.chosen=tab==i;}
+        var bookmark=addRenderableWidget(new UiButton(leftPos+18,topPos+33,half-38,20,Component.translatable("mentor.harvesttrade.supplies"),b->{}));bookmark.bookmark=true;bookmark.chosen=true;
         for(int line=0;line<visibleRows && offsets[tab]+line<rows.size();line++){int at=offsets[tab]+line;var row=addRenderableWidget(new UiButton(leftPos+18,topPos+60+line*32,half-39,29,Component.empty(),b->{selected[tab]=at;rebuildWidgets();}));row.paperEntry=true;row.chosen=selected[tab]==at;}
         buy=addRenderableWidget(new UiButton(leftPos+half+18,topPos+imageHeight-67,half-36,22,Component.translatable("gui.harvesttrade.buy"),b->{int index=selectedRow();if(index>=0)Mentor.CHANNEL.sendToServer(new Mentor.Buy(menu.containerId,menu.token,menu.nextSequence++,index));}));
-        read=addRenderableWidget(new UiButton(leftPos+half+18,topPos+imageHeight-41,half-36,22,Component.translatable("gui.harvesttrade.read"),b->{int index=selectedRow();if(index>=0)Cooking.CHANNEL.sendToServer(new RecipeBooks.ReadKnown(menu.containerId,menu.token,index));}));
     }
-    @Override protected void containerTick(){super.containerTick();int index=selectedRow();buy.active=index>=0 && menu.rowStatus(index)>0 && menu.rows.get(index).microcoins()>0;read.visible=tab==0;read.active=index>=0 && menu.rowStatus(index)==2;}
+    @Override protected void containerTick(){super.containerTick();int index=selectedRow();buy.active=index>=0 && menu.rowStatus(index)>0 && menu.rows.get(index).microcoins()>0;}
     private void scroll(int delta){offsets[tab]=Math.max(0,Math.min(Math.max(0,indices().size()-visibleRows),offsets[tab]+delta));rebuildWidgets();}
     @Override public boolean mouseScrolled(double x,double y,double delta){if(x>=leftPos+12 && x<leftPos+half && y>=topPos+58 && y<topPos+imageHeight-30){scroll(delta>0?-1:1);return true;}return super.mouseScrolled(x,y,delta);}
     @Override public boolean mouseClicked(double x,double y,int button){if(button==0 && x>=leftPos+half-17 && x<leftPos+half-6 && y>=topPos+60 && y<topPos+imageHeight-34){int max=Math.max(0,indices().size()-visibleRows);offsets[tab]=Math.max(0,Math.min(max,(int)((y-topPos-60)/(imageHeight-94)*max)));rebuildWidgets();return true;}return super.mouseClicked(x,y,button);}

@@ -124,5 +124,7 @@
   "cooking.harvesttrade.origin.2": "Unconfirmed origin",
   "cooking.harvesttrade.origin.3": "Invalid provenance data",
   "label.harvesttrade.crop_buyer": "Crop Buyer",
-  "label.harvesttrade.chef_mentor": "Chef Mentor"
+  "label.harvesttrade.chef_mentor": "Chef Mentor",
+  "knowledge.harvesttrade.discovered": "Dish discovered: %s",
+  "knowledge.harvesttrade.legacy_book": "Taste this dish or cook it yourself to discover it. Legacy books show recipes you already know."
 }

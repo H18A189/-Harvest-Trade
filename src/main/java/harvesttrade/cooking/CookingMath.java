@@ -10,8 +10,9 @@ public final class CookingMath {
         return (int)(phase*2000/cycle<=1000 ? phase*2000/cycle : 2000-phase*2000/cycle);
     }
     public static int score(long elapsed,int cycle) {
-        return Math.max(0,100-Math.abs(pointer(elapsed,cycle)-500)/5);
+        return score(elapsed,cycle,500);
     }
+    public static int score(long elapsed,int cycle,int target){return Math.max(0,100-Math.abs(pointer(elapsed,cycle)-target)/5);}
     public static boolean request(long expectedToken,int expectedSequence,long token,int sequence,boolean valid) {
         return valid && expectedSequence>=0 && expectedSequence<Integer.MAX_VALUE && token==expectedToken && sequence==expectedSequence;
     }

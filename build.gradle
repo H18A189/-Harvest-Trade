@@ -114,3 +114,6 @@ tasks.named("check").configure { dependsOn tasks.named("verifyLabels") }
 
 tasks.register("verifyInventoryPlan", JavaExec) { dependsOn tasks.named("testClasses"); classpath = sourceSets.test.runtimeClasspath; mainClass = "harvesttrade.mentor.InventoryPlanTest" }
 tasks.named("check").configure { dependsOn tasks.named("verifyInventoryPlan") }
+
+tasks.register("verifyRoundTargets", JavaExec) { dependsOn tasks.named("testClasses"); classpath = sourceSets.test.runtimeClasspath; mainClass = "harvesttrade.cooking.RoundTargetsTest" }
+tasks.named("check").configure { dependsOn tasks.named("verifyRoundTargets") }

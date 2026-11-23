@@ -18,8 +18,12 @@ public final class MentorRulesTest {
         check(MentorRules.debit(100,0,-1)==null);
         check(MentorRules.debit(Long.MAX_VALUE,0,700000)[0]==Long.MAX_VALUE-70);
         var alice=new CompoundTag();var bob=new CompoundTag();
-        check(MentorRules.knows(alice,"farmersdelight:egg_sandwich"));
-        check(MentorRules.knows(alice,"farmersdelight:mixed_salad"));
+        check(!MentorRules.knows(alice,"farmersdelight:egg_sandwich"));
+        check(!MentorRules.knows(alice,"farmersdelight:mixed_salad"));
+        MentorRules.migrateKnowledge(alice,true);check(MentorRules.knows(alice,"farmersdelight:egg_sandwich"));
+        var migrated=alice.copy();MentorRules.migrateKnowledge(alice,true);check(alice.equals(migrated));
+        MentorRules.migrateKnowledge(bob,false);check(!MentorRules.knows(bob,"farmersdelight:egg_sandwich"));
+        var foreign=new CompoundTag();MentorRules.learn(foreign,List.of("othermod:old_recipe"));MentorRules.migrateKnowledge(foreign,true);check(MentorRules.knows(foreign,"othermod:old_recipe"));
         List<String> ids=List.of("farmersdelight:chicken_sandwich","farmersdelight:beef_stew");
         MentorRules.learn(alice,ids);var original=alice.copy();MentorRules.learn(alice,ids);check(alice.equals(original));
         check(!MentorRules.knows(bob,ids.get(0)));MentorRules.learn(bob,ids);check(MentorRules.knows(bob,ids.get(1)));

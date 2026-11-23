@@ -32,7 +32,7 @@ import net.minecraftforge.registries.*;
 public final class Cooking {
     private static final DeferredRegister<MenuType<?>> MENUS=DeferredRegister.create(ForgeRegistries.MENU_TYPES,"harvesttrade");
     public static final RegistryObject<MenuType<Menu>> MENU=MENUS.register("manual_cooking",()->IForgeMenuType.create(Menu::new));
-    public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(ResourceLocation.tryParse("harvesttrade:cooking"),()->"4","4"::equals,"4"::equals);
+    public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(ResourceLocation.tryParse("harvesttrade:cooking"),()->"5","5"::equals,"5"::equals);
     public record Settings(int hits,int cycleTicks,int greenWidth,int yellowWidth,int maxPortions,int lagAllowanceTicks,int timeoutTicks) {
         public Settings {
             if(hits<1 || hits>16 || cycleTicks<20 || cycleTicks>400 || greenWidth<1 || greenWidth>yellowWidth || yellowWidth>1000 || maxPortions<1 || maxPortions>64 || lagAllowanceTicks<0 || lagAllowanceTicks>2 || timeoutTicks<cycleTicks || timeoutTicks>2400)throw new IllegalArgumentException("Invalid cooking settings");
@@ -108,7 +108,7 @@ public final class Cooking {
         final SimpleContainer inputs=new SimpleContainer(9),output=new SimpleContainer(4);
         private final Deque<ItemStack> pending=new ArrayDeque<>();
         private boolean released;
-        private final ContainerData data=new SimpleContainerData(30);
+        private final ContainerData data=new SimpleContainerData(31);
         private int expected;
         private long roundStart;
         private Recipe<?> activeRecipe;
@@ -153,7 +153,14 @@ public final class Cooking {
         public int accuracy(){return data.get(4);}
         public int message(){return data.get(5);}
         public long startTick(){long value=0;for(int part=0;part<4;part++)value|=(data.get(6+part)&65535L)<<(part*16);return value;}
-        private void newRound(){roundStart=level.getGameTime();for(int part=0;part<4;part++)data.set(6+part,(short)(roundStart>>>(part*16)));}
+        public int target(){return data.get(30);}
+        private void newRound(){
+            roundStart=level.getGameTime();for(int part=0;part<4;part++)data.set(6+part,(short)(roundStart>>>(part*16)));
+            var persisted=owner.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);
+            if(!persisted.contains("harvesttrade_target_seed"))persisted.putLong("harvesttrade_target_seed",new java.security.SecureRandom().nextLong());
+            data.set(30,RoundTargets.center(persisted.getLong("harvesttrade_target_seed"),Math.addExact(persisted.getLong("harvesttrade_target_index"),hits()),config.yellowWidth()));
+            owner.getPersistentData().put(Player.PERSISTED_NBT_TAG,persisted);
+        }
         @Override public boolean stillValid(Player player){return !released && player==owner && player.isAlive() && !player.isSpectator() && player.level()==level && level.hasChunkAt(pos) && player.distanceToSqr(pos.getX()+.5,pos.getY()+.5,pos.getZ()+.5)<=64 && stationId.equals(blockId(level,pos)) && equipment==level.getBlockEntity(pos);}
         @Override public ItemStack quickMoveStack(Player player,int slot){return ItemStack.EMPTY;}
         @Override public void removed(Player player){
@@ -165,7 +172,7 @@ public final class Cooking {
         }
         private boolean known(ServerPlayer player,Choice choice){return MentorRules.knows(player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG),String.valueOf(ForgeRegistries.ITEMS.getKey(choice.result().getItem())));}
         private int capacity(ServerPlayer player,Choice candidate){
-            if(candidate==null || !known(player,candidate) || !candidate.equipment().contains(stationId) || candidate.pot() && !heated(level,pos) || !harvesttrade.production.ProductionControl.current(player.server.getRecipeManager(),candidate.source()))return 0;
+            if(candidate==null || !candidate.equipment().contains(stationId) || candidate.pot() && !heated(level,pos) || !harvesttrade.production.ProductionControl.current(player.server.getRecipeManager(),candidate.source()))return 0;
             int[] counts=new int[9];boolean[] occupied=new boolean[9];
             for(int slot=0;slot<9;slot++){var ingredient=candidate.inputs().get(slot);var stack=inputs.getItem(slot);occupied[slot]=!ingredient.isEmpty();if(occupied[slot] && !ingredient.test(stack))return 0;counts[slot]=stack.getCount();}
             return LayoutRules.available(counts,occupied,candidate.result().getCount(),serverLimit(player));
@@ -195,7 +202,7 @@ public final class Cooking {
             }
             if(kind==3 && state()==1){
                 long elapsed=level.getGameTime()-roundStart;if(elapsed<4 || elapsed>config.timeoutTicks())return;
-                int score=CookingMath.score(Math.max(0,elapsed-config.lagAllowanceTicks()),config.cycleTicks());
+                int score=CookingMath.score(Math.max(0,elapsed-config.lagAllowanceTicks()),config.cycleTicks(),target());
                 data.set(10,data.get(10)+score);data.set(3,hits()+1);data.set(4,data.get(10)/hits());
                 if(hits()>=4)finish(player);else newRound();
             }
@@ -218,13 +225,16 @@ public final class Cooking {
             String product=String.valueOf(ForgeRegistries.ITEMS.getKey(sealed.getItem()));
             long awarded=ChefProgress.prepareAward(player,product,quality,portions(),mode()==0?CulinaryLayouts.config.normalXp():CulinaryLayouts.config.carefulXp());
             long newXp=CookingRules.add(ChefProgress.xp(player),awarded);
+            long nextTargets=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG).getLong("harvesttrade_target_index");
+            if(mode()!=0)nextTargets=RoundTargets.nextBatch(nextTargets);
             for(int slot=0;slot<9;slot++)if(!choice().inputs().get(slot).isEmpty())inputs.removeItem(slot,crafts);
             pending.addAll(results);refillOutput();
             ChefProgress.commit(player,newXp);writeLong(17,awarded);data.set(21,quality.ordinal()+1);
             data.set(2,2);data.set(5,2);
             for(var remainder:remains)player.getInventory().placeItemBackInInventory(remainder);
             var last=new net.minecraft.nbt.CompoundTag();last.putString("Recipe",choice().id());last.putInt("Accuracy",accuracy());last.putInt("Portions",portions());last.putLong("Tick",level.getGameTime());last.putString("Quality",quality.name());last.putString("Mode",mode()==0?"normal":"careful");last.putLong("AwardedMicroXp",awarded);
-            var persisted=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);persisted.put("harvesttrade_last_cooking",last);player.getPersistentData().put(Player.PERSISTED_NBT_TAG,persisted);
+            var persisted=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);persisted.put("harvesttrade_last_cooking",last);persisted.putLong("harvesttrade_target_index",nextTargets);player.getPersistentData().put(Player.PERSISTED_NBT_TAG,persisted);
+            CulinaryKnowledge.discover(player,product);
         }
         @Override public void broadcastChanges(){
             if(!level.isClientSide && owner instanceof ServerPlayer player && !released){

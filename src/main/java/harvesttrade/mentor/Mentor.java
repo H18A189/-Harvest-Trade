@@ -141,7 +141,7 @@ public final class Mentor {
     @SubscribeEvent public static void interact(PlayerInteractEvent.EntityInteract event) {
         if(event.getHand()!=InteractionHand.MAIN_HAND || !(event.getTarget() instanceof Villager villager) || villager.getVillagerData().getProfession()!=JOB.get()) return;
         if(event.getEntity() instanceof ServerPlayer player && access(player,villager)) {
-            List<Offer> visible=offers.stream().filter(row -> !row.tab().equals("supplies") || available(player,row)).toList();
+            List<Offer> visible=offers.stream().filter(row -> row.tab().equals("supplies") && available(player,row)).toList();
             long token=player.getRandom().nextLong();
             NetworkHooks.openScreen(player,new SimpleMenuProvider((id,inv,p) -> new Menu(id,inv,villager,token,visible),Component.translatable("menu.harvesttrade.mentor")),buf -> {
                 buf.writeLong(token); buf.writeUtf(new Gson().toJson(visible),100000);
@@ -174,9 +174,9 @@ public final class Mentor {
                 var tag=stack.getOrCreateTag();List<String> ids=tag.getList("Recipes",Tag.TAG_STRING).stream().map(Tag::getAsString).toList();
                 var offer=offers.stream().filter(entry -> entry.id().equals(tag.getString("Offer")) && entry.recipes().equals(ids)).findFirst();
                 if(offer.isPresent() && !ids.isEmpty() && available(player,offer.get()) && MessageDigest.isEqual(tag.getByteArray("Signature"),sign(Secret.get(player).key,tag.getString("Offer"),ids))) {
-                    var persisted=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);learn(persisted,ids);player.getPersistentData().put(Player.PERSISTED_NBT_TAG,persisted);
-                    player.displayClientMessage(Component.translatable("mentor.harvesttrade.learned"),true);
-                    harvesttrade.cooking.RecipeBooks.open(player,ids);
+                    var persisted=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);var known=ids.stream().filter(id->knows(persisted,id)).toList();
+                    if(known.isEmpty())player.displayClientMessage(Component.translatable("knowledge.harvesttrade.legacy_book"),true);
+                    else harvesttrade.cooking.RecipeBooks.open(player,known);
                 } else player.displayClientMessage(Component.translatable("mentor.harvesttrade.invalid"),true);
             }
             return InteractionResultHolder.sidedSuccess(stack,level.isClientSide);
@@ -213,7 +213,7 @@ public final class Mentor {
             if(expected==Integer.MAX_VALUE)return;expected++;
             if(packet.row()<0 || packet.row()>=rows.size()){data.set(5,4);broadcastChanges();return;}
             var row=rows.get(packet.row());
-            if(row.microcoins()==0 || !available(player,row)){data.set(5,4);broadcastChanges();return;}
+            if(!row.tab().equals("supplies") || row.microcoins()==0 || !available(player,row)){data.set(5,4);broadcastChanges();return;}
             ItemStack stack=row.tab().equals("recipes")?book(player,row):new ItemStack(ForgeRegistries.ITEMS.getValue(ResourceLocation.tryParse(row.icon())));
             int quantity=row.tab().equals("recipes")?1:row.quantity();
             var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(player);
