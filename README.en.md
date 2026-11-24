@@ -6,7 +6,8 @@ A cozy medieval farming, cooking and village economy mod. Grow crops, taste dish
 
 [Русский](README.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Architecture](docs/architecture.md) · [Version recovery](docs/versioning.md)
 
-**Current local version: 0.2.11-alpha. GitHub publication is pending authentication.** Purchases are fixed. Four pilots are discovered by eating or successful manual experiments; recipe sales are removed. **Native-block/JEI adapters and the full new stage 2 are unfinished**: [evidence and support matrix](docs/knowledge-pilot-0.2.11.md). Added Farmer’s Delight Stove mentor workplaces and localized, optional, depth-tested profession labels within 24 blocks. [Isolated full-pack test profile and evidence](docs/manual-testing.md). Legacy mentor desks remain supported, including without Farmer’s Delight. Only the crop stall has natural generation; a mentor house and innkeeper are not implemented. Verified starting checkpoint: 0.2.7-alpha. See [P6 verification](docs/p6.md) for actual results and remaining limitations. Download release JARs through the private repository's GitHub Releases tab; publication is reported only after verification.
+**Current local version: 0.2.12-alpha. GitHub publication is pending authentication.** Original workbench and Farmer’s Delight pot recipes work without prior knowledge; eating and verified manual cooking discover dishes. The active knowledge catalog contains 384 entries, not 384 individually tested recipes. Native books/autofill unlock after discovery; P6 remains enforced. [Support matrix, evidence and limitations](docs/native-recipes-0.2.12.md). Liquid authorship, unsupported block classes and JEI need further adapters. Native discovery currently grants no chef XP or high-quality manual seal; the existing HT kitchen retains its skill/minigame system.
+
 
 ## Requirements and installation
 
