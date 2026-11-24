@@ -16,15 +16,18 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.registries.ForgeRegistries;
 
-/** Pilot discovery only. Original-block/JEI adapters are a separate required checkpoint. */
+/** Personal prepared-food discovery; verified native adapters are in nativecooking. */
 @Mod.EventBusSubscriber(modid="harvesttrade")
 public final class CulinaryKnowledge {
     public static final Set<String> PILOTS=Set.of("farmersdelight:egg_sandwich","farmersdelight:mixed_salad","farmersdelight:chicken_sandwich","farmersdelight:beef_stew");
     @SubscribeEvent public static void login(PlayerEvent.PlayerLoggedInEvent event){
         if(!(event.getEntity() instanceof ServerPlayer player) || player instanceof FakePlayer)return;
+        ensureMigration(player);harvesttrade.nativecooking.NativeCredits.get(player.serverLevel()).deliver(player);awardKnown(player);
+    }
+    public static void ensureMigration(ServerPlayer player){
         var data=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);
         boolean legacy=data.contains("harvesttrade_knowledge") || data.contains(ChefProgress.XP_TAG) || data.contains("harvesttrade_test_wallet") || player.getStats().getValue(Stats.CUSTOM.get(Stats.PLAY_TIME))>0;
-        MentorRules.migrateKnowledge(data,legacy);player.getPersistentData().put(Player.PERSISTED_NBT_TAG,data);awardKnown(player);
+        MentorRules.migrateKnowledge(data,legacy);player.getPersistentData().put(Player.PERSISTED_NBT_TAG,data);
     }
     @SubscribeEvent public static void clonePlayer(PlayerEvent.Clone event){
         var before=event.getOriginal().getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);
@@ -37,12 +40,12 @@ public final class CulinaryKnowledge {
             discover(player,String.valueOf(ForgeRegistries.ITEMS.getKey(event.getItem().getItem())));
     }
     @SubscribeEvent public static void crafted(PlayerEvent.ItemCraftedEvent event){
-        if(event.getEntity() instanceof ServerPlayer player && !(player instanceof FakePlayer))
+        if(event.getEntity() instanceof ServerPlayer player && !(player instanceof FakePlayer) && harvesttrade.nativecooking.NativeContexts.confirmedCraft(player))
             discover(player,String.valueOf(ForgeRegistries.ITEMS.getKey(event.getCrafting().getItem())));
     }
     public static boolean discover(ServerPlayer player,String product){
         if(!player.server.isSameThread())throw new IllegalStateException("Knowledge requires the server thread");
-        if(player instanceof FakePlayer || !PILOTS.contains(product))return false;
+        if(player instanceof FakePlayer || !harvesttrade.nativecooking.KnowledgeCatalog.dish(player.server,product))return false;
         var data=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);
         if(MentorRules.knows(data,product))return false;
         MentorRules.learn(data,List.of(product));data.putInt("harvesttrade_knowledge_schema",1);player.getPersistentData().put(Player.PERSISTED_NBT_TAG,data);
@@ -50,13 +53,13 @@ public final class CulinaryKnowledge {
         var item=ForgeRegistries.ITEMS.getValue(net.minecraft.resources.ResourceLocation.tryParse(product));
         player.displayClientMessage(Component.translatable("knowledge.harvesttrade.discovered",item.getDescription()),true);return true;
     }
-    private static void awardKnown(ServerPlayer player){
+    public static void awardKnown(ServerPlayer player){
         var data=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);List<Recipe<?>> active=new ArrayList<>();
         for(var recipe:player.server.getRecipeManager().getRecipes())try{
             var type=recipe.getType();
-            if(type!=net.minecraft.world.item.crafting.RecipeType.CRAFTING && type!=net.minecraft.world.item.crafting.RecipeType.SMELTING && type!=net.minecraft.world.item.crafting.RecipeType.BLASTING && type!=net.minecraft.world.item.crafting.RecipeType.SMOKING)continue;
+            if(type!=net.minecraft.world.item.crafting.RecipeType.CRAFTING && type!=net.minecraft.world.item.crafting.RecipeType.SMELTING && type!=net.minecraft.world.item.crafting.RecipeType.BLASTING && type!=net.minecraft.world.item.crafting.RecipeType.SMOKING && !String.valueOf(ForgeRegistries.RECIPE_TYPES.getKey(type)).equals("farmersdelight:cooking"))continue;
             var stack=recipe.getResultItem(player.server.registryAccess());String id=String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem()));
-            if(PILOTS.contains(id) && MentorRules.knows(data,id))active.add(recipe);
+            if(harvesttrade.nativecooking.KnowledgeCatalog.dish(player.server,id) && MentorRules.knows(data,id))active.add(recipe);
         }catch(RuntimeException unsupported){ /* A dynamic recipe is not guessed. */ }
         player.awardRecipes(active);
     }

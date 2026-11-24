@@ -53,10 +53,13 @@ tasks.named('processResources', ProcessResources).configure {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
+    // All mixin selectors explicitly cover named and SRG methods of the pinned 1.20.1 platform.
+    options.compilerArgs += ['-proc:none']
 }
 
 tasks.named('jar', Jar).configure {
     finalizedBy 'reobfJar'
+    manifest.attributes('MixinConfigs': 'harvesttrade.mixins.json')
 }
 
 tasks.register('verifyMarketMath', JavaExec) {

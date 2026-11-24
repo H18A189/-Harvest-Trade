@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "harvesttrade.mixin",
+  "plugin": "harvesttrade.mixin.NativeMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "CraftingGuardMixin",
+    "RecipeBookGuardMixin",
+    "RecipePlacementMixin",
+    "ManualClickMixin",
+    "ManualPlacementMixin",
+    "HandlerChangesMixin",
+    "PotMixin",
+    "NativeRecipeMixin",
+    "BoardMixin",
+    "OutputMixin",
+    "SkilletMixin",
+    "PotRemovalMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

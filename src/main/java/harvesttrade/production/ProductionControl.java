@@ -29,6 +29,7 @@ public final class ProductionControl {
             var next=Objects.requireNonNull(GSON.fromJson(Files.readString(file),ProductionRules.Config.class));
             var snapshot=new HashMap<ResourceLocation,Recipe<?>>();manager.getRecipes().forEach(r->snapshot.put(r.getId(),r));
             sources.put(manager,Map.copyOf(snapshot));config=next;
+            harvesttrade.nativecooking.KnowledgeCatalog.refresh(manager,registries);
         }catch(Exception failure){throw new IllegalStateException("Invalid harvesttrade-production.json",failure);}
     }
     public static Optional<Recipe<?>> source(RecipeManager manager,ResourceLocation id){Recipe<?> saved=sources.getOrDefault(manager,Map.of()).get(id);if(saved!=null)return Optional.of(saved);var current=manager.byKey(id);return current.isPresent()?Optional.of(current.get()):Optional.empty();}
@@ -52,7 +53,8 @@ public final class ProductionControl {
                 try{Object transitional=recipe.getClass().getMethod("getTransitionalItem").invoke(recipe);if(transitional instanceof ItemStack item)add(items,item);}catch(NoSuchMethodException absent){ }
                 if(recipe.isSpecial() && items.isEmpty() && fluids.isEmpty())review.add(recipe.getId()+": dynamic result requires review ("+recipe.getClass().getName()+")");
             }catch(Exception unsupported){review.add(recipe.getId()+": output inspection requires review ("+unsupported.getClass().getSimpleName()+")");}
-            if(ProductionRules.blocked(config,recipe.getId().toString(),items,fluids))removed.add(recipe.getId().toString());else kept.add(recipe);
+            boolean nativeManual=harvesttrade.nativecooking.NativeContexts.nativeSource(recipe) && !config.disableRecipeIds().contains(recipe.getId().toString()) && Collections.disjoint(config.restrictedIntermediates(),items) && Collections.disjoint(config.restrictedFluids(),fluids);
+            if(ProductionRules.blocked(config,recipe.getId().toString(),items,fluids) && !nativeManual)removed.add(recipe.getId().toString());else kept.add(recipe);
         }
         if(!removed.isEmpty())manager.replaceRecipes(kept);
         try{
