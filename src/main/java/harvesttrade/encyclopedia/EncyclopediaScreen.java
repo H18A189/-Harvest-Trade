@@ -43,7 +43,7 @@ public final class EncyclopediaScreen extends AbstractContainerScreen<Encycloped
   else if(selected==0)contents(g,mx,my);else detail(g,mx,my);
   if(tooltip!=null)g.renderComponentTooltip(font,tooltip,mx,my);g.pose().popPose();
  }
- private void contents(GuiGraphics g,int mx,int my){wrap(g,title,20,18,170,2);text(g,Component.translatable("encyclopedia.harvesttrade.progress",menu.contents.learned(),menu.contents.rows().size()),20,42,170);text(g,Component.translatable("encyclopedia.harvesttrade.filter."+filter),220,21,164);
+ private void contents(GuiGraphics g,int mx,int my){wrap(g,title,20,18,150,2);text(g,Component.translatable("encyclopedia.harvesttrade.progress",menu.contents.learned(),menu.contents.rows().size()),20,42,170);text(g,Component.translatable("encyclopedia.harvesttrade.filter."+filter),220,21,164);
   var rows=visibleRows();int pages=Math.max(1,(rows.size()+11)/12);indexPage=Math.min(indexPage,pages-1);for(int i=0;i<12;i++){int n=indexPage*12+i;if(n>=rows.size())break;var row=rows.get(n);int x=i<6?20:220,y=60+(i%6)*24;var label=row.known()?stack(row.item()).getHoverName():Component.literal("???????");boolean over=mx>=x && mx<x+164 && my>=y && my<y+21;g.fill(x,y,x+164,y+21,over?0x385d7840:0x13756c51);text(g,Component.literal(row.number()+"."),x+3,y+6,27);text(g,label,x+30,y+6,130);hits.add(new Hit(x,y,164,21,()->select(row.number())));}
   if(pages>1){button(g,24,214,26,16,Component.literal("<"),indexPage>0,()->{indexPage--;turn();},mx,my);button(g,354,214,26,16,Component.literal(">"),indexPage<pages-1,()->{indexPage++;turn();},mx,my);text(g,Component.literal((indexPage+1)+" / "+pages),165,218,90);}
   if(rows.isEmpty())wrap(g,Component.translatable("encyclopedia.harvesttrade.no_methods"),222,58,155,4);

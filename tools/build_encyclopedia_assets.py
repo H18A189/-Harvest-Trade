@@ -24,6 +24,7 @@ def regional_paths(id,depth=0):
    if options:required.update(set.intersection(*options))
   paths.append(required)
  return set.intersection(*paths) if paths else set()
+roots['nether'].add('mynethersdelight:hot_cream') # Original magma cream/lava input; cone packing cycles do not change its regional origin.
 roots['end'].add('fruitsdelight:chorus_jelly') # Verified cooking/chorus_jelly consumes two real chorus fruits; packing/unpacking cycles are not a new origin.
 regions={};evidence=[];review=[];catalog=[];langs={'ru_ru':{},'en_us':{}}
 # Existing normalized names have replacement characters; recover only language resources, not registries/recipes.
@@ -34,9 +35,11 @@ for jar in (R/'manual-testing/HarvestTrade-0.2.12-alpha/game/mods').glob('*.jar'
    if '/lang/' in f and any(f.endswith('/'+l+'.json') for l in langs):
     try:langs[f.rsplit('/',1)[1][:-5]].update(json.loads(z.read(f).decode('utf-8-sig')))
     except (ValueError,UnicodeError):pass
+overrides={r['registryId']:r['region'] for r in json.loads((P/'docs/data/encyclopedia-audit.json').read_text(encoding='utf8')).get('additions',[])} if (P/'docs/data/encyclopedia-audit.json').exists() else {}
 for id in ids:
- m=regional_paths(id);votes={k:([k+' ingredient required across alternatives'] if k in m else []) for k in roots};matched=[k for k in ['end','nether','ocean'] if votes[k]];region=matched[0] if matched else 'overworld';regions[id]=region
+ m=regional_paths(id);votes={k:([k+' ingredient required across alternatives'] if k in m else []) for k in roots};matched=[k for k in ['end','nether','ocean'] if votes[k]];region=matched[0] if matched else 'overworld';region=overrides.get(id,region);regions[id]=region
  reason={'id':id,'region':region,'ingredientEvidence':votes,'status':'explicit_ingredient_trace' if matched else 'ordinary_prepared_food_default'}
+ if id in overrides:reason['status']='reviewed_original_recipe_override';reason['audit']='docs/data/encyclopedia-audit.json'
  if len(matched)>1:reason['status']='requires_review_cross_region';review.append(reason)
  if not any(r['type'] in ['minecraft:crafting','minecraft:crafting_shaped','minecraft:crafting_shapeless','farmersdelight:cooking','farmersdelight:cutting'] for r in by[id]):review.append({'id':id,'reason':'no supported manual variant in previous export; verify dimensional origin if unusual'})
  evidence.append(reason);it=items[id];key=it['descriptionId'];catalog.append({'registryId':id,'nameRu':langs['ru_ru'].get(key),'nameEn':langs['en_us'].get(key,it['displayName']),'region':region,'descriptionKey':'encyclopedia.harvesttrade.flavor.'+id.replace(':','.'),'descriptionStatus':'individual_examples_or_neutral_placeholder','methods':[{'id':r['id'],'type':r['type'],'ingredients':[{'ingredient':g.get('ingredientJson'),'alternatives':g.get('alternatives',[])} for g in r.get('runtimeIngredientSlots',[])],'output':r['result'],'conditions':r.get('activeResourceJson',{})} for r in by[id]],'features':{'edible':True,'maxStackSize':it['maxStackSize'],'craftingRemainder':it.get('craftingRemainder')}})

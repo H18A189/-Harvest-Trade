@@ -47,6 +47,14 @@ for id,it in items.items():
         if len(groups)>=2:compound=True
     if authorClass or compound:approved.append({'id':id,'evidence':'runtime prepared soup/drink/meal class' if authorClass else 'runtime non-crop food with distinct original food-material ingredients and explicit ingredient exclusions','sourceRecipes':[r['id'] for r in byOutput[id]]})
 review=[x for x in review if x['id'] not in {a['id'] for a in approved}]
+# Confirmed omissions use this same knowledge catalog, never a second progress registry.
+auditFile=P/'docs/data/encyclopedia-audit.json'
+if auditFile.exists():
+    for row in json.loads(auditFile.read_text(encoding='utf8')).get('additions',[]):
+        id=row['registryId']
+        if id in items and items[id].get('edible') and byOutput.get(id) and id not in {a['id'] for a in approved}:
+            approved.append({'id':id,'evidence':'reviewed original prepared-recipe omission; see docs/data/encyclopedia-audit.json','sourceRecipes':row['evidenceRecipeIds']})
+review=[x for x in review if x['id'] not in {a['id'] for a in approved}]
 target=P/'src/main/resources/data/harvesttrade/culinary_knowledge.json';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(json.dumps({'schema':1,'dishes':sorted(x['id'] for x in approved),'excludedIngredients':sorted(excluded)},ensure_ascii=False,indent=2),encoding='utf8')
 (O/'catalog-evidence.json').write_text(json.dumps({'source':'existing normalized and runtime exports; no new full export','candidates':approved,'requires_review':review},ensure_ascii=False,indent=2),encoding='utf8')
 print('Prepared-food candidates:',len(approved),'; explicit unresolved/excluded:',len(review));print('Namespaces:',dict(collections.Counter(x['id'].split(':')[0] for x in approved)))

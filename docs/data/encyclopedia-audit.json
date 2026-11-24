@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "previousCount": 384,
+  "candidateCount": 416,
+  "additions": [
+    {
+      "registryId": "ends_delight:shulker_omelette",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food_campfire_cooking/shulker_omelette_campfire",
+        "ends_delight:food_smelting/shulker_omelette",
+        "ends_delight:food_smoking/shulker_omelette_smoking"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:ender_sausage",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food_campfire_cooking/ender_sausage_campfire",
+        "ends_delight:food_smoking/ender_sausage_smoking",
+        "ends_delight:food_smelting/ender_sausage"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:ender_bamboo_rice",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/ender_bamboo_rice"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:stuffed_rice_cake",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/stuffed_rice_cake"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_flower_pie",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_flower_pie"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_cookie",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_cookie"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_fruit_popsicle",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_fruit_popsicle"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_fruit_wine",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_fruit_wine"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_fruit_milk_tea",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_fruit_milk_tea"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:bubble_tea",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/bubble_tea"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:dragon_breath_soda",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/dragon_breath_soda"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_flower_tea",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_flower_tea"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:chorus_fruit_pie_slice",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/chorus_fruit_pie_cutting"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:ender_congee",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/ender_congee"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:dragon_breath_and_chorus_soup",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/dragon_breath_and_chorus_soup"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:shulker_soup",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/shulker_soup"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:ender_noodle",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/ender_noodle"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:enderman_gristle_stew",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/enderman_gristle_stew"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:stir_fried_shulker_meat",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/stir_fried_shulker_meat"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:roasted_dragon_steak",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/roasted_dragon_steak"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:end_mixed_salad",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/end_mixed_salad"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:assorted_salad",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/assorted_salad"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "ends_delight:end_barbecue_stick",
+      "region": "end",
+      "evidenceRecipeIds": [
+        "ends_delight:food/end_barbecue_stick"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:squid_rings",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:cooking/squid_rings"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:baked_tentacle_on_a_stick",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:baked_tentacle_on_a_stick_from_smoking",
+        "oceansdelight:baked_tentacle_on_a_stick",
+        "oceansdelight:baked_tentacle_on_a_stick_from_campfire_cooking"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:elder_guardian_roll",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:food/elder_guardian_roll"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:cabbage_wrapped_elder_guardian",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:cabbage_wrapped_elder_guardian"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:fugu_roll",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:food/fugu_roll"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:braised_sea_pickle",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:cooking/braised_sea_pickle"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:cooked_stuffed_cod",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:cooked_stuffed_cod_from_campfire_cooking",
+        "oceansdelight:cooked_stuffed_cod",
+        "oceansdelight:cooked_stuffed_cod_from_smoking"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:honey_fried_kelp",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:cooking/honey_fried_kelp"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    },
+    {
+      "registryId": "oceansdelight:seagrass_salad",
+      "region": "ocean",
+      "evidenceRecipeIds": [
+        "oceansdelight:seagrass_salad"
+      ],
+      "basis": "Original prepared recipe/heat of a compound preparation; dimensional/aquatic ingredients, not namespace alone",
+      "runtimeStatus": "validated_registered_food_and_original_recipe"
+    }
+  ],
+  "excludedOrRequiresReview": [
+    {
+      "registryId": "ends_delight:chorus_fruit_grain",
+      "recipeIds": [
+        "ends_delight:food/chorus_fruit_grain",
+        "sliceanddice:cutting/ends_delight/food/chorus_fruit_grain"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:chorus_succulent",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:liquid_dragon_egg",
+      "recipeIds": [
+        "ends_delight:crack_non_hatchable_dragon_egg",
+        "sliceanddice:cutting/ends_delight/crack_non_hatchable_dragon_egg"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:fried_dragon_egg",
+      "recipeIds": [
+        "ends_delight:food_smelting/fried_dragon_egg",
+        "ends_delight:food_campfire_cooking/fried_dragon_egg_campfire",
+        "ends_delight:food_smoking/fried_dragon_egg_smoking"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:shulker_meat",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:shulker_meat_slice",
+      "recipeIds": [
+        "sliceanddice:cutting/ends_delight/food/shulker_meat_slice",
+        "ends_delight:food/shulker_meat_slice"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:roasted_shulker_meat",
+      "recipeIds": [
+        "ends_delight:food_smoking/roasted_shulker_meat_smoking",
+        "ends_delight:food_smelting/roasted_shulker_meat",
+        "ends_delight:food_campfire_cooking/roasted_shulker_meat_campfire"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:roasted_shulker_meat_slice",
+      "recipeIds": [
+        "ends_delight:food_campfire_cooking/roasted_shulker_meat_slice_campfire",
+        "ends_delight:food_smelting/roasted_shulker_meat_slice",
+        "sliceanddice:cutting/ends_delight/food/roasted_shulker_meat_slice",
+        "ends_delight:food_smoking/roasted_shulker_meat_slice_smoking",
+        "ends_delight:food/roasted_shulker_meat_slice"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:dragon_leg",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:smoked_dragon_leg",
+      "recipeIds": [
+        "ends_delight:food_smoking/smoked_dragon_leg"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:raw_dragon_meat",
+      "recipeIds": [
+        "sliceanddice:cutting/ends_delight/food/leg_to_meat",
+        "ends_delight:food/leg_to_meat"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:roasted_dragon_meat",
+      "recipeIds": [
+        "ends_delight:food_smelting/roasted_dragon_meat",
+        "sliceanddice:cutting/ends_delight/food/smoked_leg_to_meat",
+        "ends_delight:food_campfire_cooking/roasted_dragon_meat_campfire",
+        "ends_delight:food/smoked_leg_to_meat",
+        "ends_delight:food_smoking/roasted_dragon_meat_smoking"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:raw_dragon_meat_cuts",
+      "recipeIds": [
+        "ends_delight:food/raw_dragon_meat_cuts",
+        "sliceanddice:cutting/ends_delight/food/raw_dragon_meat_cuts"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:roasted_dragon_meat_cuts",
+      "recipeIds": [
+        "sliceanddice:cutting/ends_delight/food/roasted_dragon_meat_cuts",
+        "ends_delight:food_campfire_cooking/roasted_dragon_meat_cuts_campfire",
+        "ends_delight:food_smelting/roasted_dragon_meat_cuts",
+        "ends_delight:food/roasted_dragon_meat_cuts",
+        "ends_delight:food_smoking/roasted_dragon_meat_cuts_smoking"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:raw_ender_mite_meat",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:dried_endermite_meat",
+      "recipeIds": [
+        "ends_delight:food_smelting/dried_endermite_meat",
+        "ends_delight:food_campfire_cooking/dried_endermite_meat_campfire",
+        "ends_delight:food_smoking/dried_endermite_meat"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:enderman_gristle",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:chorus_sauce",
+      "recipeIds": [
+        "ends_delight:food/chorus_sauce",
+        "sliceanddice:cooking/ends_delight/food/chorus_sauce_0"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:shulker_omelette_mixture",
+      "recipeIds": [
+        "ends_delight:food/shulker_omelette_mixture"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:raw_ender_sausage",
+      "recipeIds": [
+        "ends_delight:food/raw_ender_sausage"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:dragon_leg_with_sauce",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:steamed_dragon_egg",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:dragon_meat_stew",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "ends_delight:grilled_shulker",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:tentacles",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:cut_tentacles",
+      "recipeIds": [
+        "oceansdelight:cutting/tentacles",
+        "sliceanddice:cutting/oceansdelight/cutting/tentacles"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:tentacle_on_a_stick",
+      "recipeIds": [
+        "oceansdelight:tentacle_on_a_stick"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:guardian_tail",
+      "recipeIds": [
+        "oceansdelight:cutting/guardian",
+        "sliceanddice:cutting/oceansdelight/cutting/guardian"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:cooked_guardian_tail",
+      "recipeIds": [
+        "oceansdelight:cooked_guardian_tail_from_smoking",
+        "oceansdelight:cooked_guardian_tail",
+        "oceansdelight:cooked_guardian_tail_from_campfire_cooking"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:bowl_of_guardian_soup",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:elder_guardian_slab",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:elder_guardian_slice",
+      "recipeIds": [
+        "oceansdelight:cutting/elder_guardian_slab",
+        "sliceanddice:cutting/oceansdelight/cutting/elder_guardian_slab"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:cooked_elder_guardian_slice",
+      "recipeIds": [
+        "oceansdelight:cooked_elder_guardian_slice_from_campfire_cooking",
+        "oceansdelight:cooked_elder_guardian_slice_from_smoking",
+        "oceansdelight:cooked_elder_guardian_slice"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:fugu_slice",
+      "recipeIds": [
+        "crabbersdelight:oceansdelight_fugu_conversion",
+        "sliceanddice:cutting/oceansdelight/cutting/pufferfish",
+        "oceansdelight:cutting/pufferfish"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "oceansdelight:stuffed_cod",
+      "recipeIds": [
+        "oceansdelight:stuffed_cod"
+      ],
+      "status": "raw_or_intermediate_excluded",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "delightful:chorus_pie_slice",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    },
+    {
+      "registryId": "delightful:chorus_muffin",
+      "recipeIds": [],
+      "status": "requires_serving_adapter_or_no_active_recipe",
+      "note": "Not added solely because edible; raw/cut/simple-roasted materials and preparation mixtures are not finished dishes. Dynamic feast servings require separate evidence."
+    }
+  ],
+  "regions": {
+    "overworld": 332,
+    "ocean": 42,
+    "nether": 18,
+    "end": 24
+  },
+  "runtimeValidation": "PASS: all 32 registered edible results with source recipes in actual final client"
+}
