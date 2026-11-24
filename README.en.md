@@ -6,7 +6,7 @@ A cozy medieval farming, cooking and village economy mod. Grow crops, taste dish
 
 [Русский](README.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Architecture](docs/architecture.md) · [Version recovery](docs/versioning.md)
 
-**Current local version: 0.2.12-alpha. GitHub publication is pending authentication.** Original workbench and Farmer’s Delight pot recipes work without prior knowledge; eating and verified manual cooking discover dishes. The active knowledge catalog contains 384 entries, not 384 individually tested recipes. Native books/autofill unlock after discovery; P6 remains enforced. [Support matrix, evidence and limitations](docs/native-recipes-0.2.12.md). Liquid authorship, unsupported block classes and JEI need further adapters. Native discovery currently grants no chef XP or high-quality manual seal; the existing HT kitchen retains its skill/minigame system.
+**Current local version:0.2.13-alpha. GitHub publication is pending authentication.** Four personal culinary encyclopedias show discovered dishes and actual supported recipe layouts.416 entries:332 Overworld,42 Ocean,18 Nether,24 End;413 have a supported display method. Safe one-time/partial book delivery and spare volumes for5 coins. Existing knowledge, economy and P6 remain intact. [Scope, evidence and limitations](docs/encyclopedias-0.2.13.md) · [Artist texture specification](docs/encyclopedia/texture-spec.md). The owner's final painted backgrounds are pending; functional themes are included.
 
 
 ## Requirements and installation

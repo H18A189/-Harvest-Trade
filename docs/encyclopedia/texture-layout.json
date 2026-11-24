@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "units": "source PNG pixels = logical GUI units before screen scaling",
+  "atlas": {
+    "width": 512,
+    "height": 256,
+    "aspect": "2:1",
+    "format": "RGBA PNG, sRGB, no blur"
+  },
+  "sampledBook": {
+    "x": 0,
+    "y": 0,
+    "width": 400,
+    "height": 240,
+    "aspect": "5:3"
+  },
+  "pages": {
+    "left": {
+      "x": 9,
+      "y": 8,
+      "width": 187,
+      "height": 224
+    },
+    "right": {
+      "x": 204,
+      "y": 8,
+      "width": 187,
+      "height": 224
+    }
+  },
+  "binding": {
+    "x": 196,
+    "y": 8,
+    "width": 8,
+    "height": 224
+  },
+  "unused": [
+    {
+      "x": 400,
+      "y": 0,
+      "width": 112,
+      "height": 256
+    },
+    {
+      "x": 0,
+      "y": 240,
+      "width": 400,
+      "height": 16
+    }
+  ],
+  "textSafeAreas": {
+    "left": {
+      "x": 20,
+      "y": 18,
+      "width": 164,
+      "height": 186
+    },
+    "right": {
+      "x": 222,
+      "y": 25,
+      "width": 159,
+      "height": 200
+    }
+  },
+  "title": {
+    "x": 20,
+    "y": 18,
+    "width": 150,
+    "height": 20
+  },
+  "footerNavigation": {
+    "y": 214,
+    "height": 16
+  },
+  "tabs": "Drawn separately: x=-23..6, y=16+25*i, height=23, i=0..7. Do not paint them into the PNG.",
+  "files": [
+    "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_overworld.png",
+    "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_ocean.png",
+    "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_nether.png",
+    "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_end.png"
+  ]
+}
