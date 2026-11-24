@@ -99,6 +99,7 @@ public final class Mentor {
                 if(configured.stream().noneMatch(row -> row.id().equals(id))) configured.add(configured.indexOf(bowls)+1,
                     new Offer(id,bowls.title(),bowls.description(),List.of(),Math.multiplyExact(bowls.microcoins(),multiplier),bowls.icon(),"supplies",16*multiplier));
             }
+            for(String region:harvesttrade.encyclopedia.Encyclopedias.REGIONS){String id=region+"_encyclopedia";if(configured.size()<64 && configured.stream().noneMatch(row->row.id().equals(id)))configured.add(new Offer(id,"item.harvesttrade."+id,"encyclopedia.harvesttrade.spare",List.of(),50000,"harvesttrade:"+id,"supplies",1));}
             offers=validate(configured);
             Files.writeString(file,gson.toJson(offers));
         } catch(Exception failure) {offers=List.of();com.mojang.logging.LogUtils.getLogger().error("Mentor catalog disabled: invalid configuration",failure);}

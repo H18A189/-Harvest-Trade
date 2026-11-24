@@ -1,6 +1,10 @@
 {
   "replace": false,
   "values": [
-    "harvesttrade:cookbook"
+    "harvesttrade:cookbook",
+    "harvesttrade:overworld_encyclopedia",
+    "harvesttrade:ocean_encyclopedia",
+    "harvesttrade:nether_encyclopedia",
+    "harvesttrade:end_encyclopedia"
   ]
 }

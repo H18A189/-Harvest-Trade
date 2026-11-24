@@ -18,6 +18,7 @@ public final class HarvestTrade {
     public HarvestTrade(FMLJavaModLoadingContext context) {
         harvesttrade.mentor.Mentor.register(context.getModEventBus());
         harvesttrade.cooking.Cooking.register(context.getModEventBus());
+        harvesttrade.encyclopedia.Encyclopedias.register(context.getModEventBus());
         ScalesRegistry.register(context.getModEventBus());
         TradingRegistry.register(context.getModEventBus());
         ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, EconomyConfig.SPEC);
