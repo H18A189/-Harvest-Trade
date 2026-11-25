@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "units": "source PNG pixels = logical GUI units before screen scaling",
   "atlas": {
     "width": 512,
@@ -78,5 +78,42 @@
     "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_ocean.png",
     "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_nether.png",
     "src/main/resources/assets/harvesttrade/textures/gui/encyclopedia_end.png"
-  ]
+  ],
+  "currentVersion": "0.2.13.1-alpha",
+  "themes": [
+    "overworld",
+    "ocean",
+    "nether",
+    "end",
+    "winemaking"
+  ],
+  "currentDynamicElements": {
+    "pageCounter": {
+      "centerX": 200,
+      "y": 10
+    },
+    "contentsTitle": {
+      "x": 20,
+      "y": 28,
+      "width": 150
+    },
+    "contentsRows": {
+      "y": 76,
+      "step": 22
+    },
+    "vanillaArrows": {
+      "leftX": 24,
+      "rightX": 353,
+      "y": 216,
+      "width": 23,
+      "height": 13
+    },
+    "description": {
+      "x": 23,
+      "y": 119,
+      "width": 154,
+      "lines": 8,
+      "scroll": "mouse wheel"
+    }
+  }
 }

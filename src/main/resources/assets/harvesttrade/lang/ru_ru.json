@@ -587,5 +587,7 @@
   "encyclopedia.harvesttrade.scroll_description": "Описание: прокрутка колёсиком",
   "encyclopedia.harvesttrade.ferment_time": "Брожение: %s с",
   "encyclopedia.harvesttrade.temperature": "Уровень температуры: %s",
-  "encyclopedia.harvesttrade.keg_authorship": "Бочонок: изучение при употреблении. Ручное авторство жидкости пока не подтверждается."
+  "encyclopedia.harvesttrade.keg_authorship": "Бочонок: изучение при употреблении. Ручное авторство жидкости пока не подтверждается.",
+  "encyclopedia.harvesttrade.fluid_in": "Вход: %s mB ",
+  "encyclopedia.harvesttrade.fluid_out": "Выход: %s mB "
 }

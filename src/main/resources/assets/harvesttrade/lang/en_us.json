@@ -587,5 +587,7 @@
   "encyclopedia.harvesttrade.scroll_description": "Description: scroll with wheel",
   "encyclopedia.harvesttrade.ferment_time": "Fermentation: %s s",
   "encyclopedia.harvesttrade.temperature": "Temperature level: %s",
-  "encyclopedia.harvesttrade.keg_authorship": "Keg: drink to discover. Manual fluid authorship is not verified yet."
+  "encyclopedia.harvesttrade.keg_authorship": "Keg: drink to discover. Manual fluid authorship is not verified yet.",
+  "encyclopedia.harvesttrade.fluid_in": "In: %s mB ",
+  "encyclopedia.harvesttrade.fluid_out": "Out: %s mB "
 }

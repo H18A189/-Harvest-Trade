@@ -1,3 +1,5 @@
+Current local release: **0.2.13.1-alpha**. Five supplied art themes,442 unique entries including33 winemaking/brewing drinks,416 supplied descriptions per language. Existing progress/IDs and P6 remain intact. BnC recipes have a read-only fermentation/pouring adapter; fluid manual authorship and custom Winery recipe layouts are not claimed. GitHub publication requires CLI authorization.
+
 ![Harvest & Trade](docs/images/banner.png)
 
 # Harvest & Trade

@@ -63,14 +63,14 @@ def original(r):
     return raw
 # Explicitly reviewed original products, not a substring classifier.
 groups = {
- 'wine':['croptopia:wine','ends_delight:chorus_fruit_wine','brewinandchewin:rice_wine','brewinandchewin:pale_jane'],
+ 'wine':[*['create_winery:'+x for x in ['bordeaux','cabernet_sauvignon','merlot','pinot_noir','zinfandel','rose','champaign','chardonnay','riesling']],'croptopia:wine','ends_delight:chorus_fruit_wine','brewinandchewin:rice_wine','brewinandchewin:pale_jane'],
  'beer':['croptopia:beer','brewinandchewin:beer','brewinandchewin:strongroot_ale','brewinandchewin:steel_toe_stout'],
- 'cider':['farmersdelight:apple_cider','trailandtales_delight:crystal_crabapple_cider'],
+ 'cider':['create_winery:cider','farmersdelight:apple_cider','trailandtales_delight:crystal_crabapple_cider'],
  'mead':['croptopia:mead','brewinandchewin:mead'],
  'other_drinks':['croptopia:rum','delightful:ender_nectar', *['brewinandchewin:'+x for x in ['vodka','egg_grog','glittering_grenadine','saccharine_rum','salty_folly','bloody_mary','red_rum','dread_nog','withering_dross']]]
 }
 drinks = {id:category for category,ids in groups.items() for id in ids}
-assert len(drinks)==23
+assert len(drinks)==33
 audited=[]
 for id,category in drinks.items():
     item=items[id]
@@ -83,7 +83,7 @@ for id,category in drinks.items():
         if source['type']=='brewinandchewin:keg_pouring' and raw.get('filling'):
             ferment += [r['id'] for r in recipes if r['type']=='brewinandchewin:fermenting' and original(r).get('result',{}).get('fluid')==raw.get('fluid')]
     if id.startswith(('brewinandchewin:','delightful:')): assert ferment,id
-    audited.append({'registryId':id,'category':category,'originalRegion':old_regions.get(id,'overworld'), 'moved':id in old_ids,'recipes':[r['id'] for r in sources],'fermenting':ferment,'evidence': 'original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe', 'review': 'nonalcoholic cider interpretation allowed as cider; kombucha is original BoozeItem with tipsy effect' if category=='cider' or id.endswith(':kombucha') else None})
+    audited.append({'registryId':id,'category':category,'originalRegion':old_regions.get(id), 'moved':id in old_ids,'recipes':[r['id'] for r in sources],'fermenting':ferment,'evidence': 'original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe', 'review': 'nonalcoholic cider interpretation allowed as cider; kombucha is original BoozeItem with tipsy effect' if category=='cider' or id.endswith(':kombucha') else None})
 knowledge=read(data/'culinary_knowledge.json')
 knowledge['dishes']=sorted(set(knowledge['dishes'])|set(drinks))
 write(data/'culinary_knowledge.json',knowledge)
@@ -105,4 +105,4 @@ if 'harvesttrade:winemaking_encyclopedia' not in books['values']:books['values']
 write(resources/'data/minecraft/tags/items/bookshelf_books.json',books)
 write(output/'art-validation.json',{'files':checks,'descriptionsPerLanguage':416,'sourceUnchanged':True})
 write(output/'drink-audit.json',{'drinks':audited,'missingDescriptions':sorted(set(drinks)-old_ids),'ordinaryBeveragesUnchanged':True,'regionalPoolsUnchangedForExistingItems':True})
-print('Imported35 PNG unchanged,832 descriptions; drinks23, moved7, added16; total432')
+print('Imported35 PNG unchanged,832 descriptions; drinks33, moved7, added26; total442')

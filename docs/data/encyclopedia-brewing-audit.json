@@ -1,0 +1,525 @@
+{
+  "drinks": [
+    {
+      "registryId": "croptopia:wine",
+      "category": "wine",
+      "originalRegion": "overworld",
+      "moved": true,
+      "recipes": [
+        "croptopia:wine"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "ends_delight:chorus_fruit_wine",
+      "category": "wine",
+      "originalRegion": "end",
+      "moved": true,
+      "recipes": [
+        "sliceanddice:cooking/ends_delight/food/chorus_fruit_wine_0",
+        "create_central_kitchen:filling/chorus_fruit_wine",
+        "ends_delight:food/chorus_fruit_wine"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "end"
+    },
+    {
+      "registryId": "brewinandchewin:rice_wine",
+      "category": "wine",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/rice_wine",
+        "brewinandchewin:filling/create/rice_wine"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/rice_wine_from_water"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:pale_jane",
+      "category": "wine",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/pale_jane",
+        "brewinandchewin:filling/create/pale_jane"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/pale_jane_from_rice_wine"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "croptopia:beer",
+      "category": "beer",
+      "originalRegion": "overworld",
+      "moved": true,
+      "recipes": [
+        "croptopia:beer"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:beer",
+      "category": "beer",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/beer",
+        "brewinandchewin:filling/create/beer"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/beer_from_water"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:strongroot_ale",
+      "category": "beer",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/strongroot_ale",
+        "brewinandchewin:pouring/strongroot_ale"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/strongroot_ale_from_beer"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:steel_toe_stout",
+      "category": "beer",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/steel_toe_stout",
+        "brewinandchewin:pouring/steel_toe_stout"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/steel_toe_stout_from_strongroot_ale"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "nether"
+    },
+    {
+      "registryId": "farmersdelight:apple_cider",
+      "category": "cider",
+      "originalRegion": "overworld",
+      "moved": true,
+      "recipes": [
+        "farmerscroptopia:farmersdelight/apple_cider",
+        "sliceanddice:cooking/farmersdelight/cooking/apple_cider_0",
+        "farmersdelight:cooking/apple_cider",
+        "create_central_kitchen:filling/apple_cider"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": "nonalcoholic cider interpretation allowed as cider; kombucha is original BoozeItem with tipsy effect",
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "trailandtales_delight:crystal_crabapple_cider",
+      "category": "cider",
+      "originalRegion": "overworld",
+      "moved": true,
+      "recipes": [
+        "trailandtales_delight:cooking/crystal_crabapple_cider",
+        "sliceanddice:cooking/trailandtales_delight/cooking/crystal_crabapple_cider_0"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": "nonalcoholic cider interpretation allowed as cider; kombucha is original BoozeItem with tipsy effect",
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "croptopia:mead",
+      "category": "mead",
+      "originalRegion": "overworld",
+      "moved": true,
+      "recipes": [
+        "croptopia:mead"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:mead",
+      "category": "mead",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/mead",
+        "brewinandchewin:pouring/mead"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/mead_from_honey"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "croptopia:rum",
+      "category": "other_drinks",
+      "originalRegion": "overworld",
+      "moved": true,
+      "recipes": [
+        "croptopia:rum"
+      ],
+      "fermenting": [],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "delightful:ender_nectar",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "delightful:integration/brewinandchewin/pouring/ender_nectar",
+        "delightful:integration/create/filling/ender_nectar"
+      ],
+      "fermenting": [
+        "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte",
+        "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte_and_chorus"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "requires_review"
+    },
+    {
+      "registryId": "brewinandchewin:vodka",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/vodka",
+        "brewinandchewin:pouring/vodka"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/vodka_from_water"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:egg_grog",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/egg_grog",
+        "brewinandchewin:filling/create/egg_grog"
+      ],
+      "fermenting": [
+        "delightful:integration/brewinandchewin/fermenting/egg_grog_from_milk_and_ginger"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:glittering_grenadine",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/glittering_grenadine",
+        "brewinandchewin:pouring/glittering_grenadine"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/glittering_grenadine_from_water"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "requires_review"
+    },
+    {
+      "registryId": "brewinandchewin:saccharine_rum",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/saccharine_rum",
+        "brewinandchewin:pouring/saccharine_rum"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/saccharine_rum_from_mead"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:salty_folly",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/salty_folly",
+        "brewinandchewin:filling/create/salty_folly"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/salty_folly_from_vodka"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "ocean"
+    },
+    {
+      "registryId": "brewinandchewin:bloody_mary",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/bloody_mary",
+        "brewinandchewin:filling/create/bloody_mary"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/bloody_mary_from_vodka"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "overworld"
+    },
+    {
+      "registryId": "brewinandchewin:red_rum",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/red_rum",
+        "brewinandchewin:pouring/red_rum"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/red_rum_from_bloody_mary"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "nether"
+    },
+    {
+      "registryId": "brewinandchewin:dread_nog",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:filling/create/dread_nog",
+        "brewinandchewin:pouring/dread_nog"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/dread_nog_from_egg_grog"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "nether"
+    },
+    {
+      "registryId": "brewinandchewin:withering_dross",
+      "category": "other_drinks",
+      "originalRegion": null,
+      "moved": false,
+      "recipes": [
+        "brewinandchewin:pouring/withering_dross",
+        "brewinandchewin:filling/create/withering_dross"
+      ],
+      "fermenting": [
+        "brewinandchewin:fermenting/withering_dross_from_salty_folly"
+      ],
+      "evidence": "original runtime item, active recipe; BnC booze effects/fermentation or original named drink recipe",
+      "review": null,
+      "geographicRegion": "nether"
+    },
+    {
+      "registryId": "create_winery:bordeaux",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:bordeaux_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:cabernet_sauvignon",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:cabernet_sauvignon_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:merlot",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:merlot_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:pinot_noir",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:pinot_noir_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:zinfandel",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:zinfandel_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:rose",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:rose_recipe",
+        "create_winery:rose_recipe_2"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:champaign",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:champaign_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:chardonnay",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:chardonnay_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:riesling",
+      "category": "wine",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:riesling_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    },
+    {
+      "registryId": "create_winery:cider",
+      "category": "cider",
+      "originalRegion": null,
+      "geographicRegion": "overworld",
+      "moved": false,
+      "recipes": [
+        "create_winery:cider_recipe"
+      ],
+      "fermenting": [],
+      "evidence": "actual edible item; active original Winery maturing recipe; apples or grape pomace, not a guessed keg recipe",
+      "review": "custom unregistered recipe types require review; no manual authorship adapter"
+    }
+  ],
+  "missingDescriptions": [
+    "brewinandchewin:beer",
+    "brewinandchewin:bloody_mary",
+    "brewinandchewin:dread_nog",
+    "brewinandchewin:egg_grog",
+    "brewinandchewin:glittering_grenadine",
+    "brewinandchewin:mead",
+    "brewinandchewin:pale_jane",
+    "brewinandchewin:red_rum",
+    "brewinandchewin:rice_wine",
+    "brewinandchewin:saccharine_rum",
+    "brewinandchewin:salty_folly",
+    "brewinandchewin:steel_toe_stout",
+    "brewinandchewin:strongroot_ale",
+    "brewinandchewin:vodka",
+    "brewinandchewin:withering_dross",
+    "create_winery:bordeaux",
+    "create_winery:cabernet_sauvignon",
+    "create_winery:champaign",
+    "create_winery:chardonnay",
+    "create_winery:cider",
+    "create_winery:merlot",
+    "create_winery:pinot_noir",
+    "create_winery:riesling",
+    "create_winery:rose",
+    "create_winery:zinfandel",
+    "delightful:ender_nectar"
+  ],
+  "ordinaryBeveragesUnchanged": true,
+  "regionalPoolsUnchangedForExistingItems": true,
+  "excluded": [
+    {
+      "registryId": "brewinandchewin:kombucha",
+      "reason": "registered booze/pouring/filling, but no active fermentation/other source of its fluid in existing runtime; circular fill/empty is not production"
+    }
+  ]
+}

@@ -430,5 +430,15 @@
   "veggiesdelight:stuffed_zucchinis": "overworld",
   "veggiesdelight:turnip_beef_stew": "overworld",
   "veggiesdelight:turnip_cake": "overworld",
-  "veggiesdelight:turnip_water": "overworld"
+  "veggiesdelight:turnip_water": "overworld",
+  "create_winery:bordeaux": "overworld",
+  "create_winery:cabernet_sauvignon": "overworld",
+  "create_winery:merlot": "overworld",
+  "create_winery:pinot_noir": "overworld",
+  "create_winery:zinfandel": "overworld",
+  "create_winery:rose": "overworld",
+  "create_winery:champaign": "overworld",
+  "create_winery:chardonnay": "overworld",
+  "create_winery:riesling": "overworld",
+  "create_winery:cider": "overworld"
 }

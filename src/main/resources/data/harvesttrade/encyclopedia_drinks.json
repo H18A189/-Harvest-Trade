@@ -21,5 +21,15 @@
   "brewinandchewin:bloody_mary": "other_drinks",
   "brewinandchewin:red_rum": "other_drinks",
   "brewinandchewin:dread_nog": "other_drinks",
-  "brewinandchewin:withering_dross": "other_drinks"
+  "brewinandchewin:withering_dross": "other_drinks",
+  "create_winery:bordeaux": "wine",
+  "create_winery:cabernet_sauvignon": "wine",
+  "create_winery:merlot": "wine",
+  "create_winery:pinot_noir": "wine",
+  "create_winery:zinfandel": "wine",
+  "create_winery:rose": "wine",
+  "create_winery:champaign": "wine",
+  "create_winery:chardonnay": "wine",
+  "create_winery:riesling": "wine",
+  "create_winery:cider": "cider"
 }
