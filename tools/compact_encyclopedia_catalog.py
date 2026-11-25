@@ -31,7 +31,7 @@ for row in live:
             signature=json.dumps(group,sort_keys=True);gid=group_ids.get(signature)
             if gid is None:gid='g'+str(len(groups));groups[gid]=group;group_ids[signature]=gid
             inputs.append(gid)
-        recipe.update({'type':method['recipeType'],'inputs':inputs})
+        recipe.update({'type':method['recipeType'],'serializer':original.get(recipe_id,{}).get('serializer'),'inputs':inputs})
         if recipe['status']!='supported':recipe['originalResourceJson']=original.get(recipe_id,{}).get('activeResourceJson');recipe['note']='requires_review: preserved source, no invented slot/fluid scheme'
         recipes[recipe_id]=recipe
     entries.append(entry)
