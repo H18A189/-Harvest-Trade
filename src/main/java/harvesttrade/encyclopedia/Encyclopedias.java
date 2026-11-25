@@ -24,14 +24,14 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import net.minecraftforge.registries.*;
 @Mod.EventBusSubscriber(modid="harvesttrade")
 public final class Encyclopedias {
- public static final List<String> REGIONS=List.of("overworld","ocean","nether","end");
+ public static final List<String> REGIONS=List.of("overworld","ocean","nether","end","winemaking");
  public static final String GIVEN="harvesttrade_encyclopedias_given";
  public static final DeferredRegister<Item> ITEMS=DeferredRegister.create(ForgeRegistries.ITEMS,"harvesttrade");
  public static final Map<String,RegistryObject<Item>> BOOKS=new LinkedHashMap<>();
  static{for(String region:REGIONS)BOOKS.put(region,ITEMS.register(region+"_encyclopedia",()->new Encyclopedia(region)));}
  public static final DeferredRegister<MenuType<?>> MENUS=DeferredRegister.create(ForgeRegistries.MENU_TYPES,"harvesttrade");
  public static final RegistryObject<MenuType<Menu>> MENU=MENUS.register("encyclopedia",()->IForgeMenuType.create(Menu::new));
- public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(new ResourceLocation("harvesttrade","encyclopedia"),()->"1","1"::equals,"1"::equals);
+ public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(new ResourceLocation("harvesttrade","encyclopedia"),()->"2","2"::equals,"2"::equals);
  public static final Gson GSON=new Gson();
  public record Request(int container,long token,int number){static void write(Request p,FriendlyByteBuf b){b.writeInt(p.container);b.writeLong(p.token);b.writeInt(p.number);}static Request read(FriendlyByteBuf b){return new Request(b.readInt(),b.readLong(),b.readInt());}}
  public record Data(int container,long token,boolean contents,String json){static void write(Data p,FriendlyByteBuf b){b.writeInt(p.container);b.writeLong(p.token);b.writeBoolean(p.contents);b.writeUtf(p.json,524288);}static Data read(FriendlyByteBuf b){return new Data(b.readInt(),b.readLong(),b.readBoolean(),b.readUtf(524288));}}
@@ -50,11 +50,11 @@ public final class Encyclopedias {
   Menu(int id,Inventory inv,String region,long token){super(MENU.get(),id);if(!REGIONS.contains(region))throw new IllegalArgumentException("Invalid region");this.owner=inv.player;this.region=region;this.token=token;}
   @Override public boolean stillValid(Player p){return p==owner && p.isAlive() && (p.level().isClientSide || (p.getInventory().items.stream().anyMatch(s->s.is(BOOKS.get(region).get())) || p.getOffhandItem().is(BOOKS.get(region).get())));}
   @Override public ItemStack quickMoveStack(Player p,int slot){return ItemStack.EMPTY;}
-  public void request(ServerPlayer p,int number){if(number<0 || number>EncyclopediaCatalog.ids(p,region).size())return;long now=p.serverLevel().getGameTime();if(now-requestedAt<2)return;requestedAt=now;Object view=number==0?EncyclopediaCatalog.contents(p,region):EncyclopediaCatalog.page(p,region,number);if(view!=null)CHANNEL.send(PacketDistributor.PLAYER.with(()->p),new Data(containerId,token,number==0,GSON.toJson(view)));}
+  public void request(ServerPlayer p,int number){if(number<0 || number>100000)return;long now=p.serverLevel().getGameTime();if(now-requestedAt<2)return;requestedAt=now;Object view=number==0?EncyclopediaCatalog.contents(p,region):EncyclopediaCatalog.page(p,region,number);if(view!=null)CHANNEL.send(PacketDistributor.PLAYER.with(()->p),new Data(containerId,token,number==0,GSON.toJson(view)));}
  }
  /** One player-save record contains inventory and delivery mask, including partial delivery. */
- public static void deliver(ServerPlayer p){if(p instanceof net.minecraftforge.common.util.FakePlayer || !p.isAlive() || p.isSpectator() || p.hasDisconnected())return;var d=p.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);int mask=d.getInt(GIVEN)&15;if(mask==15)return;
-  for(int i=0;i<4;i++)if((mask&(1<<i))==0){var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(p);var after=harvesttrade.trading.PlayerTradeTransaction.insert(p,before,new ItemStack(BOOKS.get(REGIONS.get(i)).get()),1);if(after==null)break;if(!harvesttrade.trading.PlayerTradeTransaction.commit(p,before,after,()->true))break;mask|=1<<i;d=p.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);d.putInt(GIVEN,mask);p.getPersistentData().put(Player.PERSISTED_NBT_TAG,d);}
+ public static void deliver(ServerPlayer p){if(p instanceof net.minecraftforge.common.util.FakePlayer || !p.isAlive() || p.isSpectator() || p.hasDisconnected())return;var d=p.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);int mask=d.getInt(GIVEN)&31;if(mask==31)return;
+  for(int i=0;i<REGIONS.size();i++)if((mask&(1<<i))==0){var before=harvesttrade.trading.PlayerTradeTransaction.snapshot(p);var after=harvesttrade.trading.PlayerTradeTransaction.insert(p,before,new ItemStack(BOOKS.get(REGIONS.get(i)).get()),1);if(after==null)break;if(!harvesttrade.trading.PlayerTradeTransaction.commit(p,before,after,()->true))break;mask|=1<<i;d=p.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);d.putInt(GIVEN,mask);p.getPersistentData().put(Player.PERSISTED_NBT_TAG,d);}
  }
  @SubscribeEvent public static void reload(net.minecraftforge.event.OnDatapackSyncEvent e){if(e.getPlayer()==null)EncyclopediaCatalog.invalidate();}
  @SubscribeEvent public static void stopped(net.minecraftforge.event.server.ServerStoppedEvent e){EncyclopediaCatalog.invalidate();}
