@@ -1,0 +1,158 @@
+[
+  {
+    "registryId": "brewinandchewin:beer",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.beer",
+    "nameRu": "Пиво",
+    "nameEn": "Beer"
+  },
+  {
+    "registryId": "brewinandchewin:bloody_mary",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.bloody_mary",
+    "nameRu": "Кровавая Мэри",
+    "nameEn": "Bloody Mary"
+  },
+  {
+    "registryId": "brewinandchewin:dread_nog",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.dread_nog",
+    "nameRu": "Ужасный ног",
+    "nameEn": "Dread Nog"
+  },
+  {
+    "registryId": "brewinandchewin:egg_grog",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.egg_grog",
+    "nameRu": "Яичный грог",
+    "nameEn": "Egg Grog"
+  },
+  {
+    "registryId": "brewinandchewin:glittering_grenadine",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.glittering_grenadine",
+    "nameRu": "Сверкающий гренадин",
+    "nameEn": "Glittering Grenadine"
+  },
+  {
+    "registryId": "brewinandchewin:mead",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.mead",
+    "nameRu": "Медовуха",
+    "nameEn": "Mead"
+  },
+  {
+    "registryId": "brewinandchewin:pale_jane",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.pale_jane",
+    "nameRu": "Бледная Джейн",
+    "nameEn": "Pale Jane"
+  },
+  {
+    "registryId": "brewinandchewin:red_rum",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.red_rum",
+    "nameRu": "Красный ром",
+    "nameEn": "Red Rum"
+  },
+  {
+    "registryId": "brewinandchewin:rice_wine",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.rice_wine",
+    "nameRu": "Рисовое вино",
+    "nameEn": "Rice Wine"
+  },
+  {
+    "registryId": "brewinandchewin:saccharine_rum",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.saccharine_rum",
+    "nameRu": "Сахариновый ром",
+    "nameEn": "Saccharine Rum"
+  },
+  {
+    "registryId": "brewinandchewin:salty_folly",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.salty_folly",
+    "nameRu": "Солёная глупость",
+    "nameEn": "Salty Folly"
+  },
+  {
+    "registryId": "brewinandchewin:steel_toe_stout",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.steel_toe_stout",
+    "nameRu": "Стаут «Стальной носок»",
+    "nameEn": "Steel-Toe Stout"
+  },
+  {
+    "registryId": "brewinandchewin:strongroot_ale",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.strongroot_ale",
+    "nameRu": "Крепкий корневой эль",
+    "nameEn": "Strongroot Ale"
+  },
+  {
+    "registryId": "brewinandchewin:vodka",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.vodka",
+    "nameRu": "Водка",
+    "nameEn": "Vodka"
+  },
+  {
+    "registryId": "brewinandchewin:withering_dross",
+    "key": "encyclopedia.harvesttrade.flavor.brewinandchewin.withering_dross",
+    "nameRu": "Иссушающий шлак",
+    "nameEn": "Withering Dross"
+  },
+  {
+    "registryId": "create_winery:bordeaux",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.bordeaux",
+    "nameRu": "Бордо",
+    "nameEn": "Bordeaux"
+  },
+  {
+    "registryId": "create_winery:cabernet_sauvignon",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.cabernet_sauvignon",
+    "nameRu": "Каберне-совиньон",
+    "nameEn": "Cabernet Sauvignon"
+  },
+  {
+    "registryId": "create_winery:champaign",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.champaign",
+    "nameRu": "Шампанское",
+    "nameEn": "Champaign"
+  },
+  {
+    "registryId": "create_winery:chardonnay",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.chardonnay",
+    "nameRu": "Шардоне",
+    "nameEn": "Chardonnay"
+  },
+  {
+    "registryId": "create_winery:cider",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.cider",
+    "nameRu": "Сидр",
+    "nameEn": "Cider"
+  },
+  {
+    "registryId": "create_winery:merlot",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.merlot",
+    "nameRu": "Мерло",
+    "nameEn": "Merlot"
+  },
+  {
+    "registryId": "create_winery:pinot_noir",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.pinot_noir",
+    "nameRu": "Пино Нуар",
+    "nameEn": "Pinot Noir"
+  },
+  {
+    "registryId": "create_winery:riesling",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.riesling",
+    "nameRu": "Рислинг",
+    "nameEn": "Riesling"
+  },
+  {
+    "registryId": "create_winery:rose",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.rose",
+    "nameRu": "Розе",
+    "nameEn": "Rosé"
+  },
+  {
+    "registryId": "create_winery:zinfandel",
+    "key": "encyclopedia.harvesttrade.flavor.create_winery.zinfandel",
+    "nameRu": "Зинфандель",
+    "nameEn": "Zinfandel"
+  },
+  {
+    "registryId": "delightful:ender_nectar",
+    "key": "encyclopedia.harvesttrade.flavor.delightful.ender_nectar",
+    "nameRu": "Эндер-нектар",
+    "nameEn": "Ender Nectar"
+  }
+]

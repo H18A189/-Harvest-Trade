@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "version": "0.2.13.1-alpha",
+  "sourceCommit": "a142df842069d86c8236f5be602cce8401265f54",
+  "freshCheck": {
+    "command": "gradlew.bat build --offline --console=plain",
+    "java": 17,
+    "result": "BUILD SUCCESSFUL",
+    "assertions": {
+      "verifyChef": 1445,
+      "verifyCooking": 12,
+      "verifyEncyclopediaResources": 1362,
+      "verifyFoodMarket": 144,
+      "verifyInventoryPlan": 270767,
+      "verifyLabels": 68,
+      "verifyLayouts": 1422,
+      "verifyMentor": 29,
+      "verifyProduction": 46,
+      "verifyRoundTargets": 600003,
+      "verifySupplies": 11
+    },
+    "assertionsTotal": 875309,
+    "verifyMarketMath": "PASS",
+    "minecraftLaunched": false
+  },
+  "historicalGameEvidence": [
+    "docs/p6.md",
+    "docs/manual-testing.md",
+    "docs/transactions-0.2.10.md",
+    "docs/knowledge-pilot-0.2.11.md",
+    "docs/native-recipes-0.2.12.md",
+    "docs/encyclopedias-0.2.13.md",
+    "docs/encyclopedia-art-0.2.13.1.md"
+  ],
+  "unverified": [
+    "simultaneous remote trading clients",
+    "all food preparations",
+    "manual fluid authorship",
+    "all dynamic machine paths",
+    "JEI",
+    "Lootr",
+    "future modpack"
+  ]
+}

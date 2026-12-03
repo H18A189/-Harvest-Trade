@@ -1,0 +1,877 @@
+{
+  "baseCodeCommit": "a142df842069d86c8236f5be602cce8401265f54",
+  "scope": "All77 main Java files and12 test Java files; automatically read, hashed and indexed; see docs/SOURCES.md for audit limits",
+  "files": [
+    {
+      "path": "src/main/java/harvesttrade/block/ScalesRegistry.java",
+      "sha256": "3d0a0c42aa748e3378d0b7bcbfb68fd7c30cd7c994aa49a6c573c3828a80e647",
+      "bytes": 1904,
+      "lines": 43,
+      "classes": [
+        "ScalesRegistry"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/block/TradingScalesBlock.java",
+      "sha256": "e3a8f8e0b08a25f4c3f51d11cc59d83c0e7dda91cda6c337ea39a98b5fd4f4a2",
+      "bytes": 4327,
+      "lines": 96,
+      "classes": [
+        "TradingScalesBlock"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/client/BuyerScreen.java",
+      "sha256": "bf22f12d435079690267861050f951802d938a3e66d26383416a792271132b3d",
+      "bytes": 4262,
+      "lines": 32,
+      "classes": [
+        "BuyerScreen"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/client/ProfessionLabelRules.java",
+      "sha256": "0ed2c7d53fe52845a257977025d1b9d38958d39913a54e2d8bda5a8d12bad282",
+      "bytes": 710,
+      "lines": 9,
+      "classes": [
+        "ProfessionLabelRules"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/client/ProfessionLabels.java",
+      "sha256": "16b375b765ba26e693516a149fb8ffc73ee99ae755b326cfd2fa19eeea8c6bd8",
+      "bytes": 1904,
+      "lines": 30,
+      "classes": [
+        "ProfessionLabels"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/client/TradingScreens.java",
+      "sha256": "9a5bccd19bf2aa8b2ebea4624660a531d1850f61a7517774931338ca5c4f3a54",
+      "bytes": 766,
+      "lines": 20,
+      "classes": [
+        "TradingScreens"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/client/UiArt.java",
+      "sha256": "e4c883d22cb3398668733a314259b4fda1ef95ae46b08cb6406452c42530d8ba",
+      "bytes": 2107,
+      "lines": 27,
+      "classes": [
+        "UiArt"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/client/UiButton.java",
+      "sha256": "27d675f243a426c3ecf6ec26e4284c8951d7359c93e84ea84fec513f03c6ab2b",
+      "bytes": 1291,
+      "lines": 19,
+      "classes": [
+        "UiButton"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/config/ClientConfig.java",
+      "sha256": "133deb93cac70b4c49af3a42f83cf93a314c6a4edc57bd0da9348cd13590a646",
+      "bytes": 572,
+      "lines": 14,
+      "classes": [
+        "ClientConfig"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/ChefProgress.java",
+      "sha256": "c11304b7910917898184e4c309bb517ed3f0f7a3c3fb04ad72d2a8dfa474e4b7",
+      "bytes": 3689,
+      "lines": 53,
+      "classes": [
+        "ChefProgress",
+        "ExperienceAward"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CookbookScreen.java",
+      "sha256": "872fe5f6d9d768949345c0960bbd8bd1e3c3d03061dd19f17616aafca4a6257c",
+      "bytes": 5860,
+      "lines": 37,
+      "classes": [
+        "CookbookScreen",
+        "Events"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/Cooking.java",
+      "sha256": "7da37cf64f81d3e248f83c8378a674f6377bc5e11f71ae3956003d87ee6ffbea",
+      "bytes": 20819,
+      "lines": 252,
+      "classes": [
+        "Cooking",
+        "Settings",
+        "Choice",
+        "Action",
+        "Menu"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CookingMath.java",
+      "sha256": "038d4ab683caeb70515ba1b901219e19bde0724bfab88eac6b8346a92f233e77",
+      "bytes": 974,
+      "lines": 19,
+      "classes": [
+        "CookingMath"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CookingRules.java",
+      "sha256": "cababf381eed2cfc612c6a54e5abc424bc1bce921e0dca5526349e2c97c0dac6",
+      "bytes": 4845,
+      "lines": 64,
+      "classes": [
+        "CookingRules",
+        "Rank",
+        "Config"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CookingScreen.java",
+      "sha256": "9224cf0ae936be2777a0180d9540a43c907473d209bb63e8c0602958a13da6a0",
+      "bytes": 6328,
+      "lines": 39,
+      "classes": [
+        "CookingScreen",
+        "Setup"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CookingTooltips.java",
+      "sha256": "fad807593b38a2ff5ef136ed1c27768b22551e0d6a99924a3a43a01fc6b2ef49",
+      "bytes": 3366,
+      "lines": 45,
+      "classes": [
+        "CookingTooltips",
+        "Cached"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CulinaryKnowledge.java",
+      "sha256": "e8a0937304c13a3f05d94336667c24334d6879ae348d4a164b9a82620273d242",
+      "bytes": 5197,
+      "lines": 67,
+      "classes": [
+        "CulinaryKnowledge"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/CulinaryLayouts.java",
+      "sha256": "bb70976a29a29a79f63f644443444c10c4c2d96705c5e8a1bd856c49ad31bd79",
+      "bytes": 8209,
+      "lines": 88,
+      "classes": [
+        "CulinaryLayouts",
+        "Layout",
+        "Config"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/FoodProvenance.java",
+      "sha256": "d1093cee0bd1f1ffe7148dd643e1aceb96f4c10eebc18655393a167dab3831a0",
+      "bytes": 5773,
+      "lines": 71,
+      "classes": [
+        "FoodProvenance",
+        "Origin",
+        "Assessment"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/FoodVerification.java",
+      "sha256": "41f37aa3098d17113112608797e1a9edecc771c18754dabc9155aa00c81494ec",
+      "bytes": 2847,
+      "lines": 43,
+      "classes": [
+        "FoodVerification",
+        "Inspect",
+        "Verdict",
+        "Verified"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/LayoutRules.java",
+      "sha256": "bbbaec0e4be66ff6f2161ec72d169602b1b162e3a3cead51002eb1f69a34230c",
+      "bytes": 1251,
+      "lines": 23,
+      "classes": [
+        "LayoutRules"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/RecipeBooks.java",
+      "sha256": "9a92e24243b398660729fa59fcea60f39a046bd9c388a2c250c7565af7e40b4b",
+      "bytes": 3850,
+      "lines": 42,
+      "classes": [
+        "RecipeBooks",
+        "View",
+        "ReadKnown",
+        "Opened"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/cooking/RoundTargets.java",
+      "sha256": "81fd4e7370429df6ec02d9d7d526f13aaf327ba95a129ff1255c3c649155cc1d",
+      "bytes": 962,
+      "lines": 14,
+      "classes": [
+        "RoundTargets"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/core/HarvestTrade.java",
+      "sha256": "7d750d635ba2c29217da3d2b7d056064b31dcca9d36f1d424f4c625eb7099e91",
+      "bytes": 1343,
+      "lines": 28,
+      "classes": [
+        "HarvestTrade"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/currency/CurrencyAdapter.java",
+      "sha256": "1145026c8a16f36f7068d1551b3e9db940f22bada1b765b5376a3c6a84393cec",
+      "bytes": 712,
+      "lines": 19,
+      "classes": [
+        "CurrencyAdapter"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/currency/MicroMoney.java",
+      "sha256": "9ff317275a43a4f3eb0dc394a169869caf335dfd615bf92a369ae1f54bad7f51",
+      "bytes": 670,
+      "lines": 16,
+      "classes": [
+        "MicroMoney",
+        "Balance"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/currency/TestWalletCurrency.java",
+      "sha256": "ab0c5a5cba6ca4a91d872b4197f045aad33ed89fa3d26191a1a3e3bce0e421f0",
+      "bytes": 2767,
+      "lines": 58,
+      "classes": [
+        "TestWalletCurrency"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/EconomyConfig.java",
+      "sha256": "205cf9b40686dddafcec681718b17889195cf3a0ec7d0acdcb2a623a8afb0b1e",
+      "bytes": 1052,
+      "lines": 31,
+      "classes": [
+        "EconomyConfig"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/MarketMath.java",
+      "sha256": "3f75d833260ac3de152bc7a17ea0cbcdf71110b50547f90620b8f3c9513e8c07",
+      "bytes": 1422,
+      "lines": 45,
+      "classes": [
+        "MarketMath",
+        "Batch"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/TradeOffer.java",
+      "sha256": "1307ba55906e1d9c78e0fc6ac8423e445536bd2b95c9a391d58baa6435132ef9",
+      "bytes": 875,
+      "lines": 42,
+      "classes": [
+        "TradeOffer"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/TradeService.java",
+      "sha256": "8819dc735dc382b3af1411a694f02cbdacbd637b4778517056a4bf606293be2c",
+      "bytes": 2995,
+      "lines": 69,
+      "classes": [
+        "TradeService",
+        "Sale",
+        "Result"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/VillageMarketData.java",
+      "sha256": "434ed548fbd3a84a1837aa1d9a2c5e9a74610eb950d7a8d354647ea38986c636",
+      "bytes": 5091,
+      "lines": 134,
+      "classes": [
+        "VillageMarketData",
+        "Market"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/food/FoodMarket.java",
+      "sha256": "bbf3eb317f90ae64654ab78896bd0dd83bde668d4aad73fc6fd838b20798c698",
+      "bytes": 7848,
+      "lines": 153,
+      "classes": [
+        "FoodMarket",
+        "Quality",
+        "Product",
+        "Account",
+        "Quote",
+        "State",
+        "Result"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/food/FoodMarkets.java",
+      "sha256": "2cdb9e4d7697e98852b9c330f762fde93392df6db94f06548460bd0b1da20b62",
+      "bytes": 5346,
+      "lines": 99,
+      "classes": [
+        "FoodMarkets",
+        "Entry"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/food/PlayerFoodFixture.java",
+      "sha256": "b756fc440ce68b697dc32d3c5db50572886a7581a77c100c4163029373d3aa1e",
+      "bytes": 1842,
+      "lines": 32,
+      "classes": [
+        "PlayerFoodFixture"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/economy/food/VerifiedFoodAccount.java",
+      "sha256": "5a83252a6ef870e2b97fe7bcee292be3d0e6b05327833d30e365952f9cac929a",
+      "bytes": 1792,
+      "lines": 27,
+      "classes": [
+        "VerifiedFoodAccount"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/encyclopedia/BrewingView.java",
+      "sha256": "d4f4726c9c0f17312c32531aadeb12864e8307604b2cb99de6e8368144c2970a",
+      "bytes": 2756,
+      "lines": 34,
+      "classes": [
+        "BrewingView",
+        "Details"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/encyclopedia/EncyclopediaCatalog.java",
+      "sha256": "5f481984b5e7e8c0acb44e572f51e33664bbfd69dc7417fd7c7e67b79e5bd8da",
+      "bytes": 8435,
+      "lines": 53,
+      "classes": [
+        "EncyclopediaCatalog"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/encyclopedia/EncyclopediaData.java",
+      "sha256": "7dfb07e95e1b237bbc16949cf10a60e83e0a2090587e05df62987bd599a88aa5",
+      "bytes": 930,
+      "lines": 12,
+      "classes": [
+        "EncyclopediaData",
+        "Input",
+        "Fluid",
+        "Variant",
+        "Row",
+        "Contents",
+        "Page"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/encyclopedia/EncyclopediaScreen.java",
+      "sha256": "bdd1edc1905d03c95c6fe42f3410b598257ab2b4083ac0c2f2d61b471b1efb96",
+      "bytes": 17187,
+      "lines": 88,
+      "classes": [
+        "EncyclopediaScreen",
+        "Hit",
+        "Setup",
+        "Events"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/encyclopedia/Encyclopedias.java",
+      "sha256": "35ee371297f6dbe3afb2a43b9a875901b425d7f442e7b7c5ae5ad5a380685222",
+      "bytes": 7709,
+      "lines": 65,
+      "classes": [
+        "Encyclopedias",
+        "Request",
+        "Data",
+        "Received",
+        "Encyclopedia",
+        "Menu",
+        "contains"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mentor/Mentor.java",
+      "sha256": "f301b3615862e9355ce54c879aa8288bf2122bee76ac6844640622604fa2e5bc",
+      "bytes": 19474,
+      "lines": 229,
+      "classes": [
+        "Mentor",
+        "Offer",
+        "Secret",
+        "Cookbook",
+        "Buy",
+        "Menu"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mentor/MentorRules.java",
+      "sha256": "dfbb96f1f60307015d51fea3653b0de4479eb363f30f18b950b9a61f21debdaa",
+      "bytes": 2522,
+      "lines": 45,
+      "classes": [
+        "MentorRules"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mentor/MentorScreen.java",
+      "sha256": "83053606db5eb09d99a4f4b1a69e86573a557960a4f6827eebb12bca63505a40",
+      "bytes": 7099,
+      "lines": 48,
+      "classes": [
+        "MentorScreen",
+        "Setup"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mentor/RecipeRestrictions.java",
+      "sha256": "61a1c452d45c960184f7cdc28abfeca7dbab06c560639a16e2568e7c70753d71",
+      "bytes": 5941,
+      "lines": 66,
+      "classes": [
+        "RecipeRestrictions",
+        "Config"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mentor/SupplyMath.java",
+      "sha256": "5ff9a94a8d4485e75aabd2f9655b1eb923a7230a1480e73f72112555c1a2a509",
+      "bytes": 1157,
+      "lines": 21,
+      "classes": [
+        "SupplyMath"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/BoardMixin.java",
+      "sha256": "3aeb3695c909a980b31736f04cc1fd42b014e157203eb68bae6c2b6b3b2ef325",
+      "bytes": 926,
+      "lines": 12,
+      "classes": [
+        "BoardMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/CraftingGuardMixin.java",
+      "sha256": "30e523baaddaa5c08a178b02474d2abbaec24d72ad74c59f3f801e66463eeffa",
+      "bytes": 985,
+      "lines": 13,
+      "classes": [
+        "CraftingGuardMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/HandlerChangesMixin.java",
+      "sha256": "afef2307a4fc735f622f8d6a17c9ff83a5ea04e82fc35008d245c67af50f47aa",
+      "bytes": 1100,
+      "lines": 12,
+      "classes": [
+        "HandlerChangesMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/ManualClickMixin.java",
+      "sha256": "611ba50cc93765c1a03d3534c9c6503926fabbaa96a4b2df7691f4b478c897e7",
+      "bytes": 813,
+      "lines": 11,
+      "classes": [
+        "ManualClickMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/ManualPlacementMixin.java",
+      "sha256": "46a495468ad575ae50631f8d0b93ed311be33594f39dd4cfb8744b910b069636",
+      "bytes": 989,
+      "lines": 12,
+      "classes": [
+        "ManualPlacementMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/NativeMixinPlugin.java",
+      "sha256": "4d3c49d5b36b4fcaface6e0b293025db4b4101bb694b9f3bbc0429b2f9923bde",
+      "bytes": 804,
+      "lines": 11,
+      "classes": [
+        "NativeMixinPlugin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/NativeRecipeMixin.java",
+      "sha256": "e694bc1efe66a7f5fa0435ff2ff3285bc98bcadc808c0266be31dcbba2216e1c",
+      "bytes": 1020,
+      "lines": 12,
+      "classes": [
+        "NativeRecipeMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/OutputMixin.java",
+      "sha256": "ede2f0eb07a08f6e4a3bc0835ecf75ae93855fa369ea23f4107ad7c4b9e0599d",
+      "bytes": 1005,
+      "lines": 12,
+      "classes": [
+        "OutputMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/PotMixin.java",
+      "sha256": "b89dc7ac4cb0cd929821a266e5aea570ee81ccfd06520f450846eea1bbe8d28f",
+      "bytes": 1618,
+      "lines": 14,
+      "classes": [
+        "PotMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/PotRemovalMixin.java",
+      "sha256": "9db5f9e0aedb7d84c67665420c1f3c78dac2be84712228f8721f2a883a200892",
+      "bytes": 823,
+      "lines": 11,
+      "classes": [
+        "PotRemovalMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/RecipeBookGuardMixin.java",
+      "sha256": "22ae53d9f411ba053f46b7541e85b6b849c9708c951f611291e34edc7d0abd4e",
+      "bytes": 1237,
+      "lines": 15,
+      "classes": [
+        "RecipeBookGuardMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/RecipePlacementMixin.java",
+      "sha256": "2f67bda5ac419fff541f1f5d0111dbab34da752670d1879aa05ad113d390adeb",
+      "bytes": 862,
+      "lines": 11,
+      "classes": [
+        "RecipePlacementMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/mixin/SkilletMixin.java",
+      "sha256": "f014662373027f6026f9b78fcfa220e1475307f7aea180e567be8cc90a4dbfd0",
+      "bytes": 940,
+      "lines": 12,
+      "classes": [
+        "SkilletMixin"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/nativecooking/KnowledgeCatalog.java",
+      "sha256": "082cd77cb0e5aca350c5411e3a3c739f439b3ba9fd6664b89e43f1b76b95ad31",
+      "bytes": 2509,
+      "lines": 25,
+      "classes": [
+        "KnowledgeCatalog"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/nativecooking/NativeContexts.java",
+      "sha256": "8e73736e57b2ea6133e1522c7f74e18b26a5a8fd1494351d75c5349ee587ecd3",
+      "bytes": 8662,
+      "lines": 65,
+      "classes": [
+        "NativeContexts",
+        "Click",
+        "Work"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/nativecooking/NativeCredits.java",
+      "sha256": "6b032d90949530397cadf5eddb7c6875b4becc38106f712da3a0ff30360745bb",
+      "bytes": 5383,
+      "lines": 45,
+      "classes": [
+        "NativeCredits"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/nativecooking/NativeLifecycle.java",
+      "sha256": "2dfb0decb1c31029b0903d16907ffeaf0e4a5cb55075655f4c48d41081d51207",
+      "bytes": 1091,
+      "lines": 12,
+      "classes": [
+        "NativeLifecycle"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/nativecooking/NativeMixinStatus.java",
+      "sha256": "c9139cf760d3d26926a7ed72c2fdc21a319a0779881418b4aae38e522f9eb47f",
+      "bytes": 210,
+      "lines": 3,
+      "classes": [
+        "references",
+        "NativeMixinStatus"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/production/ProductionControl.java",
+      "sha256": "6e9a45e51b4c8aeecf2042a25185296e7a7379c4c7b3234875e048aab72b5028",
+      "bytes": 6618,
+      "lines": 71,
+      "classes": [
+        "ProductionControl"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/production/ProductionRules.java",
+      "sha256": "e6059cfd411bccbfb6b6a83ae08b72d5a9a09692a7cfc9eb180cc9099758dd7d",
+      "bytes": 3542,
+      "lines": 31,
+      "classes": [
+        "ProductionRules",
+        "Category",
+        "Config"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/settlements/MarketWorkstations.java",
+      "sha256": "871a2ebb4d12039b7e89ee2cfc5a28adc666e0d9bf9ea2891f533edca2b10c47",
+      "bytes": 6940,
+      "lines": 146,
+      "classes": [
+        "MarketWorkstations"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/settlements/VillageBuyerData.java",
+      "sha256": "1aec6ff9058e914b8ada862a62dd7fb0b1b0a14268d4d0ee70b26daa50730936",
+      "bytes": 3961,
+      "lines": 110,
+      "classes": [
+        "VillageBuyerData",
+        "MarketSite"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/settlements/VillageBuyerSpawner.java",
+      "sha256": "989c1d4e2dc85d7e424e9a0baa6768d88dd99edf1d7d2217200428bf3ca4620b",
+      "bytes": 10397,
+      "lines": 215,
+      "classes": [
+        "VillageBuyerSpawner"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/settlements/VillageStall.java",
+      "sha256": "dd4b85f853077a89035740a3669e62280b99dd7c83b646f57a0c9507d7461dd8",
+      "bytes": 18345,
+      "lines": 369,
+      "classes": [
+        "VillageStall",
+        "Search",
+        "Rejection",
+        "Plot",
+        "Surface",
+        "Palette"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/Buyer.java",
+      "sha256": "83f95a1353f4d266acf0d7fc8ee949e392dd270ef1bb4fee6b72d5e1b9c10340",
+      "bytes": 3520,
+      "lines": 102,
+      "classes": [
+        "Buyer"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/BuyerMenu.java",
+      "sha256": "4888184cc45e4d810143934cf379c833a9d90f9f43a1571a733f1f06ab392806",
+      "bytes": 5253,
+      "lines": 61,
+      "classes": [
+        "BuyerMenu",
+        "SaleStatus"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/BuyerProfession.java",
+      "sha256": "4a138c5eb40e3995d8e074822d0cd4091303a2c9aa19f88bc8745d80f69b94f0",
+      "bytes": 3467,
+      "lines": 72,
+      "classes": [
+        "BuyerProfession"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/BuyerProtocol.java",
+      "sha256": "0af5370bb6c280fec89eae9a3703c400ef4dc3b0f2ca59d89195bf4a379972c5",
+      "bytes": 1272,
+      "lines": 17,
+      "classes": [
+        "BuyerProtocol",
+        "Sell"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/BuyerRendering.java",
+      "sha256": "06cdad3a716e16f55ef6ec0d27abce0c339ca521ccb11c5e23ea646a86d6f126",
+      "bytes": 1498,
+      "lines": 37,
+      "classes": [
+        "BuyerRendering",
+        "BuyerRenderer"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/PlayerTradeTransaction.java",
+      "sha256": "e8055d78f346a285d8fdeaef1fb60526f448aa77ce6682686e63233522360b48",
+      "bytes": 4103,
+      "lines": 64,
+      "classes": [
+        "PlayerTradeTransaction"
+      ]
+    },
+    {
+      "path": "src/main/java/harvesttrade/trading/TradingRegistry.java",
+      "sha256": "968df9bfe8b0f50e58dd943521a5e02d881b0d532aad8854f40fc871b61cd288",
+      "bytes": 3468,
+      "lines": 67,
+      "classes": [
+        "TradingRegistry"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/client/ProfessionLabelRulesTest.java",
+      "sha256": "84fe8e0662888c87c5ac06adafc666a7a0b79b7d088d896df10c37fa8bf9cad3",
+      "bytes": 1055,
+      "lines": 13,
+      "classes": [
+        "ProfessionLabelRulesTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/cooking/ChefRulesTest.java",
+      "sha256": "be93834dc2891c21e639a36370df5d29ed0826258613f54cb785348a5e8fcd24",
+      "bytes": 4426,
+      "lines": 52,
+      "classes": [
+        "ChefRulesTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/cooking/CookingMathTest.java",
+      "sha256": "dabe9c2ad27d7799b1f4c7c6f9f2770fb7c0b2046dffe092d5a6fb6323c2c6bd",
+      "bytes": 763,
+      "lines": 11,
+      "classes": [
+        "CookingMathTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/cooking/LayoutRulesTest.java",
+      "sha256": "71e6370ad021ea48fce68931e8c0b1c6573e1839a35cf5d8a7dd83e860fda364",
+      "bytes": 3319,
+      "lines": 33,
+      "classes": [
+        "LayoutRulesTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/cooking/RoundTargetsTest.java",
+      "sha256": "275cf95a48e8445b6dad1dbcd7b6b2753689b1319ed2abbf25e9426eaa1b8524",
+      "bytes": 1494,
+      "lines": 19,
+      "classes": [
+        "RoundTargetsTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/economy/MarketMathTest.java",
+      "sha256": "b076fce6bca1f54d804535020d32223d400c093db17da99763182788248dc804",
+      "bytes": 1343,
+      "lines": 28,
+      "classes": [
+        "MarketMathTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/economy/food/FoodMarketTest.java",
+      "sha256": "407edd8b64ef6c9ce9c86d57622879abf924a66fa4b00bc204cd9d40afbf775b",
+      "bytes": 8092,
+      "lines": 121,
+      "classes": [
+        "FoodMarketTest",
+        "Wallet"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/encyclopedia/EncyclopediaResourcesTest.java",
+      "sha256": "7aee0f8489a74082e1fb8e2d2620276b4cf84f859b3bf1657003015b05d2f7c9",
+      "bytes": 4641,
+      "lines": 24,
+      "classes": [
+        "EncyclopediaResourcesTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/mentor/InventoryPlanTest.java",
+      "sha256": "a97c47a5c51cbc0cb4c926f06b23aa6143f0432074e210729456512dafb33d43",
+      "bytes": 2179,
+      "lines": 34,
+      "classes": [
+        "InventoryPlanTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/mentor/MentorRulesTest.java",
+      "sha256": "b1dca90a4a0540f5b30ac969617619dc8e757ddbe1d053a34ef56230e8c8ae00",
+      "bytes": 3260,
+      "lines": 47,
+      "classes": [
+        "MentorRulesTest"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/mentor/P3Test.java",
+      "sha256": "445cf94be7950b207c2f9cebf5f38b60c7be299da24660aae2e5e0dc6ea7b3f5",
+      "bytes": 1790,
+      "lines": 20,
+      "classes": [
+        "P3Test"
+      ]
+    },
+    {
+      "path": "src/test/java/harvesttrade/production/ProductionRulesTest.java",
+      "sha256": "9f1eb89ee5e349d399ada2ed38bab2ce23a61f5d7d7db68e65943acc342d0afa",
+      "bytes": 2301,
+      "lines": 22,
+      "classes": [
+        "ProductionRulesTest"
+      ]
+    }
+  ]
+}

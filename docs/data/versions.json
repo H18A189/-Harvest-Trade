@@ -1,0 +1,96 @@
+{
+  "scope": "original version refs at knowledge-transfer baseline; docs branch added separately; no synthetic pre-0.2.7 tags",
+  "baseline": "a142df842069d86c8236f5be602cce8401265f54",
+  "refs": [
+    {
+      "ref": "refs/heads/feature/encyclopedia-art-0.2.13.1",
+      "objectOid": "a142df842069d86c8236f5be602cce8401265f54",
+      "commitOid": "a142df842069d86c8236f5be602cce8401265f54",
+      "date": "2026-11-25 04:43:37 +0300"
+    },
+    {
+      "ref": "refs/heads/feature/encyclopedias-0.2.13",
+      "objectOid": "856ebbc1fd934f251dcf19614767f77d770bbd80",
+      "commitOid": "856ebbc1fd934f251dcf19614767f77d770bbd80",
+      "date": "2026-11-25 01:48:28 +0300"
+    },
+    {
+      "ref": "refs/heads/feature/manual-test-stove-labels",
+      "objectOid": "f094f771f9c2481ef3031789141c2ea1a267dcb9",
+      "commitOid": "f094f771f9c2481ef3031789141c2ea1a267dcb9",
+      "date": "2026-11-22 22:26:42 +0300"
+    },
+    {
+      "ref": "refs/heads/feature/native-recipes-0.2.12",
+      "objectOid": "4977fdc7d371024f286370c6756c7fe7a0f9fd8c",
+      "commitOid": "4977fdc7d371024f286370c6756c7fe7a0f9fd8c",
+      "date": "2026-11-24 09:39:35 +0300"
+    },
+    {
+      "ref": "refs/heads/feature/next-stage-transactions-knowledge",
+      "objectOid": "b74924a292e6ca2f09e75f92d84f49baeb1d9943",
+      "commitOid": "b74924a292e6ca2f09e75f92d84f49baeb1d9943",
+      "date": "2026-11-24 01:00:36 +0300"
+    },
+    {
+      "ref": "refs/heads/feature/p6-production-policy",
+      "objectOid": "ed7546325b58f2f38778c5b41f6fe6fe78e7259f",
+      "commitOid": "ed7546325b58f2f38778c5b41f6fe6fe78e7259f",
+      "date": "2026-11-22 02:05:21 +0300"
+    },
+    {
+      "ref": "refs/heads/main",
+      "objectOid": "a142df842069d86c8236f5be602cce8401265f54",
+      "commitOid": "a142df842069d86c8236f5be602cce8401265f54",
+      "date": "2026-11-25 04:43:37 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.10-alpha",
+      "objectOid": "572771fe79ee599b9d3b3e8d1ac54cc6c877d62d",
+      "commitOid": "c05892d01218dd860975833b2c82fcd5d7ba75a1",
+      "date": "2026-11-24 00:20:15 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.11-alpha",
+      "objectOid": "3cf3d25baa43e6a6395e8b1456dcf4ee19e5936c",
+      "commitOid": "b74924a292e6ca2f09e75f92d84f49baeb1d9943",
+      "date": "2026-11-24 01:00:36 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.12-alpha",
+      "objectOid": "0f25aadea998827ce4653fb808444ad0d7901131",
+      "commitOid": "4977fdc7d371024f286370c6756c7fe7a0f9fd8c",
+      "date": "2026-11-24 09:40:03 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.13-alpha",
+      "objectOid": "06696aad5f6c45ce935a3a91cb9c80673b96371b",
+      "commitOid": "856ebbc1fd934f251dcf19614767f77d770bbd80",
+      "date": "2026-11-25 01:48:57 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.13.1-alpha",
+      "objectOid": "ab21dadd322418298ea795455cd53a1d42f7c49a",
+      "commitOid": "a142df842069d86c8236f5be602cce8401265f54",
+      "date": "2026-11-25 04:43:38 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.7-alpha",
+      "objectOid": "4463734a5f8b96e5e6c47ff4c0db112a2ba6db7c",
+      "commitOid": "b2a5c10a3658904aa0058b56967f6896fd636c7c",
+      "date": "2026-11-22 01:31:28 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.8-alpha",
+      "objectOid": "248ef4414a4c2b0eae242d96554939289123cb9f",
+      "commitOid": "ed7546325b58f2f38778c5b41f6fe6fe78e7259f",
+      "date": "2026-11-22 02:05:22 +0300"
+    },
+    {
+      "ref": "refs/tags/v0.2.9-alpha",
+      "objectOid": "f4a0eaf5936dfd3048530d8052a3b6051da1d228",
+      "commitOid": "f094f771f9c2481ef3031789141c2ea1a267dcb9",
+      "date": "2026-11-22 22:26:53 +0300"
+    }
+  ]
+}

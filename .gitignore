@@ -32,3 +32,17 @@ __pycache__/
 !/economy_analysis/harvest_trade_economy_draft_v3.json
 !/economy_analysis/harvest_trade_pilot_rules.json
 !/economy_analysis/harvest_trade_economy_v3_report.md
+
+# Personal runtime/auth/chat data; own resources and Wrapper remain tracked.
+/saves/
+/world/
+/worlds/
+/backups/
+/auth/
+/transcripts/
+*.jfr
+*.hprof
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db

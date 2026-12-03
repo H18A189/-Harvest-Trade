@@ -1,0 +1,1211 @@
+{
+  "schema": 1,
+  "scope": "four_verified_pilot_items_only_not_full_pack",
+  "fullCatalogStatus": "pending_stage_3_after_original_recipe_adapters",
+  "source": "existing runtime and normalized exports; no re-export performed",
+  "items": [
+    {
+      "registryId": "farmersdelight:egg_sandwich",
+      "nameRu": "Сэндвич с яйцом",
+      "nameEn": "Egg Sandwich",
+      "region": "overworld",
+      "regionEvidence": "curated pilot assignment, not inferred from mod name",
+      "preparationMethods": [
+        {
+          "recipeId": "create_central_kitchen:sequenced_assembly/egg_sandwich",
+          "serializer": "create:sequenced_assembly",
+          "ingredients": [],
+          "result": {
+            "id": "farmersdelight:egg_sandwich",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "create:sequenced_assembly",
+            "ingredient": {
+              "tag": "forge:bread"
+            },
+            "loops": 2,
+            "results": [
+              {
+                "item": "farmersdelight:egg_sandwich"
+              }
+            ],
+            "sequence": [
+              {
+                "type": "create:deploying",
+                "ingredients": [
+                  {
+                    "item": "create_central_kitchen:incomplete_egg_sandwich"
+                  },
+                  {
+                    "tag": "forge:cooked_eggs"
+                  }
+                ],
+                "results": [
+                  {
+                    "item": "create_central_kitchen:incomplete_egg_sandwich"
+                  }
+                ]
+              }
+            ],
+            "transitionalItem": {
+              "item": "create_central_kitchen:incomplete_egg_sandwich"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        },
+        {
+          "recipeId": "farmersdelight:egg_sandwich",
+          "serializer": "minecraft:crafting_shapeless",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "tag": "forge:bread"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:bread",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "veggiesdelight:cauliflower_bread",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:slices_of_bread",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:toasts",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:cooked_eggs"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:fried_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:boiled_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:golden_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:enchanted_golden_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:sunny_side_eggs",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:scrambled_eggs",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:cooked_eggs"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:fried_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:boiled_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:golden_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:enchanted_golden_egg",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:sunny_side_eggs",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:scrambled_eggs",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:egg_sandwich",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "minecraft:crafting_shapeless",
+            "category": "misc",
+            "ingredients": [
+              {
+                "tag": "forge:bread"
+              },
+              {
+                "tag": "forge:cooked_eggs"
+              },
+              {
+                "tag": "forge:cooked_eggs"
+              }
+            ],
+            "result": {
+              "item": "farmersdelight:egg_sandwich"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        }
+      ],
+      "factualFeatures": [
+        "Existing Farmer’s Delight pilot",
+        "Actual quantities and alternatives preserved from previous runtime export"
+      ],
+      "localizedDescriptionKey": "encyclopedia.harvesttrade.description.egg_sandwich",
+      "descriptionStatus": "awaiting_individual_owner_text",
+      "scope": "pilot_only"
+    },
+    {
+      "registryId": "farmersdelight:mixed_salad",
+      "nameRu": "Смешанный салат",
+      "nameEn": "Mixed Salad",
+      "region": "overworld",
+      "regionEvidence": "curated pilot assignment, not inferred from mod name",
+      "preparationMethods": [
+        {
+          "recipeId": "farmersdelight:mixed_salad",
+          "serializer": "minecraft:crafting_shapeless",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "tag": "forge:salad_ingredients"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:cabbage",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:cabbage_leaf",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:cabbage",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "veggiesdelight:dandelion_leaf",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "delightful:chopped_clover",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:lettuce",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/tomato"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:tomato",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:tomato",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/beetroot"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:beetroot",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "minecraft:bowl"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:bowl",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:mixed_salad",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "minecraft:crafting_shapeless",
+            "category": "misc",
+            "ingredients": [
+              {
+                "tag": "forge:salad_ingredients"
+              },
+              {
+                "tag": "forge:crops/tomato"
+              },
+              {
+                "tag": "forge:crops/beetroot"
+              },
+              {
+                "item": "minecraft:bowl"
+              }
+            ],
+            "result": {
+              "item": "farmersdelight:mixed_salad"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        },
+        {
+          "recipeId": "veggiesdelight:compat/farmersdelight/mixed_salad",
+          "serializer": "minecraft:crafting_shapeless",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/cabbage"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:cabbage",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:cabbage_leaf",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:cabbage",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "farmersdelight:tomato"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:tomato",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "veggiesdelight:cauliflower_floret"
+              },
+              "alternatives": [
+                {
+                  "id": "veggiesdelight:cauliflower_floret",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "minecraft:bowl"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:bowl",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:mixed_salad",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "minecraft:crafting_shapeless",
+            "category": "misc",
+            "ingredients": [
+              {
+                "tag": "forge:crops/cabbage"
+              },
+              {
+                "item": "farmersdelight:tomato"
+              },
+              {
+                "item": "veggiesdelight:cauliflower_floret"
+              },
+              {
+                "item": "minecraft:bowl"
+              }
+            ],
+            "result": {
+              "item": "farmersdelight:mixed_salad"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        }
+      ],
+      "factualFeatures": [
+        "Existing Farmer’s Delight pilot",
+        "Actual quantities and alternatives preserved from previous runtime export"
+      ],
+      "localizedDescriptionKey": "encyclopedia.harvesttrade.description.mixed_salad",
+      "descriptionStatus": "awaiting_individual_owner_text",
+      "scope": "pilot_only"
+    },
+    {
+      "registryId": "farmersdelight:chicken_sandwich",
+      "nameRu": "Сэндвич с курицей",
+      "nameEn": "Chicken Sandwich",
+      "region": "overworld",
+      "regionEvidence": "curated pilot assignment, not inferred from mod name",
+      "preparationMethods": [
+        {
+          "recipeId": "farmersdelight:chicken_sandwich",
+          "serializer": "minecraft:crafting_shapeless",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "tag": "forge:bread"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:bread",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "veggiesdelight:cauliflower_bread",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:slices_of_bread",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "mynethersdelight:toasts",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:cooked_chicken"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:cooked_chicken",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:cooked_chicken_cuts",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:salad_ingredients"
+              },
+              "alternatives": [
+                {
+                  "id": "farmersdelight:cabbage",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:cabbage_leaf",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:cabbage",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "veggiesdelight:dandelion_leaf",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "delightful:chopped_clover",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "croptopia:lettuce",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/carrot"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:carrot",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:chicken_sandwich",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "minecraft:crafting_shapeless",
+            "category": "misc",
+            "ingredients": [
+              {
+                "tag": "forge:bread"
+              },
+              {
+                "tag": "forge:cooked_chicken"
+              },
+              {
+                "tag": "forge:salad_ingredients"
+              },
+              {
+                "tag": "forge:crops/carrot"
+              }
+            ],
+            "result": {
+              "item": "farmersdelight:chicken_sandwich"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        },
+        {
+          "recipeId": "create_central_kitchen:sequenced_assembly/chicken_sandwich",
+          "serializer": "create:sequenced_assembly",
+          "ingredients": [],
+          "result": {
+            "id": "farmersdelight:chicken_sandwich",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "create:sequenced_assembly",
+            "ingredient": {
+              "tag": "forge:bread"
+            },
+            "loops": 1,
+            "results": [
+              {
+                "item": "farmersdelight:chicken_sandwich"
+              }
+            ],
+            "sequence": [
+              {
+                "type": "create:deploying",
+                "ingredients": [
+                  {
+                    "item": "create_central_kitchen:incomplete_chicken_sandwich"
+                  },
+                  {
+                    "tag": "forge:cooked_chicken"
+                  }
+                ],
+                "results": [
+                  {
+                    "item": "create_central_kitchen:incomplete_chicken_sandwich"
+                  }
+                ]
+              },
+              {
+                "type": "create:deploying",
+                "ingredients": [
+                  {
+                    "item": "create_central_kitchen:incomplete_chicken_sandwich"
+                  },
+                  {
+                    "tag": "forge:salad_ingredients"
+                  }
+                ],
+                "results": [
+                  {
+                    "item": "create_central_kitchen:incomplete_chicken_sandwich"
+                  }
+                ]
+              },
+              {
+                "type": "create:deploying",
+                "ingredients": [
+                  {
+                    "item": "create_central_kitchen:incomplete_chicken_sandwich"
+                  },
+                  {
+                    "item": "minecraft:carrot"
+                  }
+                ],
+                "results": [
+                  {
+                    "item": "create_central_kitchen:incomplete_chicken_sandwich"
+                  }
+                ]
+              }
+            ],
+            "transitionalItem": {
+              "item": "create_central_kitchen:incomplete_chicken_sandwich"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        }
+      ],
+      "factualFeatures": [
+        "Existing Farmer’s Delight pilot",
+        "Actual quantities and alternatives preserved from previous runtime export"
+      ],
+      "localizedDescriptionKey": "encyclopedia.harvesttrade.description.chicken_sandwich",
+      "descriptionStatus": "awaiting_individual_owner_text",
+      "scope": "pilot_only"
+    },
+    {
+      "registryId": "farmersdelight:beef_stew",
+      "nameRu": "Тушёная говядина",
+      "nameEn": "Beef Stew",
+      "region": "overworld",
+      "regionEvidence": "curated pilot assignment, not inferred from mod name",
+      "preparationMethods": [
+        {
+          "recipeId": "sliceanddice:cooking/farmersdelight/cooking/beef_stew_0",
+          "serializer": "create:mixing",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "tag": "forge:raw_beef"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:beef",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:minced_beef",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/carrot"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:carrot",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/potato"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:potato",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "moredelight:diced_potatoes",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "minecraft:bowl"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:bowl",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:beef_stew",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": null,
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        },
+        {
+          "recipeId": "farmersdelight:cooking/beef_stew",
+          "serializer": "farmersdelight:cooking",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "tag": "forge:raw_beef"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:beef",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:minced_beef",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/carrot"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:carrot",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:crops/potato"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:potato",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "moredelight:diced_potatoes",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:beef_stew",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "farmersdelight:cooking",
+            "cookingtime": 200,
+            "experience": 1.0,
+            "ingredients": [
+              {
+                "tag": "forge:raw_beef"
+              },
+              {
+                "tag": "forge:crops/carrot"
+              },
+              {
+                "tag": "forge:crops/potato"
+              }
+            ],
+            "recipe_book_tab": "meals",
+            "result": {
+              "item": "farmersdelight:beef_stew"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        },
+        {
+          "recipeId": "farmerscroptopia:farmersdelight/beef_stew",
+          "serializer": "minecraft:crafting_shapeless",
+          "ingredients": [
+            {
+              "ingredientJson": {
+                "item": "croptopia:cooking_pot"
+              },
+              "alternatives": [
+                {
+                  "id": "croptopia:cooking_pot",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "croptopia:cooking_pot",
+                    "count": 1,
+                    "empty": false
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "minecraft:bowl"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:bowl",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "tag": "forge:raw_beef"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:beef",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                },
+                {
+                  "id": "farmersdelight:minced_beef",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "minecraft:carrot"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:carrot",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            },
+            {
+              "ingredientJson": {
+                "item": "minecraft:potato"
+              },
+              "alternatives": [
+                {
+                  "id": "minecraft:potato",
+                  "count": 1,
+                  "empty": false,
+                  "craftingRemainder": {
+                    "id": "minecraft:air",
+                    "count": 0,
+                    "empty": true
+                  }
+                }
+              ]
+            }
+          ],
+          "result": {
+            "id": "farmersdelight:beef_stew",
+            "count": 1,
+            "empty": false
+          },
+          "originalResource": {
+            "type": "minecraft:crafting_shapeless",
+            "ingredients": [
+              {
+                "item": "croptopia:cooking_pot"
+              },
+              {
+                "item": "minecraft:bowl"
+              },
+              {
+                "tag": "forge:raw_beef"
+              },
+              {
+                "item": "minecraft:carrot"
+              },
+              {
+                "item": "minecraft:potato"
+              }
+            ],
+            "category": "meals",
+            "result": {
+              "item": "farmersdelight:beef_stew"
+            }
+          },
+          "availability": "exported source only; current P6 may disable external production; see current runtime test report"
+        }
+      ],
+      "factualFeatures": [
+        "Existing Farmer’s Delight pilot",
+        "Actual quantities and alternatives preserved from previous runtime export"
+      ],
+      "localizedDescriptionKey": "encyclopedia.harvesttrade.description.beef_stew",
+      "descriptionStatus": "awaiting_individual_owner_text",
+      "scope": "pilot_only"
+    }
+  ]
+}
