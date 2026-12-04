@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "status": "PASS within recorded scope",
+  "platform": "Minecraft 1.20.1 / Forge 47.4.28 / Java17 / Create6.0.8",
+  "sourceCommit": "16b1a7a",
+  "power": "diagnostic setSpeed +/-128 RPM; real block entities, world ticks, recipes and hopper transfers",
+  "cases": [
+    {
+      "name": "crafter_egg_sandwich",
+      "status": "PASS",
+      "crafterBlocks": 3,
+      "outputViaVanillaHopper": 1,
+      "observedPhases": [
+        "ACCEPTING",
+        "CRAFTING",
+        "EXPORTING",
+        "IDLE",
+        "WAITING"
+      ],
+      "inputHoppersObservedEmptyAfterTransfer": 3,
+      "ingredients": 3
+    },
+    {
+      "name": "crafter_mixed_salad",
+      "status": "PASS",
+      "crafterBlocks": 4,
+      "outputViaVanillaHopper": 0,
+      "observedPhases": [
+        "ACCEPTING",
+        "EXPORTING",
+        "IDLE",
+        "WAITING"
+      ],
+      "inputHoppersObservedEmptyAfterTransfer": 4,
+      "ingredients": 4
+    },
+    {
+      "name": "crafter_chicken_sandwich",
+      "status": "PASS",
+      "crafterBlocks": 4,
+      "outputViaVanillaHopper": 0,
+      "observedPhases": [
+        "ACCEPTING",
+        "EXPORTING",
+        "IDLE",
+        "WAITING"
+      ],
+      "inputHoppersObservedEmptyAfterTransfer": 4,
+      "ingredients": 4
+    },
+    {
+      "name": "mixer_tag_fluid_positive",
+      "status": "PASS",
+      "tagVariant": "minecraft:diorite",
+      "waterConsumedMb": 100,
+      "inputViaVanillaHopper": true,
+      "eggOutput": 1
+    },
+    {
+      "name": "mixer_chance_forbidden",
+      "status": "PASS",
+      "worldTicks": 260,
+      "inputAndWaterUnconsumed": true,
+      "forbiddenSideChance": 0.001
+    },
+    {
+      "name": "mixer_restricted_fluid",
+      "status": "PASS",
+      "worldTicks": 260,
+      "inputAndWaterUnconsumed": true,
+      "restrictedOutput": "minecraft:lava"
+    },
+    {
+      "name": "reload_tag_fluid_positive",
+      "status": "PASS",
+      "forbiddenChanceAndFluidStillAbsent": true,
+      "tagVariant": "minecraft:granite",
+      "dynamicStewAbsent": true,
+      "eggOutput": 1
+    },
+    {
+      "name": "slicer_dynamic_positive",
+      "status": "PASS",
+      "rpm": -128,
+      "input": "minecraft:paper",
+      "eggOutput": 1
+    },
+    {
+      "name": "slicer_dynamic_chance_blocked",
+      "status": "PASS",
+      "worldTicks": 300,
+      "inputUnconsumed": true,
+      "forbiddenSideChance": 0.001
+    },
+    {
+      "name": "central_kitchen_deployer_fakeplayer",
+      "status": "PASS",
+      "manualProof": false,
+      "fakePlayerClass": "com.simibubi.create.content.kinetics.deployer.DeployerFakePlayer",
+      "eggOutput": 1,
+      "twoEggsViaVanillaHopper": true,
+      "chefXP": 0
+    },
+    {
+      "name": "central_kitchen_chicken_blocked",
+      "status": "PASS",
+      "breadUnconsumed": true,
+      "restrictedIntermediateNotCreated": true,
+      "worldTicks": 260
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+allprojects {
+    afterEvaluate { target ->
+        target.sourceSets.main.java.srcDir(new File(target.projectDir, 'tools/fixtures/p6-physical'))
+    }
+}
