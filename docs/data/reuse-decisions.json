@@ -1,0 +1,856 @@
+{
+  "schema": 1,
+  "scope": "reviewed recommendations, not installation approvals",
+  "overview": [
+    "### Фермерство и животные",
+    "Для первой альфы: Serene Seasons + уже установленный компост/Rich Soil Farmer’s Delight, затем отдельная проверка Croptopia. JAR Serene9.1.0.3 требует GlitchCore≥0.0.1.1. SeasonHUD — опциональный экран, не второй сезонный движок. Ecliptic Seasons — реальная Forge-альтернатива, а не дополнение к Serene; не включать оба. [Serene](https://modrinth.com/mod/serene-seasons), [Ecliptic](https://modrinth.com/mod/ecliptic-seasons). В прочитанном Serene JAR подтверждены calendar/season_sensor и greenhouse_glass tag; это не автоматическое покрытие всех культур аддонов.",
+    "Обнаружен **блокер Croptopia compat**: официальный lowcode JAR croptopia_serene_seasons1.0.0 требует croptopia≥2.2.0, но исторический Croptopia4.0.1 у Forge зарегистрирован как0.0NONE. Файл не установлен; совместимость не доказана. Не переупаковывать Croptopia и не менять версию молча. Проверить на копии отказ Forge/возможность эквивалентного datapack с теми же правилами, затем выбрать вариант. [Файл](https://www.curseforge.com/minecraft/mc-mods/croptopia-x-serene-seasons/files/9627355).",
+    "У FD уже есть OrganicCompostBlock, RichSoilBlock и RichSoilFarmlandBlock. Компост превращается в обогащённую почву при подходящем окружении, почва поддерживает рост; это не движок истощения/севооборота. Проверены классы установленного1.3.4, не нагрузочный прогон большой фермы. [Исходники](https://github.com/vectorwing/FarmersDelight/tree/1.20/src/main/java/vectorwing/farmersdelight/common/block).",
+    "Root & Ripe объединяет сезоны/теплицы/порчу: потенциально больше микроменеджмента, не добавлять поверх Serene до изучения переключателей. FertileSoil дублирует удобрение/почву FD; Fertilizer Natural Upkeep — ослабление Rich Soil, а не самостоятельный движок плодородия. Enhanced Agriculture значительно шире уютного минимума. Seed Seasons опубликован для NeoForge1.21.1 — отклонён для текущей платформы. Quality Food добавляет своё NBT-качество и меняет питание/эффекты: **не рекомендован** рядом с S/A/B/C/D HT. Севооборот/порча/праздники не стали обязательными и не объявлены реализованными.",
+    "Предпочтительный **первый животноводческий эксперимент — DragN’s Livestock Overhaul3.9.4**, только в отдельном новом мире: варианты/пол/генетика/новые продукты, реальные зависимости GeckoLib≥4.4.4 и Patchouli≥1.20.1-84. Автоматическая конверсия животных — риск для старого мира. Genetic Animals имеет более выраженную генетику/потребности; выбранная API-версия0.11.21 скачивает файл GeneticAnimals-0_11_16.jar, это расхождение требует проверки Forge, не переименования. JJ0.1 — ранняя beta с GeckoLib4.4.9+, Farmer’s Tales1.0.0 beta включает качество культур и сильнее пересекается с прогрессией. Нагрузку100+животных, кормление/молоко/яйца/шерсть, Create-обработку и рецептурные теги FD/Croptopia ещё нужно проверить. Эти четыре overhaul не совмещать.",
+    "### Поселения, профессии и контракты",
+    "Data Driven Villagers1.0.0 действительно имеет Forge1.20.1 файл, Mod ID datadrivenvillagers, настраиваемые профессии/рабочие места и optional VillagersTradingPlus. Текущий README main описывает1.21.8; его API нельзя автоматически переносить на1.20.1. JSON-профессии получают собственный namespace, поэтому не заменяем harvesttrade:crop_buyer/chef_mentor. Возможный пилот — новый NPC/дом после проверки registration/POI/mixin совместимости, не перенос рабочих торговцев. [Файл](https://www.curseforge.com/minecraft/mc-mods/data-driven-villagers/files/8993259), [репозиторий](https://github.com/finallion/DataDrivenVillagers).",
+    "Pueblo Vivo1.7.0 — серьёзный кандидат для дальнего развития поселений, **не готовая замена** HT: отдельные репутация, ресурсы, контракты, стадии и угрозы. В JAR есть PuebloConfig с villageRadius, autoRegisterVillages, dailyFoodDecay, enableVillageEvents, enableChestTheftSystem и item-based contractRewardItem*. Это подтверждает настройку, но не общий API рынков. Нужен мост устойчивой village identity и единого кошелька; его нет. Без него двойные потребление/репутация/награды. Лицензия расходится: Modrinth ARR, в JAR1.7.0 указано MIT; до выяснения не считать разрешение на распространение доказанным. [Официальная страница](https://modrinth.com/mod/pueblo_vivo).",
+    "Для нового мира выбирать **один** Better Villages / CTOV / Towns and Towers. CTOV3.4.14 требует Lithostitched≥1.4; Towns and Towers1.12 — CristelLib. Countered Roads2.0.1 требует Connector+FFAPI, Vaskars Roads рассматривается более простым отдельным кандидатом; это альтернативы. Наш procedural shop сначала испытывается на реальной топологии новой деревни. Townstead — расширение MCA Reborn и меняет нужды/работу жителей; его metadata не объявляет зависимость, описание автора её прямо требует. Не ставить по пустому dependencies API. Village Diplomacy также пересекает репутацию.",
+    "Для динамических баунти первым сравнить **Bountiful6.0.4**: доска/задания/дедлайны/JSON-пулы/предметные награды. Требуется Kambrik[6.1,7) и Kotlin-окружение. В1.20.1 документированы item/item_tag/entity/criteria и NBT, но это не безопасная проверка HMAC-качества и не виртуальный платёж HT. Нужны custom completion/reward hooks, один payout и снимок потребностей рынка. Bountiful-репутацию не считать нашей player+village репутацией. [Документация1.20.1](https://kambrik.ejekta.io/mods/bountiful/1-20-1/CustomizingBounties).",
+    "Contracts & Feasts — тематический конкурент Bountiful, требует FD; сравнивать по кулинарным заказам отдельно. Village Contracts1.3.0 создаёт новое поселение от доски и платит emeralds, конфликтуя с правилом одного естественного рынка. ContractsQuest1.0.1 — администраторские NPC-задания, а не доказанная генерация по нуждам. MCA:Quests требует MCA Reborn. FTB Quests подходит для статического обучения, не замена рыночному demand. Miso Jobs, Pufferfish Skills и PMMO добавляют вторую прогрессию: отложить, пока не решено объединение с ChefProgress.",
+    "### Деньги и торговля",
+    "**Минимальный текущий кошелёк**: наименьшая миграция, точность10000μ уже работает; нужны публичный API и безопасные переводы. **Готовый API**: Lightman’s Currency даёт coins/wallet/bank/traders; проверенный JAR имеет CoinValue.fromNumber(...,long), getCoreValue() long и IBankAccount. Не использовать double multiplyValue для цен HT; 1μ можно отображать минимальной целой единицей только после проверки номиналов/лимитов. Старый long целых монет не всегда помещается в long микромонет. [API/код](https://github.com/Lightman314/LightmansCurrency), [wiki](https://github.com/Lightman314/LightmansCurrency/wiki).",
+    "**Гибрид**: HT управляет рынком, внешний мод денежной инфраструктурой; один authoritative balance, не два зеркалируемых кошелька. Omni:Currency Forge1.20.1-1.0.0 заявляет OmniCurrencyAPI, TransactionResult, transfer и события; точный тип суммы/идемпотентность/границы транзакции этого файла пока не проверены, он очень новый и ARR. QShop1.9.0 имеет собственные non-item валюты и KubeJS, но добавление магазина не подключает HT-баланс автоматически. Living Market — отдельный общий рынок мира, не поселения: не заменять им действующие рынки. **Владелец выбрал минимальный виртуальный кошелёк HT в ответе4 декабря; внешние backend не являются gate первой альфы.** [Omni](https://www.curseforge.com/minecraft/mc-mods/omni-currency-economy-server-shops-auction-house), [QShop](https://github.com/QLNPLUS/Q-shop), [Living Market](https://www.curseforge.com/minecraft/mc-mods/market-economy).",
+    "### Логистика и кулинария",
+    "Create6.0.8 уже содержит Packager/адресные коробки/Frogport/StockLink/StockTicker, складские запросы, поезда и расписания. Проверены целевые классы установленного JAR. PackageItem.containing сериализует ItemStackHandler в Items, getContents десериализует; дополнительно реальный серверный вызов PackageItem/ItemStack.save-load подтвердил NBT/HMAC/4→2+2 и отказ поддельногоS. Это **не физический транспортный тест**; [протокол](NPC_AND_PACKAGE_REVIEW_2026-12-04.md). В1.20.1 говорить о NBT, не о1.20.5 components. Адрес и Fragment.OrderId не удостоверяют владельца платежа и не являются уникальным токеном сдачи. [Код](https://github.com/Creators-of-Create/Create/blob/mc1.20.1/dev/src/main/java/com/simibubi/create/content/logistics/box/PackageItem.java), [релиз6.0.8](https://github.com/Creators-of-Create/Create/releases/tag/mc1.20.1-6.0.8).",
+    "Будущему приёмщику нужны server-side deliveryId/owner/village/contract revision, резерв товара, проверка HMAC каждого стека, один commit оплаты и сохраняемый статус delivered. Повтор посылки/разделение/объединение/два игрока/restart не должны оплачивать вторично. Транспорт не доказывает производство. Дополнительные Mobile Packages/Transit/Navigator/Advanced Schedules не обязательны до реальной нехватки штатных средств; C6 в названии Navigator не доказывает диапазон6.0.8.",
+    "Кухня/знания/энциклопедии/S-A-B-C-D/XP остаются HT. Kaleidoscope и Hands-On — отдельные кандидаты атмосферы и устройств, не автоматический источник ручного proof. Meal Mastery пересекает мастерство — не включать второе начисление XP. Immersive Eating/Cinematic меняют действия игрока: проверить event cancellation, повтор consume, Shift-взаимодействия и контейнеры. Дворфы/гоблины — после первой альфы, без отдельной экономики сейчас.",
+    "### Лут, атлас и производительность",
+    "Ванильные loot tables и Forge GLM подходят для правил/выбора, но голый append не доказывает сохранность вместимости. KubeJS+LootJS не нужны ради одного правила. [Документация Forge](https://docs.minecraftforge.net/en/1.20.1/resources/server/glm/) и [существующий проект лута](REGIONAL_LOOT_DESIGN.md). Все9 семейств уже имеют реальные tableID; до inventory-aware hook, подземного пула и серверного WORLD_LOOT политика не активируется. Lootr/модифицированные структуры — отдельный следующий адаптер.",
+    "Antique Atlas8.0.1 сохраняется как выбранная линия, но он не входит в исходные27 файлов. Antique Atlas4 — отдельный проект, не апгрейд по числу в названии. Here Be Doodles1.1.1 заявляет поддержку AA8 на Forge1.20.1 + UnionLib12.0.18, а новую AA4 интеграцию — NeoForge1.21.1. Данные рисунков клиентские/локальные: не источник серверных цен и не готовый API рыночных меток. [Авторская инструкция](https://www.curseforge.com/minecraft/mc-mods/here-be-doodles-draw-on-your-atlas).",
+    "Сначала отдельный профиль ModernFix/FerriteCore и клиентский Embeddium, измерения cold/warm startup, heap/RSS, server MSPT и одинаковый маршрут/seed. Далее ImmediatelyFast/EntityCulling. API отмечает ImmediatelyFast файл именем1.20.4 при поддержке1.20.1: проверять gameVersions и реальную загрузку, не переименовывать файл. spark — измеритель, не оптимизатор сам по себе. Oculus+Complementary опциональны и выключены в основных тестах. Weather Glass клиентский кандидат; Overtone loader mismatch остаётся блокером; музыкальные токены не хранить в Git."
+  ],
+  "candidates": {
+    "Serene Seasons": {
+      "recommendation": "USE_MOD/CONFIG: сезонный пилот + опциональный HUD; не писать второй движок, проверить теги и зависимости",
+      "complexity": "Н"
+    },
+    "SeasonHUD": {
+      "recommendation": "USE_MOD/CONFIG: сезонный пилот + опциональный HUD; не писать второй движок, проверить теги и зависимости",
+      "complexity": "Н"
+    },
+    "Ecliptic Seasons": {
+      "recommendation": "USE_MOD: альтернативный сезонный движок; сравнить с Serene, не совмещать",
+      "complexity": "С"
+    },
+    "Croptopia X Serene Seasons": {
+      "recommendation": "DATAPACK/ADAPTER: файл найден, versionRange croptopia>=2.2 против runtime0.0NONE — требует проверки Forge",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/croptopia-x-serene-seasons/files/9627355",
+      "version": "1.0.0",
+      "file": "croptopia_serene_seasons-1.0.0-1.20.1-forge.jar",
+      "modId": "croptopia_serene_seasons",
+      "license": "ARR",
+      "evidence": "A/F/J",
+      "dependencies": "Croptopia>=2.2.0; Serene>=9.0.0; Forge>=47",
+      "client": "required",
+      "server": "required"
+    },
+    "Root & Ripe": {
+      "recommendation": "DEFER: сезоны/порча/теплицы пересекаются; сначала уютный сезонный профиль",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/root-ripe/files/9682897",
+      "version": "1.4.2",
+      "file": "rootripe-1.4.2-forge-1.20.1.jar",
+      "license": "ARR",
+      "evidence": "A/F",
+      "client": "required",
+      "server": "required"
+    },
+    "FertileSoil": {
+      "recommendation": "DEFER: удобрения/почва уже есть FD; риски роста/расходов, не обязательная глубина",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fertilesoil/files/all",
+      "version": "1.0.0-r7",
+      "file": "Fertile Soil-1.0.0-r7.jar",
+      "license": "MIT",
+      "evidence": "A/F"
+    },
+    "Enhanced Agriculture": {
+      "recommendation": "DEFER: большой самостоятельный агротехнический слой, включая минеральные культуры; риск ресурсного баланса",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/enhanced-agriculture/files/9877819",
+      "version": "1.0.1+1.20.1",
+      "file": "enhanced_agriculture-forge-1.0.1+1.20.1.jar",
+      "evidence": "A/F"
+    },
+    "Fertilizer Natural Upkeep": {
+      "recommendation": "DEFER: nerf FD Rich Soil, требует отдельного решения сложности",
+      "complexity": "Н",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/fertilizer-natural-upkeep",
+      "version": "1.0.2",
+      "file": "fertilizernaturalupkeep-1.0.2-forge-1.20.1.jar",
+      "license": "ARR",
+      "evidence": "A/F",
+      "client": "unsupported",
+      "server": "required"
+    },
+    "Farmer's Tales": {
+      "recommendation": "DEFER: beta, второе качество/животные; сначала один независимый livestock пилот",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/farmers-tales",
+      "version": "1.0.0 beta",
+      "file": "farmerstales-1.0.0.jar",
+      "license": "LGPLv3",
+      "evidence": "A/F"
+    },
+    "Seed Seasons": {
+      "recommendation": "DROP для текущей платформы: официальный файл только NeoForge1.21.1, не подменять Forge",
+      "complexity": "Н",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/seed-seasons",
+      "version": "1.0.0-1.21.1",
+      "file": "seedseasons-1.0.0-1.21.1-NeoForge.jar",
+      "license": "MIT",
+      "evidence": "A/F: нецелевая платформа"
+    },
+    "DragN's Crop Overhaul": {
+      "recommendation": "DEFER: меняет базовые культуры; сначала проверить рост/дроп/теги Croptopia и сезонность",
+      "complexity": "С"
+    },
+    "Farming Plus": {
+      "recommendation": "DEFER: у совпавшего Modrinth проекта нет Forge1.20.1 файла; идентичность одноимённых CF проектов не доказана",
+      "complexity": "С"
+    },
+    "Damp Soil": {
+      "recommendation": "DEFER: дополнительное увлажнение не требуется для первого цикла; проверить почву FD/сезонный рост",
+      "complexity": "Н"
+    },
+    "Quality Food": {
+      "recommendation": "DROP как готовое дополнение к текущей политике: второе качество и изменение food/effects, конфликт концепции",
+      "complexity": "В"
+    },
+    "DragN's Livestock Overhaul": {
+      "recommendation": "USE_MOD: предпочтительный один livestock эксперимент; авто-конверсия животных/новые продукты требуют нового мира и адаптации тегов",
+      "complexity": "С"
+    },
+    "Genetic Animals": {
+      "recommendation": "DEFER: более глубокая генетика/кормление; не вместе с DragN; несоответствие версии API и имени файла требует проверки",
+      "complexity": "В"
+    },
+    "JJ: Farms and Agriculture": {
+      "recommendation": "DEFER: beta0.1, нужды/AI/новые продукты; пока слабее подтверждение интеграций",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jjfarms",
+      "version": "0.1 beta",
+      "file": "JJfarms-0.1-1.20.1.jar",
+      "dependencies": "GeckoLib>=4.4.9, заявлено автором",
+      "evidence": "A/F"
+    },
+    "Better Villages": {
+      "recommendation": "USE_MOD: выбрать один генератор; испытать наш поиск площадки/POI/дороги на новых деревнях",
+      "complexity": "С"
+    },
+    "ChoiceTheorem's Overhauled Village": {
+      "recommendation": "USE_MOD: выбрать один генератор; испытать наш поиск площадки/POI/дороги на новых деревнях",
+      "complexity": "С"
+    },
+    "Towns and Towers": {
+      "recommendation": "USE_MOD: выбрать один генератор; испытать наш поиск площадки/POI/дороги на новых деревнях",
+      "complexity": "С"
+    },
+    "Countered's Settlement Roads": {
+      "recommendation": "DEFER: требует Connector+FFAPI; альтернатива Vaskars, не обязательный мост ради дорог",
+      "complexity": "В"
+    },
+    "Vaskars Roads": {
+      "recommendation": "USE_MOD: первый дорожный кандидат отдельно от Countered; пока без runtime доказательств",
+      "complexity": "С"
+    },
+    "Data Driven Villagers": {
+      "recommendation": "ADAPTER: годится будущим data-driven профессиям, но не заменять наши RegistryID; main README1.21.8 не API1.20.1",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/data-driven-villagers/files/8993259",
+      "version": "1.0.0+mc1.20.1",
+      "file": "datadrivenvillagers-forge-mc1.20.1-1.0.0.jar",
+      "modId": "datadrivenvillagers",
+      "license": "GPL-3.0-only",
+      "evidence": "A/F/J",
+      "dependencies": "Forge>=47; MC[1.20.1,1.20.2); VillagersTradingPlus optional",
+      "client": "required",
+      "server": "required"
+    },
+    "Pueblo Vivo": {
+      "recommendation": "DEFER/ADAPTER: перспективное развитие поселений, но отдельные ресурсы/репутация/контракты; мост village identity/API не подтверждён",
+      "complexity": "В"
+    },
+    "Townstead": {
+      "recommendation": "DEFER: расширение MCA Reborn, новые потребности жителей; описание зависимости важнее пустого API dependencies",
+      "complexity": "В"
+    },
+    "Village Diplomacy": {
+      "recommendation": "DEFER: вторичная репутация; сначала модель единого player+village авторитета",
+      "complexity": "В"
+    },
+    "Bountiful": {
+      "recommendation": "USE_MOD+ADAPTER: первый кандидат динамической доски; custom quality/demand/виртуальный payout ещё не покрыты",
+      "complexity": "С"
+    },
+    "Farmer's Delight: Contracts & Feasts": {
+      "recommendation": "DEFER: сравнить тематические задания с Bountiful; не включать обе динамические системы",
+      "complexity": "С"
+    },
+    "Village Contracts": {
+      "recommendation": "DEFER: доска создаёт поселение и отдельную репутацию/emerald выплаты; конфликт единого естественного рынка",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/village-contracts",
+      "version": "1.3.0",
+      "file": "villagecontracts-forge-1.20.1-1.3.0.jar",
+      "license": "ARR",
+      "evidence": "A/F"
+    },
+    "ContractsQuest": {
+      "recommendation": "DEFER: admin-created NPC задания, не доказанный генератор рыночных нужд",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/contractsquest/files/9291519",
+      "version": "1.0.1",
+      "evidence": "A/F",
+      "license": "Custom License"
+    },
+    "FTB Quests": {
+      "recommendation": "USE_MOD позже: статическое обучение, отдельный точный Forge файл/FTB Library/Teams; не двигатель рыночных контрактов",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+      "version": "2001.4.22",
+      "file": "ftb-quests-forge-2001.4.22.jar",
+      "evidence": "A/F",
+      "dependencies": "FTB Library/Teams: точные диапазоны требуют JAR проверки"
+    },
+    "MCA: Quests": {
+      "recommendation": "DEFER: требует MCA Reborn, слишком широкий NPC слой для одного обучения",
+      "complexity": "В"
+    },
+    "Miso Jobs & Careers": {
+      "recommendation": "DEFER: вторая профессия/XP/recipe progression пересекает ChefProgress",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/miso-jobs-careers",
+      "version": "1.0.16",
+      "file": "lunchtimejobs-1.0.16.jar",
+      "license": "ARR",
+      "evidence": "A/F"
+    },
+    "Pufferfish's Skills": {
+      "recommendation": "DEFER: не добавлять вторую кулинарную прокачку без единого дизайна",
+      "complexity": "В"
+    },
+    "Project MMO: Farmer's Delight Compat": {
+      "recommendation": "DEFER: не добавлять вторую кулинарную прокачку без единого дизайна",
+      "complexity": "В"
+    },
+    "Lightman's Currency": {
+      "recommendation": "ADAPTER: зрелая инфраструктура, long core value; проверить масштабμ/пределы/миграцию, отключить независимую эмиссию",
+      "complexity": "В"
+    },
+    "Omni: Currency": {
+      "recommendation": "ADAPTER: объявлен баланс/transfer/TransactionResult API; новый ARR мод, точные типы суммы/идемпотентность не проверены",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/omni-currency-economy-server-shops-auction-house/files/9846641",
+      "version": "1.0.0 Forge1.20.1",
+      "license": "ARR",
+      "evidence": "A/F, API заявлено автором",
+      "client": "required",
+      "server": "required"
+    },
+    "Living Market": {
+      "recommendation": "DROP как замена HT: один глобальный рынок вместо отдельных поселений, не валютный backend",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/market-economy",
+      "version": "1.2.6 English beta",
+      "evidence": "A/F"
+    },
+    "Q Shop": {
+      "recommendation": "DEFER: универсальный магазин и свои валюты не заменяют защищённый рынок; ещё один GUI не нужен",
+      "complexity": "В",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/q-shop",
+      "version": "1.9.0",
+      "file": "qshop-forge-1.20.1-1.9.0.jar",
+      "license": "ARR на CF; repo license сверить с файлом",
+      "evidence": "A/F, исходники опубликованы"
+    },
+    "Create: Mobile Packages": {
+      "recommendation": "DEFER: сначала штатная Create6.0.8 логистика; диапазон Create API и сохранение NBT ещё не проверены",
+      "complexity": "С"
+    },
+    "Create: Transit": {
+      "recommendation": "DEFER: сначала штатная Create6.0.8 логистика; диапазон Create API и сохранение NBT ещё не проверены",
+      "complexity": "С"
+    },
+    "Create Railways Navigator": {
+      "recommendation": "DEFER: сначала штатная Create6.0.8 логистика; диапазон Create API и сохранение NBT ещё не проверены",
+      "complexity": "С"
+    },
+    "Create Advanced Schedules": {
+      "recommendation": "DEFER: сначала штатная Create6.0.8 логистика; диапазон Create API и сохранение NBT ещё не проверены",
+      "complexity": "С"
+    },
+    "Storage Drawers": {
+      "recommendation": "USE_MOD: хранилища/декор/телеги после ядра; не источник оплаты или торгового авторства",
+      "complexity": "С"
+    },
+    "Storage Delight": {
+      "recommendation": "USE_MOD: хранилища/декор/телеги после ядра; не источник оплаты или торгового авторства",
+      "complexity": "С"
+    },
+    "AstikorCarts Redux": {
+      "recommendation": "USE_MOD: хранилища/декор/телеги после ядра; не источник оплаты или торгового авторства",
+      "complexity": "С"
+    },
+    "Kaleidoscope Cookery": {
+      "recommendation": "DEFER/ADAPTER: кухня/атмосфера без замены HT-знаний/качества; пакет исходных событий ещё не проверен",
+      "complexity": "В"
+    },
+    "Hands-On Delight": {
+      "recommendation": "DEFER/ADAPTER: кухня/атмосфера без замены HT-знаний/качества; пакет исходных событий ещё не проверен",
+      "complexity": "В"
+    },
+    "Kaleidoscope: Immersive Eating": {
+      "recommendation": "DEFER: проверить consume/cancel/replay и Shift; анимация не должна изучать или платить дважды",
+      "complexity": "С"
+    },
+    "Cinematic Interactions": {
+      "recommendation": "DEFER: проверить consume/cancel/replay и Shift; анимация не должна изучать или платить дважды",
+      "complexity": "С"
+    },
+    "Farmer's Delight: Meal Mastery": {
+      "recommendation": "DEFER: второе мастерство, нужен единый XP/качество; не добавлять поверх HT как есть",
+      "complexity": "В"
+    },
+    "LootJS": {
+      "recommendation": "DROP из обязательного минимума: KubeJS не нужен только ради простого лута, достаточно Forge",
+      "complexity": "С"
+    },
+    "Lootr": {
+      "recommendation": "ADAPTER отдельным этапом: персональное заполнение/2игрока/reload/restart; не глобальный флаг сундука",
+      "complexity": "В"
+    },
+    "Antique Atlas": {
+      "recommendation": "USE_MOD: сохранять линию AA8; текущий Modrinth результат не имеет Forge1.20.1, нужен точный официальный Forge файл",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/antique-atlas"
+    },
+    "Antique Atlas 4": {
+      "recommendation": "DEFER: не заменять AA8 по номеру; другая линия/зависимости/API",
+      "complexity": "В"
+    },
+    "Here Be Doodles": {
+      "recommendation": "USE_MOD: AA8 Forge1.20.1 + UnionLib12.0.18 по автору; AA4 поддержка относится к NeoForge1.21.1; клиентские рисунки не рыночный API",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/here-be-doodles-draw-on-your-atlas",
+      "version": "1.1.1",
+      "file": "herebedoodles-forge-1.1.1-1.20.1-java17.jar",
+      "license": "ARR",
+      "evidence": "A/F; сторона client-only по описанию, CF environment отличается",
+      "client": "required",
+      "server": "unsupported"
+    },
+    "Dwarf's Tyranny": {
+      "recommendation": "DEFER: уютное выживание сначала; торговые API/угрозы/лут и безопасность жителей требуют отдельного теста",
+      "complexity": "В"
+    },
+    "Goblin's Tyranny": {
+      "recommendation": "DEFER: уютное выживание сначала; торговые API/угрозы/лут и безопасность жителей требуют отдельного теста",
+      "complexity": "В"
+    },
+    "Weather Glass": {
+      "recommendation": "DEFER: опциональный клиентский визуальный профиль; производительность не измерена",
+      "complexity": "Н"
+    },
+    "Overtone": {
+      "recommendation": "DEFER: несовпадение имени Forge и тега NeoForge, не устанавливать до JAR/API проверки",
+      "complexity": "С"
+    },
+    "AmbientSounds": {
+      "recommendation": "USE_MOD опционально: один отдельный звуковой профиль, проверить нагрузку и библиотеку CreativeCore для AmbientSounds",
+      "complexity": "С"
+    },
+    "Sound Physics Remastered": {
+      "recommendation": "USE_MOD опционально: один отдельный звуковой профиль, проверить нагрузку и библиотеку CreativeCore для AmbientSounds",
+      "complexity": "С"
+    },
+    "Falling Leaves": {
+      "recommendation": "DEFER: совпавший MR проект Fabric; нужен отдельный авторский Forge port, не брать Fabric JAR",
+      "complexity": "С",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/falling-leaves-forge"
+    },
+    "Embeddium": {
+      "recommendation": "USE_MOD: первая малая группа оптимизации с baseline/измерениями, не заявлять ускорение без замера",
+      "complexity": "Н"
+    },
+    "ModernFix": {
+      "recommendation": "USE_MOD: первая малая группа оптимизации с baseline/измерениями, не заявлять ускорение без замера",
+      "complexity": "Н"
+    },
+    "FerriteCore": {
+      "recommendation": "USE_MOD: первая малая группа оптимизации с baseline/измерениями, не заявлять ускорение без замера",
+      "complexity": "Н"
+    },
+    "ImmediatelyFast": {
+      "recommendation": "USE_MOD после базового профиля: совместимость GUI/Flywheel/анимаций и скорость измерять",
+      "complexity": "Н"
+    },
+    "Entity Culling": {
+      "recommendation": "USE_MOD после базового профиля: совместимость GUI/Flywheel/анимаций и скорость измерять",
+      "complexity": "Н"
+    },
+    "spark": {
+      "recommendation": "USE_MOD: профилирование MSPT/heap, сам по себе не ускоритель",
+      "complexity": "Н"
+    },
+    "Oculus": {
+      "recommendation": "DEFER/опционально: шейдерный профиль после базовых тестов; Complementary shaderpack, не Forge mod",
+      "complexity": "С"
+    },
+    "Complementary Reimagined": {
+      "recommendation": "DEFER/опционально: шейдерный профиль после базовых тестов; Complementary shaderpack, не Forge mod",
+      "complexity": "С"
+    }
+  },
+  "taskRoutes": [
+    {
+      "ids": [
+        "KB-001",
+        "KB-002",
+        "KB-003",
+        "KB-005",
+        "REL-001"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Git/gh/Gradle и действующая документация",
+      "scope": "Сохранить историю/сборку; новый мод это не заменяет",
+      "costRiskEvidence": "Н; реальные Git/build свидетельства, выпуск отдельно"
+    },
+    {
+      "ids": [
+        "KB-004",
+        "HIST-001"
+      ],
+      "method": "DEFER",
+      "solution": "Решение лицензии / недоступный экспорт владельца",
+      "scope": "Не восполнять отсутствующие источники догадками",
+      "costRiskEvidence": "Н; блокер входных данных, не программирования"
+    },
+    {
+      "ids": [
+        "UI-001"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Штатный renderer/PageButton HT",
+      "scope": "20реальных кадров/клики выполнены; PNG не переписывать",
+      "costRiskEvidence": "Н; UI_REVIEW, предел только1280×800"
+    },
+    {
+      "ids": [
+        "UI-002"
+      ],
+      "method": "CUSTOM",
+      "solution": "Адресная правка renderer при подтверждённом дефекте",
+      "scope": "Контраст/декор требуют решения; другого GUI мода не нужно",
+      "costRiskEvidence": "Н; художественная претензия есть, ошибка hitbounds не подтверждена"
+    },
+    {
+      "ids": [
+        "CAT-001",
+        "CAT-005"
+      ],
+      "method": "CONFIG",
+      "solution": "Локализация/внешние текстовые данные",
+      "scope": "26текстов и82имени: пакет/перевод, не генератор шаблонов",
+      "costRiskEvidence": "Н; каталог подтверждён, тексты владельца ожидаются"
+    },
+    {
+      "ids": [
+        "CAT-002"
+      ],
+      "method": "CUSTOM",
+      "solution": "Доказательная география по ингредиентам/источникам",
+      "scope": "Смешанные напитки и подземный пул не определять по namespace",
+      "costRiskEvidence": "С; решение политики requires_review"
+    },
+    {
+      "ids": [
+        "CAT-003",
+        "CAT-004",
+        "CAT-006"
+      ],
+      "method": "ADAPTER",
+      "solution": "Существующий RecipeManager/API конкретного устройства",
+      "scope": "Точный read-only вид, не новая3×3 кухня; unknown оставить review",
+      "costRiskEvidence": "С; 442записи сохранены, нестандартные классы не все поддержаны"
+    },
+    {
+      "ids": [
+        "CUR-001"
+      ],
+      "method": "CONFIG",
+      "solution": "Отдельный профиль26безNumismatics",
+      "scope": "Мир/баланс HT проверять отдельно от ненулевого Num банка",
+      "costRiskEvidence": "Н; тестовая миграция, рабочие миры не менять"
+    },
+    {
+      "ids": [
+        "CUR-002"
+      ],
+      "method": "ADAPTER",
+      "solution": "Утверждённый минимальный виртуальный кошелёк HT",
+      "scope": "Сохранить текущие теги/μ/баланс; единство API и будущие переводы отдельным этапом",
+      "costRiskEvidence": "Н–С; выбор владельца получен, backend менять не требуется"
+    },
+    {
+      "ids": [
+        "CUR-003"
+      ],
+      "method": "DEFER",
+      "solution": "Текущий виртуальный кошелёк",
+      "scope": "Номиналы/передача/физические деньги требуют решения",
+      "costRiskEvidence": "В; риск потери или двойного денежного обеспечения"
+    },
+    {
+      "ids": [
+        "CORE-001",
+        "CORE-002",
+        "CORE-003",
+        "CORE-004",
+        "CORE-005",
+        "CORE-007",
+        "CORE-008",
+        "CORE-009"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Действующие системы Harvest & Trade",
+      "scope": "Сохранить рынок/качество/знания/P6/энциклопедии/профессии; не заменить аналогами",
+      "costRiskEvidence": "Н для сохранения; код и исторические тесты"
+    },
+    {
+      "ids": [
+        "CORE-006",
+        "CORE-010",
+        "ADP-001",
+        "ADP-002",
+        "ADP-003"
+      ],
+      "method": "ADAPTER",
+      "solution": "Forge события / original FD и BnC API",
+      "scope": "Авторство/жидкости/offline delivery; родное устройство не proof само по себе",
+      "costRiskEvidence": "В; частичное API/игровое подтверждение, нужна отрицательная матрица"
+    },
+    {
+      "ids": [
+        "ADP-004"
+      ],
+      "method": "ADAPTER",
+      "solution": "JEI runtime API целевой версии",
+      "scope": "Скрывать только личные неизвестные блюда; не весь просмотр рецептов",
+      "costRiskEvidence": "С; JEI не установлен в исходном27профиле"
+    },
+    {
+      "ids": [
+        "SEC-001",
+        "SEC-002",
+        "QA-001",
+        "QA-002",
+        "QA-003",
+        "QA-004",
+        "QA-005",
+        "FUT-011"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Изолированные Forge клиенты/server + тестовые инструменты",
+      "scope": "Существующие кейсы сохранять; проверять новые зависимости/машины/сохранения",
+      "costRiskEvidence": "С; часть PASS, не покрытие всех рас и модов"
+    },
+    {
+      "ids": [
+        "LOOT-001"
+      ],
+      "method": "DATAPACK",
+      "solution": "Внешние региональные пулы и vanilla tableIDs",
+      "scope": "427кандидатов, но подземный пул и спорная география не доказаны",
+      "costRiskEvidence": "Н–С; модель80001, не все игровые сундуки"
+    },
+    {
+      "ids": [
+        "LOOT-002",
+        "LOOT-005"
+      ],
+      "method": "ADAPTER",
+      "solution": "Vanilla loot tables / Forge GLM + inventory-aware hook",
+      "scope": "Дополнять без потери исходной награды; capacity/restart не покрывает голый append",
+      "costRiskEvidence": "С; конкретный after-fill hook ещё не доказан"
+    },
+    {
+      "ids": [
+        "LOOT-003",
+        "MOD-007"
+      ],
+      "method": "ADAPTER",
+      "solution": "Lootr конкретной Forge версии",
+      "scope": "Личный ролл на игрока и одноразовость; не общий processed флаг",
+      "costRiskEvidence": "В; новый runtime адаптер не проверен"
+    },
+    {
+      "ids": [
+        "LOOT-004"
+      ],
+      "method": "CUSTOM",
+      "solution": "Серверное происхождение FoodProvenance/HMAC",
+      "scope": "WORLD_LOOT до fallback eggC; упаковка/снятие NBT/legacy политика",
+      "costRiskEvidence": "В; уникальная защита экономики, блокер публичной торговли"
+    },
+    {
+      "ids": [
+        "TRADE-001",
+        "TRADE-002"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Mentor + FoodMarket + серверные транзакции HT",
+      "scope": "Две вкладки и безопасный payout; не отдельный магазин/трактирщик",
+      "costRiskEvidence": "С; ядро есть, публичная закупка закрыта"
+    },
+    {
+      "ids": [
+        "TRADE-003",
+        "ENG-002"
+      ],
+      "method": "CONFIG",
+      "solution": "Каталог товаров/Forge tags и точечные ограничения рецептов",
+      "scope": "Точные цены/ID/прогрессия, не глобальный запрет Create",
+      "costRiskEvidence": "С; нужны реальные пути производства/Endусловия"
+    },
+    {
+      "ids": [
+        "TRADE-004"
+      ],
+      "method": "ADAPTER",
+      "solution": "Vanilla gossip либо Bountiful/Pueblo модель после сравнения",
+      "scope": "Их репутация не идентична персональной village репутации HT; один авторитет",
+      "costRiskEvidence": "В; простая собственная SavedData может быть дешевле миграции"
+    },
+    {
+      "ids": [
+        "TRADE-005"
+      ],
+      "method": "CUSTOM",
+      "solution": "Серверный RNG и сохранённое предложение",
+      "scope": "Один подтверждённый бросок/коэффициенты/защита от reroll",
+      "costRiskEvidence": "С; сторонний quest API не решает сделку атомарно"
+    },
+    {
+      "ids": [
+        "ENG-001"
+      ],
+      "method": "ADAPTER",
+      "solution": "Vanilla VillagerProfession/POI; DDV как кандидат",
+      "scope": "Не конфликтовать с машинами; сохранить старые registry IDs",
+      "costRiskEvidence": "С; vanilla уже используется, DDV новый namespace"
+    },
+    {
+      "ids": [
+        "STRUCT-001"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "StructureTemplate/NBT tools",
+      "scope": "Аудит палитр/entities/контейнеров/команд, не новый формат",
+      "costRiskEvidence": "Н; переданные оригиналы не редактировать"
+    },
+    {
+      "ids": [
+        "STRUCT-002",
+        "STRUCT-003"
+      ],
+      "method": "DATAPACK",
+      "solution": "Vanilla jigsaw/template pools; один village generator",
+      "scope": "Геометрия/дороги/биомы; HT привязывает официальное место к одному рынку",
+      "costRiskEvidence": "С; нужен целевой worldgen тест, не механика другого рынка"
+    },
+    {
+      "ids": [
+        "MOD-001",
+        "MOD-012"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Официальные metadata API/файлы и manifest",
+      "scope": "Отбор загрузчика/версий/лицензий; пустые поля требуют проверки",
+      "costRiskEvidence": "С; первичный71кандидат не полная runtime матрица"
+    },
+    {
+      "ids": [
+        "MOD-002",
+        "MOD-003"
+      ],
+      "method": "USE_MOD",
+      "solution": "Tectonic/Terralith/Incendium/Nullscape, выбранные YUNG/данжи",
+      "scope": "Генерация; проверять точные версии/плотность, отсутствующий Forge файл — блокер",
+      "costRiskEvidence": "С; ранее утверждены, file/runtime аудит всей группы ещё впереди"
+    },
+    {
+      "ids": [
+        "MOD-004"
+      ],
+      "method": "USE_MOD",
+      "solution": "ModernFix/FerriteCore/Embeddium + spark",
+      "scope": "Измерения времени/памяти/MSPT вместо самостоятельного оптимизатора",
+      "costRiskEvidence": "С; файлы отобраны, ускорение не доказано"
+    },
+    {
+      "ids": [
+        "MOD-005",
+        "MOD-006"
+      ],
+      "method": "USE_MOD",
+      "solution": "Ранее выбранные QoL/декор/контейнеры",
+      "scope": "Клавиши/сортировка/proof/Corpse/Polymorph; клиентские не класть без проверки наserver",
+      "costRiskEvidence": "С; весь набор в INTEGRATIONS, совместимость не заявлена"
+    },
+    {
+      "ids": [
+        "MOD-008"
+      ],
+      "method": "DEFER",
+      "solution": "Один согласованный фэнтези профиль позже",
+      "scope": "Не обязывать всю серию для начала фермы; защита жителей/частота угроз",
+      "costRiskEvidence": "В; новые бои/лут требуют баланса"
+    },
+    {
+      "ids": [
+        "MOD-009"
+      ],
+      "method": "CONFIG",
+      "solution": "Pxl’s Paths после проверки файла",
+      "scope": "Грядки/декор/Create protected, не писать свой движок троп",
+      "costRiskEvidence": "С; параметры конкретной версии ещё проверить"
+    },
+    {
+      "ids": [
+        "MOD-010"
+      ],
+      "method": "USE_MOD",
+      "solution": "Simple Voice Chat",
+      "scope": "48блоков/группы; UDP24454 настраивает владелец, без изменения сети агентом",
+      "costRiskEvidence": "Н–С; реальный звонок отдельно"
+    },
+    {
+      "ids": [
+        "MOD-011",
+        "FUT-004"
+      ],
+      "method": "ADAPTER",
+      "solution": "Antique Atlas8 + Here Be Doodles",
+      "scope": "Метки/линии уже готовые; HT снимок рынка/обнаружение/права",
+      "costRiskEvidence": "С; AA4 не автоматическая замена, API выбранной AA8 версии требует проверки"
+    },
+    {
+      "ids": [
+        "FUT-001"
+      ],
+      "method": "ADAPTER",
+      "solution": "Bountiful как первая доска; FTBQuests для обучения",
+      "scope": "Demand/quality/μ награды и один payout HT, не только выдача emerald",
+      "costRiskEvidence": "С–В; оригинальные пулы есть, защищённый reward hook ещё нужен"
+    },
+    {
+      "ids": [
+        "FUT-002"
+      ],
+      "method": "ADAPTER",
+      "solution": "Pueblo Vivo как кандидат дальнего поселения",
+      "scope": "Нужды/проекты/склад готовые; единство villageID/репутации/валюты не решено",
+      "costRiskEvidence": "В; отложить из первого survival gate"
+    },
+    {
+      "ids": [
+        "FUT-003"
+      ],
+      "method": "ADAPTER",
+      "solution": "Create inventory/logistics + Storage Drawers",
+      "scope": "Физическая вместимость/перемещение готовы; приёмка/качество/оплата/права HT",
+      "costRiskEvidence": "С; поштучная поставка не равна контрактному обязательству"
+    },
+    {
+      "ids": [
+        "FUT-005"
+      ],
+      "method": "USE_MOD",
+      "solution": "Serene либо Ecliptic, FD soil, один livestock overhaul",
+      "scope": "Сезоны/компост/генетика не писать; Croptopia/севооборот/уютный баланс ещё проверить",
+      "costRiskEvidence": "С; кандидаты не одобрены как окончательный состав"
+    },
+    {
+      "ids": [
+        "FUT-006"
+      ],
+      "method": "DEFER",
+      "solution": "Сезонный API и будущие market events HT",
+      "scope": "Праздники/дефициты связать с реальными сезонами после ядра",
+      "costRiskEvidence": "С; события не обязательны первой альфе"
+    },
+    {
+      "ids": [
+        "FUT-007"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Create PackageItem/Packager",
+      "scope": "Упаковка/адрес готовы; HMAC/count/stack roundtrip и один payout отдельно",
+      "costRiskEvidence": "Н–С; bytecode и реальный API NBT/HMAC roundtrip PASS, физический маршрут не проверен"
+    },
+    {
+      "ids": [
+        "FUT-008"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Create trains/stations/schedules; Navigator optional",
+      "scope": "Транспорт готов; стоимость/приёмка/разгруженные чанки требуют HT адаптера",
+      "costRiskEvidence": "С; не писать вторую железную дорогу"
+    },
+    {
+      "ids": [
+        "FUT-009"
+      ],
+      "method": "CUSTOM",
+      "solution": "Журнал серверных сделок HT",
+      "scope": "Доходы/расходы/сезоны/маршруты; сторонние кошельки не знают полную себестоимость",
+      "costRiskEvidence": "С; отложить до единой торговой транзакции"
+    },
+    {
+      "ids": [
+        "FUT-010",
+        "FUT-012"
+      ],
+      "method": "DEFER",
+      "solution": "Готовые приключенческие/транспортные моды после согласования",
+      "scope": "Не вводить обязательные RPG классы и тяжёлую физическую логистику",
+      "costRiskEvidence": "В; владелец ещё определяет фэнтези"
+    },
+    {
+      "ids": [
+        "FUT-013"
+      ],
+      "method": "DROP",
+      "solution": "Использовать существующего chef_mentor/Кулинара",
+      "scope": "Отдельный трактирщик уже отложен; это не отмена закупки готовой еды",
+      "costRiskEvidence": "Н; утверждённое ранее объединение профессий"
+    },
+    {
+      "ids": [
+        "REUSE-001"
+      ],
+      "method": "USE_EXISTING",
+      "solution": "Официальные источники/71кандидат/данные прежнего аудита",
+      "scope": "Первичный отбор готов; непроверенные API/runtime явно перечислены",
+      "costRiskEvidence": "С;12JAR адресно прочитаны, не полная игровая матрица"
+    },
+    {
+      "ids": [
+        "REUSE-002"
+      ],
+      "method": "CONFIG",
+      "solution": "Малые изолированные группы и manifest",
+      "scope": "От baseline к оптимизации/сезонам; не менять рабочую сборку владельца",
+      "costRiskEvidence": "С; каждый новый профиль требует измерений и client/dedicated"
+    }
+  ]
+}

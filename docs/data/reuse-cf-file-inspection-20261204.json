@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "projectUrl": "https://www.curseforge.com/minecraft/mc-mods/data-driven-villagers",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/data-driven-villagers/files/8993259",
+      "url": "https://mediafilez.forgecdn.net/files/8993/259/datadrivenvillagers-forge-mc1.20.1-1.0.0.jar",
+      "file": "datadrivenvillagers-forge-mc1.20.1-1.0.0.jar",
+      "sha256": "2a799213399c7382c52831adfbc9169bee087316d50bd5f2f0c50af6c41b6ba4",
+      "metadataToml": "modLoader = \"javafml\"\nloaderVersion = \"[47,)\"\nlicense = \"GPL-3.0-only\"\n\n[[mods]]\nmodId = \"datadrivenvillagers\"\nversion = \"1.0.0+mc1.20.1\"\ndisplayName = \"DataDrivenVillagers\"\nauthors = \"Lion\"\nlogoFile = \"assets/datadrivenvillagers/icon.png\"\ndescription = '''\nDefine villager professions in JSON. Bind one to a workstation block, give it a texture, and let VillagersTradingPlus handle the trades.\n\nSupport: https://www.patreon.com/cw/LithiumPlus\n'''\n\n# No [[mixins]] block: Forge reads mixin configs from the jar manifest, which forge/build.gradle\n# fills through loom's mixinConfig.\n\n[[dependencies.datadrivenvillagers]]\nmodId = \"forge\"\nmandatory = true\nversionRange = \"[47,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n[[dependencies.datadrivenvillagers]]\nmodId = \"minecraft\"\n# Closed on purpose. The code is bound to APIs that changed in 1.20.2, so an open upper bound would\n# only produce crash reports from players on a version this jar was never built for.\nmandatory = true\nversionRange = \"[1.20.1,1.20.2)\"\nordering = \"NONE\"\nside = \"BOTH\"\n\n# Optional: professions work without it, only without trades. Loaded after it so it sees our professions.\n[[dependencies.datadrivenvillagers]]\nmodId = \"villagertradingplus\"\nmandatory = false\nversionRange = \"[1.0.0,)\"\nordering = \"AFTER\"\nside = \"BOTH\"\n",
+      "targetedClassNames": [
+        "com/lion/datadrivenvillagers/ConfigFiles$StreamWriter.class",
+        "com/lion/datadrivenvillagers/ConfigFiles.class",
+        "com/lion/datadrivenvillagers/client/editor/ProfessionEditorScreen$1.class",
+        "com/lion/datadrivenvillagers/client/editor/ProfessionEditorScreen$FearMode.class",
+        "com/lion/datadrivenvillagers/client/editor/ProfessionEditorScreen$PlanMode.class",
+        "com/lion/datadrivenvillagers/client/editor/ProfessionEditorScreen$Tab.class",
+        "com/lion/datadrivenvillagers/client/editor/ProfessionEditorScreen$Wrapped.class",
+        "com/lion/datadrivenvillagers/client/editor/ProfessionEditorScreen.class",
+        "com/lion/datadrivenvillagers/platform/ConfigDirectory.class",
+        "com/lion/datadrivenvillagers/platform/forge/ConfigDirectoryImpl.class",
+        "com/lion/datadrivenvillagers/profession/Attack.class",
+        "com/lion/datadrivenvillagers/profession/EntityRange.class",
+        "com/lion/datadrivenvillagers/profession/ExampleProfession.class",
+        "com/lion/datadrivenvillagers/profession/Fears.class",
+        "com/lion/datadrivenvillagers/profession/HatKind.class",
+        "com/lion/datadrivenvillagers/profession/JobSiteTag.class",
+        "com/lion/datadrivenvillagers/profession/JobSiteTickets.class",
+        "com/lion/datadrivenvillagers/profession/NaturalBlocks.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionAttributes.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionBehaviours.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionDefinition.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionLoader$BlockVerdict.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionLoader.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionParser.class",
+        "com/lion/datadrivenvillagers/profession/ProfessionRegistry.class",
+        "com/lion/datadrivenvillagers/profession/ScheduleActivity.class",
+        "com/lion/datadrivenvillagers/profession/ScheduleDefinition$Entry.class",
+        "com/lion/datadrivenvillagers/profession/ScheduleDefinition.class",
+        "com/lion/datadrivenvillagers/profession/ScheduleParser.class",
+        "com/lion/datadrivenvillagers/profession/StructureBulkBlocks.class",
+        "com/lion/datadrivenvillagers/profession/VillagerSchedules$1.class",
+        "com/lion/datadrivenvillagers/profession/VillagerSchedules.class",
+        "com/lion/datadrivenvillagers/profession/WorkBehaviour.class"
+      ],
+      "evidence": "official file page and official CDN; no independently provided hash was available",
+      "runtimeTested": false
+    },
+    {
+      "projectUrl": "https://www.curseforge.com/minecraft/mc-mods/croptopia-x-serene-seasons",
+      "filePage": "https://www.curseforge.com/minecraft/mc-mods/croptopia-x-serene-seasons/files/9627355",
+      "url": "https://mediafilez.forgecdn.net/files/9627/355/croptopia_serene_seasons-1.0.0-1.20.1-forge.jar",
+      "file": "croptopia_serene_seasons-1.0.0-1.20.1-forge.jar",
+      "sha256": "78a5a36adf98e637bf46eed3ba4249ecfedb5f745d7e5fa7db01b7b0146b88ef",
+      "metadataToml": "modLoader=\"lowcodefml\"\nloaderVersion=\"[47,)\"\nlicense=\"All Rights Reserved\"\n\n[[mods]]\nmodId=\"croptopia_serene_seasons\"\nversion=\"1.0.0\"\ndisplayName=\"Croptopia X Serene Seasons\"\nlogoFile=\"pack.png\"\nauthors=\"FLAMEBRINGER808\"\ndescription='''\nSeamlessly integrates Croptopia with Serene Seasons for Minecraft 1.20.1: adds fertility tooltips to all seeds and saplings, enforces seasonal growth rules for crops, and protects orchards from seasonal decay.\n'''\n\n[[dependencies.croptopia_serene_seasons]]\n    modId=\"minecraft\"\n    mandatory=true\n    versionRange=\"[1.20.1,1.20.2)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.croptopia_serene_seasons]]\n    modId=\"croptopia\"\n    mandatory=true\n    versionRange=\"[2.2.0,)\"\n    ordering=\"AFTER\"\n    side=\"BOTH\"\n\n[[dependencies.croptopia_serene_seasons]]\n    modId=\"sereneseasons\"\n    mandatory=true\n    versionRange=\"[9.0.0,)\"\n    ordering=\"AFTER\"\n    side=\"BOTH\"\n",
+      "targetedClassNames": [],
+      "evidence": "official file page and official CDN; no independently provided hash was available",
+      "runtimeTested": false
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "scope": "targeted official JAR metadata; no installation or full catalog export",
+  "files": [
+    {
+      "query": "Serene Seasons",
+      "file": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/WMrhrybF/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "sha256": "57c99eb15acce34bc768279faa3f1d5fbb29715fa507a7bd50944dc1b0d9e315",
+      "modIds": [
+        "sereneseasons"
+      ],
+      "licenseDeclared": "All Rights Reserved",
+      "dependenciesToml": {
+        "sereneseasons": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47.3.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "glitchcore",
+            "mandatory": true,
+            "versionRange": "[0.0.1.1,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[47,)",
+      "configClassCandidates": [
+        "sereneseasons/api/SSBlockEntities.class",
+        "sereneseasons/api/SSBlocks.class",
+        "sereneseasons/api/SSGameRules.class",
+        "sereneseasons/api/SSItems.class",
+        "sereneseasons/config/FertilityConfig.class",
+        "sereneseasons/config/SeasonsConfig$SeasonProperties.class",
+        "sereneseasons/config/SeasonsConfig.class"
+      ],
+      "dataNamespaces": [
+        "c",
+        "forge",
+        "sereneseasons"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "SeasonHUD",
+      "file": "seasonhud-forge-1.20.1-2.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/VNjUn3NA/versions/6n2Hz48p/seasonhud-forge-1.20.1-2.0.12.jar",
+      "sha256": "23a74e8bfae02ebe943d8e1bcb3218ead9ec11f097863d1ce551f5e6f0e5ed2f",
+      "modIds": [
+        "seasonhud"
+      ],
+      "licenseDeclared": "MIT",
+      "dependenciesToml": {
+        "seasonhud": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[46,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20, 1.20.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "sereneseasons",
+            "mandatory": false,
+            "versionRange": "[9.1.0.0,)",
+            "ordering": "AFTER",
+            "side": "BOTH"
+          },
+          {
+            "modId": "xaerominimap",
+            "mandatory": false,
+            "versionRange": "[25.3.0,)",
+            "ordering": "AFTER",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "map_atlases",
+            "mandatory": false,
+            "versionRange": "[1.20-6.0.0,)",
+            "ordering": "AFTER",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "ftbchunks",
+            "mandatory": false,
+            "versionRange": "[2001.3.2,)",
+            "ordering": "AFTER",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "journeymap",
+            "mandatory": false,
+            "versionRange": "[1.20.1-6.0.0,)",
+            "ordering": "AFTER",
+            "side": "CLIENT"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[46,)",
+      "configClassCandidates": [
+        "club/iananderson/seasonhud/config/DefaultValues$Client.class",
+        "club/iananderson/seasonhud/config/DefaultValues$Server.class",
+        "club/iananderson/seasonhud/config/DefaultValues.class",
+        "club/iananderson/seasonhud/config/SeasonHudClient.class",
+        "club/iananderson/seasonhud/config/SeasonHudServer.class"
+      ],
+      "dataNamespaces": [
+        "accessories",
+        "curios",
+        "seasonhud",
+        "trinkets"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "DragN's Livestock Overhaul",
+      "file": "DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
+      "url": "https://cdn.modrinth.com/data/fNM5n4ac/versions/kEPXPF5A/DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
+      "sha256": "ef44c0071a3133bf9a0b6275e7829f170787abc28b86f68b6f495be720b62a5f",
+      "modIds": [
+        "dragnlivestock"
+      ],
+      "licenseDeclared": "All Rights Reserved, DragN0007",
+      "dependenciesToml": {
+        "dragnlivestock": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1]",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "geckolib",
+            "mandatory": true,
+            "versionRange": "[4.4.4,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "patchouli",
+            "mandatory": true,
+            "versionRange": "[1.20.1-84,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "dragnpets",
+            "mandatory": false,
+            "versionRange": "[2.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "medievalembroidery",
+            "mandatory": false,
+            "versionRange": "[0.7,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "deadlydinos",
+            "mandatory": false,
+            "versionRange": "[1.0,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "47,)",
+      "configClassCandidates": [],
+      "dataNamespaces": [
+        "dragnlivestock",
+        "forge",
+        "iceandfire",
+        "livestock_overhaul_guide",
+        "medievalembroidery",
+        "minecraft",
+        "origins",
+        "productivebees",
+        "tfc"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "Genetic Animals",
+      "file": "GeneticAnimals-0_11_16.jar",
+      "url": "https://cdn.modrinth.com/data/DYjPZExA/versions/WBWFanRy/GeneticAnimals-0_11_16.jar",
+      "sha256": "b459a6d164b6099bf2af9fc50db53d178864a1d575dd78d49428110ddf8d8a10",
+      "modIds": [
+        "eanimod"
+      ],
+      "licenseDeclared": "All Rights Reserved",
+      "dependenciesToml": {},
+      "modLoader": "javafml",
+      "loaderVersion": "[47,)",
+      "configClassCandidates": [
+        "mokiyoki/enhancedanimals/config/GeneticAnimalsConfig$CommonConfig.class",
+        "mokiyoki/enhancedanimals/config/GeneticAnimalsConfig.class",
+        "mokiyoki/enhancedanimals/config/HungerConfigEnum.class",
+        "mokiyoki/enhancedanimals/config/IconStyleConfigEnum.class"
+      ],
+      "dataNamespaces": [
+        "eanimod",
+        "forge",
+        "iceandfire",
+        "minecraft"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "ChoiceTheorem's Overhauled Village",
+      "file": "[forge]ctov-3.4.14.jar",
+      "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar",
+      "sha256": "c4b0326efa655b180cc2b9d87994ca639ee4415debbf45788f665e9f4f864d3c",
+      "modIds": [
+        "ctov"
+      ],
+      "licenseDeclared": "BY-NC-ND-4.0",
+      "dependenciesToml": {
+        "ctov": [
+          {
+            "modId": "lithostitched",
+            "mandatory": true,
+            "versionRange": "[1.4,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20,1.21)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[47,)",
+      "configClassCandidates": [],
+      "dataNamespaces": [
+        "ctov",
+        "minecraft",
+        "monobank",
+        "wares"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "Pueblo Vivo",
+      "file": "pueblovivo-1.7.0.jar",
+      "url": "https://cdn.modrinth.com/data/eHek4dwc/versions/C34ClE9m/pueblovivo-1.7.0.jar",
+      "sha256": "f5c2f3fae75c523e36f8e4073a66629965e7284f7759f86cd28f3c1006dc7461",
+      "modIds": [
+        "pueblovivo"
+      ],
+      "licenseDeclared": "MIT",
+      "dependenciesToml": {
+        "pueblovivo": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,1.21)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[47,)",
+      "configClassCandidates": [
+        "com/example/pueblovivo/config/PuebloConfig.class"
+      ],
+      "dataNamespaces": [
+        "pueblovivo"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "Bountiful",
+      "file": "Bountiful-6.0.4+1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/BpwWFOVM/versions/EM7Su3PD/Bountiful-6.0.4%2B1.20.1-forge.jar",
+      "sha256": "ba171d8cf146faa138563b4b7114742e1589fc444fce7503a1779eb80a8a4765",
+      "modIds": [
+        "bountiful"
+      ],
+      "licenseDeclared": "GPL 3.0",
+      "dependenciesToml": {
+        "bountiful": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "kambrik",
+            "mandatory": true,
+            "versionRange": "[6.1.0,7.0.0)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      },
+      "modLoader": "kotlinforforge",
+      "loaderVersion": "[4,)",
+      "configClassCandidates": [
+        "io/ejekta/bountiful/config/BountifulConfigData$$serializer.class",
+        "io/ejekta/bountiful/config/BountifulIO.class",
+        "io/ejekta/bountiful/config/ResourceLoadStrategy$Companion.class",
+        "io/ejekta/bountiful/config/ResourceLoadStrategy.class",
+        "io/ejekta/bountiful/config/BountifulConfigData$Companion.class",
+        "io/ejekta/bountiful/config/BountifulConfigData.class",
+        "io/ejekta/bountiful/config/JsonFormats.class"
+      ],
+      "dataNamespaces": [
+        "bountiful"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "Lightman's Currency",
+      "file": "lightmanscurrency-1.20.1-2.3.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/wvMc8AJt/versions/CmqiNDe3/lightmanscurrency-1.20.1-2.3.0.6.jar",
+      "sha256": "cf232aedaa4ac553a9e5f2bd8571a10306bfcd39aff7e689d13cb1a0de636d1e",
+      "modIds": [
+        "lightmanscurrency"
+      ],
+      "licenseDeclared": "Apache License 2.0",
+      "dependenciesToml": {
+        "lightmanscurrency": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20.1,1.20.2)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "lightmansdiscord",
+            "mandatory": false,
+            "versionRange": "[1.20-0.2.0.0,1.20-0.3.0.0)",
+            "ordering": "NONE",
+            "side": "SERVER"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[47,)",
+      "configClassCandidates": [
+        "io/github/lightman314/lightmanscurrency/api/config/ClientConfigFile.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigAPI.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigComments$Builder.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigComments.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigFile$ConfigBuilder.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigFile$ConfigSection.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigFile$ConfigSectionBuilder.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigFile$LoadPhase.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigFile.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigReloadable$1.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigReloadable$2.class",
+        "io/github/lightman314/lightmanscurrency/api/config/ConfigReloadable.class",
+        "io/github/lightman314/lightmanscurrency/api/config/SyncedConfigFile.class",
+        "io/github/lightman314/lightmanscurrency/client/config/CustomItemScaleConfigOption.class",
+        "io/github/lightman314/lightmanscurrency/client/config/CustomItemScaleData.class",
+        "io/github/lightman314/lightmanscurrency/client/config/ItemTest$MatchTest.class",
+        "io/github/lightman314/lightmanscurrency/client/config/ItemTest$TagTest.class",
+        "io/github/lightman314/lightmanscurrency/client/config/ItemTest.class",
+        "io/github/lightman314/lightmanscurrency/client/config/ItemTestListOption.class",
+        "io/github/lightman314/lightmanscurrency/client/gui/screen/config/MasterCoinListConfigOption.class",
+        "io/github/lightman314/lightmanscurrency/common/config/BonusForEnchantmentListOption$Parser.class",
+        "io/github/lightman314/lightmanscurrency/common/config/BonusForEnchantmentListOption.class",
+        "io/github/lightman314/lightmanscurrency/common/config/ItemOverrideListOption$Parser.class",
+        "io/github/lightman314/lightmanscurrency/common/config/ItemOverrideListOption.class",
+        "io/github/lightman314/lightmanscurrency/common/config/VillagerTradeModsOption$Parser.class",
+        "io/github/lightman314/lightmanscurrency/common/config/VillagerTradeModsOption.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/CPacketEditConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/CPacketEditConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/CPacketTrackServerFile$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/CPacketTrackServerFile.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketEditConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketEditConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketEditListConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketEditListConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketEditMapConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketEditMapConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketReloadConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketReloadConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketResetConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketResetConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketSyncConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketSyncConfig.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketViewConfig$H.class",
+        "io/github/lightman314/lightmanscurrency/network/message/config/SPacketViewConfig.class",
+        "io/github/lightman314/lightmanscurrency/util/config/ItemValueConfig.class",
+        "io/github/lightman314/lightmanscurrency/util/config/MoneyValueConfig.class",
+        "io/github/lightman314/lightmanscurrency/util/config/ScreenPositionConfig.class"
+      ],
+      "dataNamespaces": [
+        "carryon",
+        "computercraft",
+        "create",
+        "curios",
+        "forge",
+        "ftbchunks",
+        "lightmanscurrency",
+        "minecraft"
+      ],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "Embeddium",
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "modIds": [
+        "embeddium",
+        "rubidium"
+      ],
+      "licenseDeclared": "LGPL-3.0-only",
+      "dependenciesToml": {
+        "embeddium": [
+          {
+            "modId": "oculus",
+            "mandatory": false,
+            "versionRange": "(1.6.15,)",
+            "ordering": "BEFORE",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "textrues_embeddium_options",
+            "mandatory": false,
+            "versionRange": "[0.0.0-NOT-COMPATIBLE]",
+            "ordering": "BEFORE",
+            "side": "CLIENT"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[47,)",
+      "configClassCandidates": [
+        "me/jellysquid/mods/sodium/client/platform/windows/api/Kernel32.class",
+        "me/jellysquid/mods/sodium/client/platform/windows/api/User32.class",
+        "org/embeddedt/embeddium/api/BlockRendererRegistry$RenderPopulator.class",
+        "org/embeddedt/embeddium/api/BlockRendererRegistry$RenderResult.class",
+        "org/embeddedt/embeddium/api/BlockRendererRegistry$Renderer.class",
+        "org/embeddedt/embeddium/api/BlockRendererRegistry.class",
+        "org/embeddedt/embeddium/api/ChunkDataBuiltEvent.class",
+        "org/embeddedt/embeddium/api/ChunkMeshEvent.class",
+        "org/embeddedt/embeddium/api/EmbeddiumConstants.class",
+        "org/embeddedt/embeddium/api/MeshAppender$Context.class",
+        "org/embeddedt/embeddium/api/MeshAppender.class",
+        "org/embeddedt/embeddium/api/OptionGUIConstructionEvent.class",
+        "org/embeddedt/embeddium/api/OptionGroupConstructionEvent.class",
+        "org/embeddedt/embeddium/api/OptionPageConstructionEvent.class",
+        "org/embeddedt/embeddium/config/ConfigMigrator.class",
+        "org/embeddedt/embeddium/render/frapi/FRAPIModelUtils.class",
+        "org/embeddedt/embeddium/render/frapi/FRAPIRenderHandler.class",
+        "org/embeddedt/embeddium/render/frapi/IndigoBlockRenderContext$1.class",
+        "org/embeddedt/embeddium/render/frapi/IndigoBlockRenderContext.class",
+        "org/embeddedt/embeddium/render/frapi/SpriteFinderCache$1.class",
+        "org/embeddedt/embeddium/render/frapi/SpriteFinderCache$Finder.class",
+        "org/embeddedt/embeddium/render/frapi/SpriteFinderCache.class"
+      ],
+      "dataNamespaces": [],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    },
+    {
+      "query": "ModernFix",
+      "file": "modernfix-forge-5.28.9+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+      "sha256": "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a",
+      "modIds": [
+        "modernfix"
+      ],
+      "licenseDeclared": "GNU LGPL 3.0",
+      "dependenciesToml": {
+        "modernfix": [
+          {
+            "modId": "forge",
+            "mandatory": true,
+            "versionRange": "[46.0.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1.20, 1.21)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "jei",
+            "mandatory": false,
+            "versionRange": "[15.8.0.11,)",
+            "ordering": "NONE",
+            "side": "CLIENT"
+          }
+        ]
+      },
+      "modLoader": "javafml",
+      "loaderVersion": "[46,)",
+      "configClassCandidates": [
+        "org/embeddedt/modernfix/core/config/BuiltInOptions.class",
+        "org/embeddedt/modernfix/core/config/ModernFixEarlyConfig$DefaultSettingMapBuilder.class",
+        "org/embeddedt/modernfix/core/config/ModernFixEarlyConfig$PackageMetadata.class",
+        "org/embeddedt/modernfix/core/config/ModernFixEarlyConfig.class",
+        "org/embeddedt/modernfix/core/config/Option.class",
+        "org/embeddedt/modernfix/core/config/OptionCategories.class",
+        "org/embeddedt/modernfix/core/config/OptionType$1.class",
+        "org/embeddedt/modernfix/core/config/OptionType$2.class",
+        "org/embeddedt/modernfix/core/config/OptionType.class",
+        "org/embeddedt/modernfix/forge/config/ConfigFixer$LockingConfigHandler.class",
+        "org/embeddedt/modernfix/forge/config/ConfigFixer.class",
+        "org/embeddedt/modernfix/forge/config/NightConfigFixer$MonitoringConfigTracker.class",
+        "org/embeddedt/modernfix/forge/config/NightConfigFixer$MonitoringMap.class",
+        "org/embeddedt/modernfix/forge/config/NightConfigFixer.class",
+        "org/embeddedt/modernfix/forge/config/NightConfigWatchThrottler$1$1.class",
+        "org/embeddedt/modernfix/forge/config/NightConfigWatchThrottler$1.class",
+        "org/embeddedt/modernfix/forge/config/NightConfigWatchThrottler.class"
+      ],
+      "dataNamespaces": [],
+      "apiSemantics": "requires_review: class names and TOML alone do not prove compatibility",
+      "installed": false
+    }
+  ]
+}
