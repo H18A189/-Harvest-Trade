@@ -1,0 +1,56 @@
+{
+  "assertions": 80001,
+  "structures": {
+    "village": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 6565,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "dungeon": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 8463,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "mineshaft": {
+      "status": "blocked_by_missing_underground_evidence"
+    },
+    "shipwreck": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 8981,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "underwater_ruins": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 8517,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "buried_treasure": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 10000,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "nether_fortress": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 8976,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "bastion": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 10000,
+      "status": "data_simulation_pass_not_game_test"
+    },
+    "end_city": {
+      "simulatedRolls": 10000,
+      "nonemptyRolls": 10000,
+      "status": "data_simulation_pass_not_game_test"
+    }
+  },
+  "poolSizes": {
+    "overworld": 338,
+    "ocean": 43,
+    "nether": 22,
+    "end": 24,
+    "underground": 0
+  },
+  "excluded": 15
+}
