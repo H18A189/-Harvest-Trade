@@ -1,0 +1,39 @@
+{
+  "numismaticsAbsent": true,
+  "modCount": 36,
+  "catalogEntries": 442,
+  "restoredWheatStock": 97,
+  "persistedPlayers": [
+    {
+      "coins": 980,
+      "boards": 1,
+      "remainder": 0
+    },
+    {
+      "coins": 980,
+      "boards": 1,
+      "remainder": 0
+    }
+  ],
+  "startupAndPersistence": "PASS",
+  "mechanicalCrafterHandler": {
+    "farmersdelight:egg_sandwich": {
+      "empty": false,
+      "count": 1,
+      "scope": "actual Create recipe execution handler, not a powered multiblock"
+    },
+    "farmersdelight:mixed_salad": {
+      "empty": true,
+      "count": 0,
+      "scope": "actual Create recipe execution handler, not a powered multiblock"
+    },
+    "farmersdelight:chicken_sandwich": {
+      "empty": true,
+      "count": 0,
+      "scope": "actual Create recipe execution handler, not a powered multiblock"
+    }
+  },
+  "externalEgg": "C policy; no manual proof; forged manual NBT INVALID",
+  "fakePlayerDiscoveryRejected": true,
+  "status": "PASS within recorded scope"
+}
