@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "status": "static_preflight_only_datapack_uninstalled",
+  "sourceSha256": "78a5a36adf98e637bf46eed3ba4249ecfedb5f745d7e5fa7db01b7b0146b88ef",
+  "sereneSeasons": "9.1.0.3",
+  "requiredDependency": "glitchcore >=0.0.1.1; absent in baseline; season runtime not launched",
+  "compatJarBlocker": "Croptopia >=2.2.0 required, baseline runtime has 0.0NONE; no JAR metadata patched",
+  "croptopiaImplementationVersionLines": [
+    "Manifest-Version: 1.0"
+  ],
+  "configKeysVerifiedByJavap": [
+    "general.seasonal_crops",
+    "general.crop_tooltips",
+    "general.out_of_season_crop_behavior",
+    "general.underground_fertility_level"
+  ],
+  "tags": [
+    {
+      "tag": "data/sereneseasons/tags/blocks/autumn_crops.json",
+      "count": 85,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "blockstate asset names, not fresh runtime registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/blocks/spring_crops.json",
+      "count": 50,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "blockstate asset names, not fresh runtime registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/blocks/summer_crops.json",
+      "count": 92,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "blockstate asset names, not fresh runtime registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/blocks/unbreakable_infertile_crops.json",
+      "count": 53,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "blockstate asset names, not fresh runtime registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/blocks/winter_crops.json",
+      "count": 9,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "blockstate asset names, not fresh runtime registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/items/autumn_crops.json",
+      "count": 59,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "historical runtime item registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/items/spring_crops.json",
+      "count": 36,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "historical runtime item registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/items/summer_crops.json",
+      "count": 66,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "historical runtime item registry"
+    },
+    {
+      "tag": "data/sereneseasons/tags/items/winter_crops.json",
+      "count": 9,
+      "missingIds": [],
+      "tagExistsInSeasonsJar": true,
+      "validation": "historical runtime item registry"
+    }
+  ],
+  "limitations": [
+    "blocks checked by asset names only",
+    "historical item export, not fresh registry dump",
+    "local datapack not committed or installed",
+    "growth, tooltip, greenhouse and orchard behavior untested",
+    "GlitchCore official file not yet selected; no forced season launch"
+  ]
+}
