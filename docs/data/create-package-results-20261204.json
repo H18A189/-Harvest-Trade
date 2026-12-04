@@ -1,0 +1,10 @@
+{
+  "scope": "actual PackageItem API+ItemStack save/load; no powered Packager/Frogport/rail journey",
+  "remainingCount": 2,
+  "createVersion": "6.0.8",
+  "customNbtAndManualSignaturePreserved": true,
+  "forgedQualityRejected": true,
+  "status": "PASS",
+  "sourceCount": 4,
+  "splitCount": 2
+}
