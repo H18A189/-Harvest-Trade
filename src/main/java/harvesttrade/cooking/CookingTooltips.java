@@ -26,12 +26,12 @@ public final class CookingTooltips {
     @SubscribeEvent public static void logout(ClientPlayerNetworkEvent.LoggingOut event){verified.clear();requested.clear();}
     @SubscribeEvent public static void login(ClientPlayerNetworkEvent.LoggingIn event){verified.clear();requested.clear();}
     @SubscribeEvent public static void tooltip(ItemTooltipEvent event){
-        ItemStack stack=event.getItemStack();if(FoodProvenance.product(stack).isEmpty())return;
+        ItemStack stack=event.getItemStack();if(FoodProvenance.product(stack).isEmpty() && (stack.getTag()==null || !stack.getTag().contains(FoodProvenance.TAG)))return;
         String fingerprint=FoodProvenance.fingerprint(stack);long now=System.nanoTime();var cached=verified.get(fingerprint);
         if(cached!=null && cached.until>now){
             if(cached.quality>=0 && cached.quality<5)event.getToolTip().add(qualityText(FoodMarket.Quality.values()[cached.quality]));
             else event.getToolTip().add(Component.translatable("cooking.harvesttrade.unverified").withStyle(ChatFormatting.GRAY));
-            if(cached.origin>=0 && cached.origin<4)event.getToolTip().add(Component.translatable("cooking.harvesttrade.origin."+cached.origin).withStyle(ChatFormatting.DARK_GRAY));return;
+            if(cached.origin>=0 && cached.origin<5)event.getToolTip().add(Component.translatable("cooking.harvesttrade.origin."+cached.origin).withStyle(ChatFormatting.DARK_GRAY));return;
         }
         event.getToolTip().add(Component.translatable("cooking.harvesttrade.verifying").withStyle(ChatFormatting.GRAY));
         var player=Minecraft.getInstance().player;if(player==null || requested.getOrDefault(fingerprint,0L)>now)return;

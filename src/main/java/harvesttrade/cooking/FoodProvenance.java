@@ -40,6 +40,18 @@ public final class FoodProvenance extends SavedData {
         var stack=prototype.copy();var proof=new CompoundTag();proof.putInt("Schema",1);proof.putString("Source","manual");proof.putString("Quality",quality.name());stack.getOrCreateTag().put(TAG,proof);
         proof.putByteArray("Signature",CookingRules.signature(key,String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem())),canonical(unsigned(stack))));return stack;
     }
+    /** Found food is edible but never tradeable. Works for non-pilot food too. */
+    public ItemStack sealWorldLoot(ItemStack prototype){
+        if(prototype.isEmpty() || !prototype.isEdible())throw new IllegalArgumentException("Only actual food can receive world-loot provenance");
+        var stack=prototype.copy();var proof=new CompoundTag();proof.putInt("Schema",1);proof.putString("Source","world_loot");stack.getOrCreateTag().put(TAG,proof);
+        proof.putByteArray("Signature",CookingRules.signature(key,String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem())),canonical(unsigned(stack))));return stack;
+    }
+    public boolean isVerifiedWorldLoot(ItemStack stack){
+        if(stack.isEmpty() || stack.getTag()==null || !stack.getTag().contains(TAG,Tag.TAG_COMPOUND))return false;
+        var proof=stack.getTag().getCompound(TAG);
+        return proof.getInt("Schema")==1 && proof.getString("Source").equals("world_loot") && !proof.contains("Quality") && proof.getByteArray("Signature").length==32
+            && CookingRules.signatureMatches(key,String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem())),canonical(unsigned(stack)),proof.getByteArray("Signature"));
+    }
     public Optional<FoodMarket.Quality> verify(ItemStack stack){
         if(stack.isEmpty() || product(stack).isEmpty() || stack.getTag()==null || !stack.getTag().contains(TAG,Tag.TAG_COMPOUND))return Optional.empty();
         var proof=stack.getTag().getCompound(TAG);
@@ -49,17 +61,19 @@ public final class FoodProvenance extends SavedData {
             return CookingRules.signatureMatches(key,String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem())),canonical(unsigned(stack)),proof.getByteArray("Signature"))?Optional.of(quality):Optional.empty();
         }catch(IllegalArgumentException invalid){return Optional.empty();}
     }
-    public enum Origin { MANUAL, ALLOWED_AUTOMATIC, UNCONFIRMED, INVALID }
+    public enum Origin { MANUAL, ALLOWED_AUTOMATIC, UNCONFIRMED, INVALID, WORLD_LOOT }
     public record Assessment(Origin origin,Optional<FoodMarket.Quality> quality) {
-        public boolean eligibleForFutureTrade(){return (origin==Origin.MANUAL || origin==Origin.ALLOWED_AUTOMATIC) && quality.isPresent();}
+        public boolean eligibleForFutureTrade(){return origin==Origin.MANUAL && quality.isPresent();}
     }
     /** External C is a server policy for this item ID, not a claim about a particular machine. */
     public Assessment assess(ItemStack stack){
-        if(stack.isEmpty() || product(stack).isEmpty())return new Assessment(Origin.UNCONFIRMED,Optional.empty());
+        if(stack.isEmpty())return new Assessment(Origin.UNCONFIRMED,Optional.empty());
         if(stack.getTag()!=null && stack.getTag().contains(TAG)){
+            if(isVerifiedWorldLoot(stack))return new Assessment(Origin.WORLD_LOOT,Optional.empty());
             var manual=verify(stack);
             return manual.isPresent()?new Assessment(Origin.MANUAL,manual):new Assessment(Origin.INVALID,Optional.empty());
         }
+        if(product(stack).isEmpty())return new Assessment(Origin.UNCONFIRMED,Optional.empty());
         if(harvesttrade.production.ProductionControl.config.externalAllowed(String.valueOf(ForgeRegistries.ITEMS.getKey(stack.getItem()))))return new Assessment(Origin.ALLOWED_AUTOMATIC,Optional.of(FoodMarket.Quality.C));
         return new Assessment(Origin.UNCONFIRMED,Optional.empty());
     }
