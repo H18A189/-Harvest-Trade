@@ -48,13 +48,18 @@ def main():
     text=log.read_text('utf-8',errors='replace')
     steady=[s['rssBytes'] for s in samples if ready is not None and s['seconds']>=ready+30]
     heap_match=re.search(r'total (\d+)K, used (\d+)K',heap_text)
+    lines=text.splitlines();metric_lines=[]
+    for i,line in enumerate(lines):
+        if any(token in line.lower() for token in ['tps from','tick duration','mean tick','tick time']):
+            metric_lines.extend(lines[i:i+4])
+    metric_lines=list(dict.fromkeys(re.sub(r'\x1b\[[0-9;]*m','',line) for line in metric_lines))
     report={'arm':a.arm,'environment':environment,'workload':'new flat seed 20261204, view/simulation distance 2, no players, 90 seconds idle after Done',
         'sparkInBothArms':True,'startupSeconds':round(ready,3) if ready is not None else None,
         'steadySecondsRequested':a.steady_seconds,'exitCode':process.returncode,
         'rssPeakBytes':max((s['rssBytes'] for s in samples),default=None),
         'rssSteadyMeanBytes':round(sum(steady)/len(steady)) if steady else None,
         'heapCommittedKiB':int(heap_match[1]) if heap_match else None,'heapUsedKiB':int(heap_match[2]) if heap_match else None,
-        'consoleMetrics':[re.sub(r'\x1b\[[0-9;]*m','',line) for line in text.splitlines() if ('TPS' in line or 'tick duration' in line or 'Tick time' in line)],
+        'consoleMetrics':metric_lines,
         'commands':commands,'fps':None,'fpsReason':'dedicated server; no rendered client',
         'limits':['one sequential trial per arm','warm OS/library caches','idle server only; no survival/player/machine workload','no claim of gameplay performance or final compatibility']}
     (evidence/(a.arm+'-result.json')).write_text(json.dumps(report,indent=2)+'\n')
