@@ -267,5 +267,10 @@
     "delayPerReadMs": 100,
     "enabledAfterBothPlayersJoined": true,
     "wanLossOrJitterTested": false
+  },
+  "fixtureSourceHashScope": "raw Windows working-tree bytes compiled by javac; Git normalizes CRLF to LF",
+  "fixtureSourcesGitBlobSha256": {
+    "EconomyClientProbe.java": "dc282c18c832d12cbae475289607318ddd1705acb07bdb4760d8855168204742",
+    "EconomyNetworkProbe.java": "273f851239e5f997b7bf6b0c17957fa0d9ff4c1b53ed19effdf5809d6517cb7f"
   }
 }

@@ -84,4 +84,3 @@ if __name__=='__main__':
  (folder/'regional-pools.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  (folder/'validation.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(results,ensure_ascii=False,indent=2))
-
