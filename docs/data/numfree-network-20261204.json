@@ -1,0 +1,95 @@
+{
+  "firstRun": {
+    "runtime": "dedicated server and actual network clients",
+    "cases": [
+      {
+        "marketBefore": 15,
+        "marketAfter": 17,
+        "case": "sale_one",
+        "status": "PASS",
+        "connectedAtStart": 2,
+        "actors": [
+          {
+            "productCount": 0,
+            "coins": 1002,
+            "actor": 0,
+            "wheat": 63
+          },
+          {
+            "productCount": 0,
+            "coins": 1003,
+            "actor": 1,
+            "wheat": 63
+          }
+        ]
+      },
+      {
+        "marketBefore": 17,
+        "marketAfter": 17,
+        "case": "buy_board",
+        "status": "PASS",
+        "connectedAtStart": 2,
+        "actors": [
+          {
+            "productCount": 1,
+            "coins": 980,
+            "actor": 0,
+            "wheat": 0
+          },
+          {
+            "productCount": 1,
+            "coins": 980,
+            "actor": 1,
+            "wheat": 0
+          }
+        ]
+      },
+      {
+        "marketBefore": 17,
+        "marketAfter": 17,
+        "case": "replay",
+        "status": "PASS",
+        "connectedAtStart": 2,
+        "actors": [
+          {
+            "productCount": 1,
+            "coins": 980,
+            "actor": 0,
+            "wheat": 0
+          },
+          {
+            "productCount": 1,
+            "coins": 980,
+            "actor": 1,
+            "wheat": 0
+          }
+        ]
+      }
+    ],
+    "fixtureSetup": "coins/inventories supplied afresh per case; test market manually registered",
+    "peakConnections": 2,
+    "numismaticsAbsent": true,
+    "purpose": "new 26-mod profile only; not a repeat claim for the original 27-mod profile"
+  },
+  "afterActualRestartAndReconnect": {
+    "numismaticsAbsent": true,
+    "coinsEach": 980,
+    "boardEach": 1,
+    "wheatStock": 17,
+    "status": "PASS",
+    "realClients": 2
+  },
+  "exitCodes": {
+    "serverFirst": 0,
+    "serverRestart": 0,
+    "clientsFirst": [
+      0,
+      0
+    ],
+    "clientsReconnect": [
+      0,
+      0
+    ]
+  },
+  "scope": "fresh isolated world; no nonzero Numismatics bank/assets; natural NPC succession not tested"
+}

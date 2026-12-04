@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "coins": 1004,
+  "firstAcquisitionTicks": 23,
+  "wheatRemaining": 0,
+  "firstProfessionAcquiredByVanillaAI": true,
+  "replacementAcquisitionTicks": 20,
+  "replacementAcquiredByVanillaAI": true,
+  "realClientSales": 2,
+  "wheatStock": 19,
+  "firstNPCActuallyKilled": true
+}

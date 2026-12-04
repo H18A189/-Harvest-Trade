@@ -1,0 +1,3696 @@
+{
+  "schema": 1,
+  "catalogVersion": "0.2.13.1-alpha",
+  "catalogSha256": "3afb5c751a9a338daa1ccd2a21a01fcaa4ca0861a780cebefbb35d6e81182a23",
+  "scope": "26 existing missing descriptions, factual data only; alternatives are choices; requires_review is not an implemented process; temperature is device level, not degrees",
+  "count": 26,
+  "entries": [
+    {
+      "registryId": "brewinandchewin:beer",
+      "nameRu": "Пиво",
+      "nameEn": "Beer",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 1,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.beer",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/beer_from_water",
+        "brewinandchewin:fermenting/beer_from_water",
+        "brewinandchewin:filling/create/beer",
+        "brewinandchewin:pouring/beer"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:bloody_mary",
+      "nameRu": "Кровавая Мэри",
+      "nameEn": "Bloody Mary",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 2,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.bloody_mary",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/bloody_mary_from_vodka",
+        "brewinandchewin:fermenting/bloody_mary_from_vodka",
+        "brewinandchewin:filling/create/bloody_mary",
+        "brewinandchewin:pouring/bloody_mary"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 1,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:raging",
+              "duration": 1200,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:dread_nog",
+      "nameRu": "Ужасный ног",
+      "nameEn": "Dread Nog",
+      "region": "nether",
+      "volume": "winemaking",
+      "number": 3,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.dread_nog",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/dread_nog_from_egg_grog",
+        "brewinandchewin:fermenting/dread_nog_from_egg_grog",
+        "brewinandchewin:filling/create/dread_nog",
+        "brewinandchewin:pouring/dread_nog"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 4800,
+              "amplifier": 2,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 4200,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:bad_omen",
+              "duration": 72000,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:egg_grog",
+      "nameRu": "Яичный грог",
+      "nameEn": "Egg Grog",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 4,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.egg_grog",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:filling/create/egg_grog",
+        "brewinandchewin:pouring/egg_grog",
+        "delightful:integration/brewinandchewin/fermenting/egg_grog_from_milk_and_ginger",
+        "delightful:integration/brewinandchewin/fermenting/egg_grog_from_milk_and_ginger"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:absorption",
+              "duration": 600,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:glittering_grenadine",
+      "nameRu": "Сверкающий гренадин",
+      "nameEn": "Glittering Grenadine",
+      "region": "requires_review",
+      "volume": "winemaking",
+      "number": 5,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.glittering_grenadine",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/glittering_grenadine_from_water",
+        "brewinandchewin:fermenting/glittering_grenadine_from_water",
+        "brewinandchewin:filling/create/glittering_grenadine",
+        "brewinandchewin:pouring/glittering_grenadine"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:glowing",
+              "duration": 600,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:night_vision",
+              "duration": 600,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:mead",
+      "nameRu": "Медовуха",
+      "nameEn": "Mead",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 6,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.mead",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/mead_from_honey",
+        "brewinandchewin:fermenting/mead_from_honey",
+        "brewinandchewin:filling/create/mead",
+        "brewinandchewin:pouring/mead"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:sweet_heart",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:pale_jane",
+      "nameRu": "Бледная Джейн",
+      "nameEn": "Pale Jane",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 7,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.pale_jane",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/pale_jane_from_rice_wine",
+        "brewinandchewin:fermenting/pale_jane_from_rice_wine",
+        "brewinandchewin:filling/create/pale_jane",
+        "brewinandchewin:pouring/pale_jane"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 3600,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 3000,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "farmersdelight:comfort",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:red_rum",
+      "nameRu": "Красный ром",
+      "nameEn": "Red Rum",
+      "region": "nether",
+      "volume": "winemaking",
+      "number": 8,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.red_rum",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/red_rum_from_bloody_mary",
+        "brewinandchewin:fermenting/red_rum_from_bloody_mary",
+        "brewinandchewin:filling/create/red_rum",
+        "brewinandchewin:pouring/red_rum"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 2,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:raging",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:rice_wine",
+      "nameRu": "Рисовое вино",
+      "nameEn": "Rice Wine",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 9,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.rice_wine",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/rice_wine_from_water",
+        "brewinandchewin:fermenting/rice_wine_from_water",
+        "brewinandchewin:filling/create/rice_wine",
+        "brewinandchewin:pouring/rice_wine"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "farmersdelight:comfort",
+              "duration": 1200,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:saccharine_rum",
+      "nameRu": "Сахариновый ром",
+      "nameEn": "Saccharine Rum",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 10,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.saccharine_rum",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/saccharine_rum_from_mead",
+        "brewinandchewin:fermenting/saccharine_rum_from_mead",
+        "brewinandchewin:filling/create/saccharine_rum",
+        "brewinandchewin:pouring/saccharine_rum"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 3600,
+              "amplifier": 1,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:sweet_heart",
+              "duration": 3600,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:salty_folly",
+      "nameRu": "Солёная глупость",
+      "nameEn": "Salty Folly",
+      "region": "ocean",
+      "volume": "winemaking",
+      "number": 11,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.salty_folly",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/salty_folly_from_vodka",
+        "brewinandchewin:fermenting/salty_folly_from_vodka",
+        "brewinandchewin:filling/create/salty_folly",
+        "brewinandchewin:pouring/salty_folly"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 3600,
+              "amplifier": 1,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 3000,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:water_breathing",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:steel_toe_stout",
+      "nameRu": "Стаут «Стальной носок»",
+      "nameEn": "Steel-Toe Stout",
+      "region": "nether",
+      "volume": "winemaking",
+      "number": 12,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.steel_toe_stout",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/steel_toe_stout_from_strongroot_ale",
+        "brewinandchewin:fermenting/steel_toe_stout_from_strongroot_ale",
+        "brewinandchewin:filling/create/steel_toe_stout",
+        "brewinandchewin:pouring/steel_toe_stout"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 2,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:resistance",
+              "duration": 1200,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:strongroot_ale",
+      "nameRu": "Крепкий корневой эль",
+      "nameEn": "Strongroot Ale",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 13,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.strongroot_ale",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/strongroot_ale_from_beer",
+        "brewinandchewin:fermenting/strongroot_ale_from_beer",
+        "brewinandchewin:filling/create/strongroot_ale",
+        "brewinandchewin:pouring/strongroot_ale"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 1,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:resistance",
+              "duration": 600,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:vodka",
+      "nameRu": "Водка",
+      "nameEn": "Vodka",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 14,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.vodka",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/vodka_from_water",
+        "brewinandchewin:fermenting/vodka_from_water",
+        "brewinandchewin:filling/create/vodka",
+        "brewinandchewin:pouring/vodka"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 3600,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 3000,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "brewinandchewin:withering_dross",
+      "nameRu": "Иссушающий шлак",
+      "nameEn": "Withering Dross",
+      "region": "nether",
+      "volume": "winemaking",
+      "number": 15,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.brewinandchewin.withering_dross",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "brewinandchewin:fermenting/withering_dross_from_salty_folly",
+        "brewinandchewin:fermenting/withering_dross_from_salty_folly",
+        "brewinandchewin:filling/create/withering_dross",
+        "brewinandchewin:pouring/withering_dross"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 0,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 3600,
+              "amplifier": 2,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 3000,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:blindness",
+              "duration": 200,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:weakness",
+              "duration": 3000,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:slowness",
+              "duration": 3000,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:wither",
+              "duration": 1200,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "brewinandchewin:tankard",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:bordeaux",
+      "nameRu": "Бордо",
+      "nameEn": "Bordeaux",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 16,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.bordeaux",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:bordeaux_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:cabernet_sauvignon",
+      "nameRu": "Каберне-совиньон",
+      "nameEn": "Cabernet Sauvignon",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 17,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.cabernet_sauvignon",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:cabernet_sauvignon_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:champaign",
+      "nameRu": "Шампанское",
+      "nameEn": "Champaign",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 18,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.champaign",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:champaign_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:chardonnay",
+      "nameRu": "Шардоне",
+      "nameEn": "Chardonnay",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 19,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.chardonnay",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:chardonnay_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:cider",
+      "nameRu": "Сидр",
+      "nameEn": "Cider",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 20,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.cider",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:cider_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:merlot",
+      "nameRu": "Мерло",
+      "nameEn": "Merlot",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 21,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.merlot",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:merlot_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:pinot_noir",
+      "nameRu": "Пино Нуар",
+      "nameEn": "Pinot Noir",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 22,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.pinot_noir",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:pinot_noir_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:riesling",
+      "nameRu": "Рислинг",
+      "nameEn": "Riesling",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 23,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.riesling",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:riesling_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:rose",
+      "nameRu": "Розе",
+      "nameEn": "Rosé",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 24,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.rose",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:rose_recipe",
+        "create_winery:rose_recipe_2"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "create_winery:zinfandel",
+      "nameRu": "Зинфандель",
+      "nameEn": "Zinfandel",
+      "region": "overworld",
+      "volume": "winemaking",
+      "number": 25,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.create_winery.zinfandel",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "create_winery:zinfandel_recipe"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 5,
+          "saturationModifier": 0.35,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": []
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:air",
+          "count": 0,
+          "empty": true
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    },
+    {
+      "registryId": "delightful:ender_nectar",
+      "nameRu": "Эндер-нектар",
+      "nameEn": "Ender Nectar",
+      "region": "requires_review",
+      "volume": "winemaking",
+      "number": 30,
+      "descriptionKey": "encyclopedia.harvesttrade.flavor.delightful.ender_nectar",
+      "descriptionStatus": "missing",
+      "recipeIds": [
+        "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte",
+        "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte",
+        "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte_and_chorus",
+        "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte_and_chorus",
+        "delightful:integration/brewinandchewin/pouring/ender_nectar",
+        "delightful:integration/create/filling/ender_nectar"
+      ],
+      "facts": {
+        "food": {
+          "nutrition": 4,
+          "saturationModifier": 0.0,
+          "meat": false,
+          "alwaysEat": true,
+          "fastFood": false,
+          "effects": [
+            {
+              "effect": "minecraft:instant_health",
+              "duration": 1,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:haste",
+              "duration": 3600,
+              "amplifier": 2,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:haste",
+              "duration": 500,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:tipsy",
+              "duration": 2400,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "brewinandchewin:intoxication",
+              "duration": 1800,
+              "amplifier": 0,
+              "probability": 1.0
+            },
+            {
+              "effect": "minecraft:blindness",
+              "duration": 60,
+              "amplifier": 0,
+              "probability": 1.0
+            }
+          ]
+        },
+        "maxStackSize": 16,
+        "craftingRemainder": {
+          "id": "minecraft:glass_bottle",
+          "count": 1,
+          "empty": false
+        },
+        "propertiesScope": "original registered properties; use-context remainders require review"
+      },
+      "descriptionRu": null,
+      "descriptionEn": null,
+      "authoringStatus": "awaiting_owner_text"
+    }
+  ],
+  "recipes": {
+    "brewinandchewin:fermenting/beer_from_water": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "minecraft:water",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:beer",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 3,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g219",
+        "g391",
+        "g54"
+      ]
+    },
+    "brewinandchewin:filling/create/beer": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:beer",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:beer"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/beer": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:beer",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/bloody_mary_from_vodka": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:vodka",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:bloody_mary",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 4,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g168",
+        "g193",
+        "g257"
+      ]
+    },
+    "brewinandchewin:filling/create/bloody_mary": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:bloody_mary",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:bloody_mary"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/bloody_mary": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:bloody_mary",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/dread_nog_from_egg_grog": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:egg_grog",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:dread_nog",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 1,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g275",
+        "g393",
+        "g394"
+      ]
+    },
+    "brewinandchewin:filling/create/dread_nog": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:dread_nog",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:dread_nog"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/dread_nog": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:dread_nog",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:filling/create/egg_grog": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:egg_grog",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:egg_grog"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/egg_grog": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:egg_grog",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "delightful:integration/brewinandchewin/fermenting/egg_grog_from_milk_and_ginger": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "minecraft:milk",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:egg_grog",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 3,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g11",
+        "g69",
+        "g193",
+        "g19"
+      ]
+    },
+    "brewinandchewin:fermenting/glittering_grenadine_from_water": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "minecraft:water",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:glittering_grenadine",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 2,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g230",
+        "g395",
+        "g331"
+      ]
+    },
+    "brewinandchewin:filling/create/glittering_grenadine": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:glittering_grenadine",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:glittering_grenadine"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/glittering_grenadine": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:glittering_grenadine",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/mead_from_honey": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:honey",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:mead",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 3,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g219",
+        "g391",
+        "g257"
+      ]
+    },
+    "brewinandchewin:filling/create/mead": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:mead",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:mead"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/mead": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:mead",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/pale_jane_from_rice_wine": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:rice_wine",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:pale_jane",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 4,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g74",
+        "g396",
+        "g397",
+        "g19"
+      ]
+    },
+    "brewinandchewin:filling/create/pale_jane": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:pale_jane",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:pale_jane"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/pale_jane": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:pale_jane",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/red_rum_from_bloody_mary": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:bloody_mary",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:red_rum",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 5,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g342",
+        "g275",
+        "g394",
+        "g398"
+      ]
+    },
+    "brewinandchewin:filling/create/red_rum": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:red_rum",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:red_rum"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/red_rum": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:red_rum",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/rice_wine_from_water": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "minecraft:water",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:rice_wine",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 3,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g183",
+        "g54"
+      ]
+    },
+    "brewinandchewin:filling/create/rice_wine": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:rice_wine",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:rice_wine"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/rice_wine": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:rice_wine",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/saccharine_rum_from_mead": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:mead",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:saccharine_rum",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 4,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g257",
+        "g293",
+        "g399"
+      ]
+    },
+    "brewinandchewin:filling/create/saccharine_rum": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:saccharine_rum",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:saccharine_rum"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/saccharine_rum": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:saccharine_rum",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/salty_folly_from_vodka": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:vodka",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:salty_folly",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 2,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g400",
+        "g320",
+        "g308"
+      ]
+    },
+    "brewinandchewin:filling/create/salty_folly": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:salty_folly",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:salty_folly"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/salty_folly": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:salty_folly",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/steel_toe_stout_from_strongroot_ale": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:strongroot_ale",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:steel_toe_stout",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 1,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g401",
+        "g342",
+        "g275",
+        "g219"
+      ]
+    },
+    "brewinandchewin:filling/create/steel_toe_stout": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:steel_toe_stout",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:steel_toe_stout"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/steel_toe_stout": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:steel_toe_stout",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/strongroot_ale_from_beer": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 4800,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:beer",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:strongroot_ale",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 3,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g7",
+        "g216",
+        "g54",
+        "g402"
+      ]
+    },
+    "brewinandchewin:filling/create/strongroot_ale": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:strongroot_ale",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:strongroot_ale"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/strongroot_ale": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:strongroot_ale",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/vodka_from_water": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "minecraft:water",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:vodka",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 3,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g216",
+        "g219",
+        "g391"
+      ]
+    },
+    "brewinandchewin:filling/create/vodka": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:vodka",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:vodka"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/vodka": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:vodka",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "brewinandchewin:fermenting/withering_dross_from_salty_folly": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 9600,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:salty_folly",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "brewinandchewin:withering_dross",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 5,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g403",
+        "g330",
+        "g275",
+        "g191"
+      ]
+    },
+    "brewinandchewin:filling/create/withering_dross": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create:filling",
+        "conditions": [
+          {
+            "type": "forge:mod_loaded",
+            "modid": "create"
+          }
+        ],
+        "ingredients": [
+          {
+            "item": "brewinandchewin:tankard"
+          },
+          {
+            "amount": 250,
+            "fluid": "brewinandchewin:withering_dross",
+            "nbt": {}
+          }
+        ],
+        "results": [
+          {
+            "item": "brewinandchewin:withering_dross"
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "brewinandchewin:pouring/withering_dross": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "brewinandchewin:tankard",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "brewinandchewin:withering_dross",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g392"
+      ]
+    },
+    "create_winery:bordeaux_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:red_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:bordeaux",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:cabernet_sauvignon_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:red_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:cabernet_sauvignon",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:champaign_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:white_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:champaign",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:chardonnay_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:white_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:chardonnay",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:cider_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:apple_must"
+          }
+        ],
+        "output": {
+          "item": "create_winery:cider",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:merlot_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:red_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:merlot",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:pinot_noir_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:red_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:pinot_noir",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:riesling_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:white_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:riesling",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:rose_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing_blend",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing_blend",
+        "ingredients": [
+          {
+            "item": "create_winery:red_grape_pomace"
+          },
+          {
+            "item": "create_winery:white_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:rose",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:rose_recipe_2": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing_blend",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing_blend",
+        "ingredients": [
+          {
+            "item": "create_winery:white_grape_pomace"
+          },
+          {
+            "item": "create_winery:red_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:rose",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "create_winery:zinfandel_recipe": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "null",
+      "serializer": "create_winery:maturing",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "create_winery:maturing",
+        "ingredients": [
+          {
+            "item": "create_winery:red_grape_pomace"
+          }
+        ],
+        "output": {
+          "item": "create_winery:zinfandel",
+          "count": 1
+        }
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    },
+    "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "minecraft:glass_bottle",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 12000,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "delightful:matcha_latte",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "delightful:ender_nectar",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 4,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g407",
+        "g407",
+        "g102",
+        "g408"
+      ]
+    },
+    "delightful:integration/brewinandchewin/fermenting/ender_nectar_from_matcha_latte_and_chorus": {
+      "equipment": "keg",
+      "layout": "keg",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "minecraft:glass_bottle",
+      "output": 4,
+      "chance": 1.0,
+      "ticks": 12000,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "delightful:matcha_latte",
+          "amount": 1000,
+          "output": false
+        },
+        {
+          "id": "delightful:ender_nectar",
+          "amount": 1000,
+          "output": true
+        }
+      ],
+      "temperature": 4,
+      "type": "brewinandchewin:fermenting",
+      "serializer": "brewinandchewin:fermenting",
+      "inputs": [
+        "g407",
+        "g367",
+        "g408"
+      ]
+    },
+    "delightful:integration/brewinandchewin/pouring/ender_nectar": {
+      "equipment": "keg",
+      "layout": "pouring",
+      "width": 2,
+      "height": 2,
+      "tool": "",
+      "container": "minecraft:glass_bottle",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "supported",
+      "fluids": [
+        {
+          "id": "delightful:ender_nectar",
+          "amount": 250,
+          "output": false
+        }
+      ],
+      "temperature": 0,
+      "type": "brewinandchewin:keg_pouring",
+      "serializer": "brewinandchewin:keg_pouring",
+      "inputs": [
+        "g22"
+      ]
+    },
+    "delightful:integration/create/filling/ender_nectar": {
+      "equipment": "other",
+      "layout": "unsupported",
+      "width": 0,
+      "height": 0,
+      "tool": "",
+      "container": "",
+      "output": 1,
+      "chance": 1.0,
+      "ticks": 0,
+      "byproducts": [],
+      "status": "requires_review",
+      "fluids": [],
+      "temperature": 0,
+      "type": "create:filling",
+      "serializer": "create:filling",
+      "inputs": [],
+      "originalResourceJson": {
+        "type": "forge:conditional",
+        "recipes": [
+          {
+            "conditions": [
+              {
+                "type": "forge:mod_loaded",
+                "modid": "create"
+              },
+              {
+                "type": "forge:or",
+                "values": [
+                  {
+                    "type": "forge:mod_loaded",
+                    "modid": "farmersrespite"
+                  },
+                  {
+                    "type": "forge:mod_loaded",
+                    "modid": "brewinandchewin"
+                  }
+                ]
+              },
+              {
+                "type": "delightful:enabled",
+                "value": "matcha_latte"
+              },
+              {
+                "type": "delightful:enabled",
+                "value": "ender_nectar"
+              }
+            ],
+            "recipe": {
+              "type": "create:filling",
+              "ingredients": [
+                {
+                  "item": "minecraft:glass_bottle"
+                },
+                {
+                  "amount": 250,
+                  "fluid": "delightful:ender_nectar",
+                  "nbt": {}
+                }
+              ],
+              "results": [
+                {
+                  "item": "delightful:ender_nectar"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "note": "requires_review: preserved source, no invented slot/fluid scheme"
+    }
+  },
+  "ingredientGroups": {
+    "g54": {
+      "alternatives": [
+        "minecraft:brown_mushroom"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g219": {
+      "alternatives": [
+        "minecraft:wheat"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g391": {
+      "alternatives": [
+        "minecraft:wheat_seeds"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g392": {
+      "alternatives": [
+        "brewinandchewin:tankard"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g168": {
+      "alternatives": [
+        "farmersdelight:tomato",
+        "croptopia:tomato"
+      ],
+      "count": 1,
+      "totalAlternatives": 2,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g193": {
+      "alternatives": [
+        "farmersdelight:cabbage",
+        "farmersdelight:cabbage_leaf",
+        "croptopia:cabbage"
+      ],
+      "count": 1,
+      "totalAlternatives": 3,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g257": {
+      "alternatives": [
+        "minecraft:sweet_berries"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g275": {
+      "alternatives": [
+        "minecraft:nether_wart"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g393": {
+      "alternatives": [
+        "minecraft:turtle_egg"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g394": {
+      "alternatives": [
+        "minecraft:fermented_spider_eye"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g11": {
+      "alternatives": [
+        "minecraft:egg",
+        "mynethersdelight:strider_egg",
+        "minecraft:turtle_egg"
+      ],
+      "count": 1,
+      "totalAlternatives": 3,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g19": {
+      "alternatives": [
+        "minecraft:sugar"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g69": {
+      "alternatives": [
+        "croptopia:ginger"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g230": {
+      "alternatives": [
+        "minecraft:glow_berries"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g331": {
+      "alternatives": [
+        "minecraft:glow_ink_sac"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g395": {
+      "alternatives": [
+        "minecraft:glowstone_dust"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g74": {
+      "alternatives": [
+        "minecraft:honey_bottle"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [
+        "minecraft:glass_bottle"
+      ],
+      "alternativesStatus": "all_resolved"
+    },
+    "g396": {
+      "alternatives": [
+        "farmersdelight:tree_bark"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g397": {
+      "alternatives": [
+        "minecraft:lily_of_the_valley"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g342": {
+      "alternatives": [
+        "minecraft:crimson_fungus"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g398": {
+      "alternatives": [
+        "minecraft:shroomlight"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g183": {
+      "alternatives": [
+        "farmersdelight:rice",
+        "croptopia:rice",
+        "mynethersdelight:ghasmati"
+      ],
+      "count": 1,
+      "totalAlternatives": 3,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g293": {
+      "alternatives": [
+        "minecraft:sugar_cane"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g399": {
+      "alternatives": [
+        "minecraft:melon"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g308": {
+      "alternatives": [
+        "minecraft:seagrass"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g320": {
+      "alternatives": [
+        "minecraft:dried_kelp"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g400": {
+      "alternatives": [
+        "minecraft:sea_pickle",
+        "croptopia:salt"
+      ],
+      "count": 1,
+      "totalAlternatives": 2,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g401": {
+      "alternatives": [
+        "minecraft:iron_ingot"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g7": {
+      "alternatives": [
+        "minecraft:beetroot"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g216": {
+      "alternatives": [
+        "minecraft:potato",
+        "veggiesdelight:sweet_potato"
+      ],
+      "count": 1,
+      "totalAlternatives": 2,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g402": {
+      "alternatives": [
+        "brewinandchewin:jerky"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g191": {
+      "alternatives": [
+        "minecraft:bone"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g330": {
+      "alternatives": [
+        "minecraft:ink_sac"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g403": {
+      "alternatives": [
+        "minecraft:wither_rose"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g102": {
+      "alternatives": [
+        "croptopia:bellpepper",
+        "veggiesdelight:bellpepper",
+        "croptopia:blackberry",
+        "croptopia:blueberry",
+        "fruitsdelight:blueberry",
+        "croptopia:cantaloupe",
+        "delightful:cantaloupe_slice",
+        "croptopia:cranberry",
+        "fruitsdelight:cranberry",
+        "croptopia:currant",
+        "croptopia:elderberry",
+        "croptopia:grape",
+        "croptopia:honeydew",
+        "croptopia:kiwi",
+        "fruitsdelight:kiwi",
+        "croptopia:olive",
+        "croptopia:pineapple",
+        "fruitsdelight:pineapple",
+        "croptopia:raspberry",
+        "croptopia:saguaro",
+        "croptopia:strawberry",
+        "croptopia:almond",
+        "minecraft:apple",
+        "croptopia:apricot",
+        "croptopia:avocado",
+        "culturaldelights:avocado",
+        "croptopia:banana",
+        "croptopia:cherry",
+        "croptopia:coconut",
+        "croptopia:date",
+        "croptopia:dragonfruit",
+        "croptopia:fig"
+      ],
+      "count": 1,
+      "totalAlternatives": 63,
+      "remainders": [],
+      "alternativesStatus": "sample_only"
+    },
+    "g407": {
+      "alternatives": [
+        "minecraft:ender_eye"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g408": {
+      "alternatives": [
+        "minecraft:warped_fungus",
+        "minecraft:warped_roots"
+      ],
+      "count": 1,
+      "totalAlternatives": 2,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g367": {
+      "alternatives": [
+        "minecraft:chorus_fruit"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    },
+    "g22": {
+      "alternatives": [
+        "minecraft:glass_bottle"
+      ],
+      "count": 1,
+      "totalAlternatives": 1,
+      "remainders": [],
+      "alternativesStatus": "all_resolved"
+    }
+  }
+}

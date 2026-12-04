@@ -1,0 +1,4166 @@
+{
+  "schema": 1,
+  "checkedDate": "2026-12-04",
+  "scope": "metadata shortlist; matching author file is not runtime compatibility; Modrinth absence is not global absence",
+  "candidates": [
+    {
+      "query": "Serene Seasons",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "e0bNACJD",
+      "title": "Serene Seasons",
+      "projectUrl": "https://modrinth.com/project/serene-seasons",
+      "sourceUrl": "https://github.com/Glitchfiend/SereneSeasons",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.12.2",
+        "1.14.4",
+        "1.15.1",
+        "1.15.2",
+        "1.16.4",
+        "1.16.5",
+        "1.17.1",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.7.10",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Seasons with changing colors, shifting temperatures, and more!",
+      "forge1201FileCount": 8,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "WMrhrybF",
+        "version_number": "9.1.0.3",
+        "version_type": "beta",
+        "date_published": "2026-06-14T11:04:51.638824Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "JfsfWpOk",
+            "hashes": {
+              "sha512": "038af92c577c3cf71a4cfd2a388641c7b942bee61f47982e269395eb46147083f5e492f83829ab4af6d95a7b8a7c926a6250539ff1a52d6c30970f544dc4873b",
+              "sha1": "aaf4fb2289c085f758032dc0537ba40f10f3df89"
+            },
+            "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/WMrhrybF/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+            "filename": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+            "primary": true,
+            "size": 160886,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "s3dmwKy5",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "GlitchCore",
+            "projectUrl": "https://modrinth.com/project/glitchcore"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/serene-seasons/version/WMrhrybF"
+    },
+    {
+      "query": "SeasonHUD",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "VNjUn3NA",
+      "title": "SeasonHud",
+      "projectUrl": "https://modrinth.com/project/seasonhud",
+      "sourceUrl": "https://github.com/IanMods/SeasonHUD",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "optional",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.16.5",
+        "1.18.2",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Display the current season on the Hud or under the minimap",
+      "forge1201FileCount": 117,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "6n2Hz48p",
+        "version_number": "1.20.1-2.0.12",
+        "version_type": "release",
+        "date_published": "2026-11-13T16:41:15.803337Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "ZWnRtxMC",
+            "hashes": {
+              "sha512": "b5fb5d2c826573fbe68ca2e45b3748f9d92fe9ccd88a206114e9eb92c43de5af0d7c9e590f3a32007bab0fdd979bde4fd0d8b086f27768f12efd8b18ee142899",
+              "sha1": "8674d0d3089d3ee9127540dbf0f25b8018850f89"
+            },
+            "url": "https://cdn.modrinth.com/data/VNjUn3NA/versions/6n2Hz48p/seasonhud-forge-1.20.1-2.0.12.jar",
+            "filename": "seasonhud-forge-1.20.1-2.0.12.jar",
+            "primary": true,
+            "size": 227412,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "lfHFW1mp",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "JourneyMap",
+            "projectUrl": "https://modrinth.com/project/journeymap"
+          },
+          {
+            "version_id": null,
+            "project_id": "1bokaNcj",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Xaero's Minimap",
+            "projectUrl": "https://modrinth.com/project/xaeros-minimap"
+          },
+          {
+            "version_id": null,
+            "project_id": "JkSi2Fzx",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Xaero's Minimap (Fair-Play)",
+            "projectUrl": "https://modrinth.com/project/xaeros-minimap-fair"
+          },
+          {
+            "version_id": null,
+            "project_id": "JaCEZUhg",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "TerraFirmaCraft",
+            "projectUrl": "https://modrinth.com/project/terrafirmacraft"
+          },
+          {
+            "version_id": null,
+            "project_id": "4hwXMFif",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Map Atlases [Forge]",
+            "projectUrl": "https://modrinth.com/project/map-atlases-forge"
+          },
+          {
+            "version_id": null,
+            "project_id": "vvuO3ImH",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Curios API",
+            "projectUrl": "https://modrinth.com/project/curios"
+          },
+          {
+            "version_id": null,
+            "project_id": "jtmvUHXj",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Accessories",
+            "projectUrl": "https://modrinth.com/project/accessories"
+          },
+          {
+            "version_id": null,
+            "project_id": "e0bNACJD",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Serene Seasons",
+            "projectUrl": "https://modrinth.com/project/serene-seasons"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/seasonhud/version/6n2Hz48p"
+    },
+    {
+      "query": "Croptopia X Serene Seasons",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Root & Ripe",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "FertileSoil",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Enhanced Agriculture",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Fertilizer Natural Upkeep",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Farmer's Tales",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Seed Seasons",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "DragN's Crop Overhaul",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "6vBodrj1",
+      "title": "DragN's Crop Overhaul!",
+      "projectUrl": "https://modrinth.com/project/dragns-crop-overhaul",
+      "sourceUrl": "https://github.com/DragN0007/Overhauled-Crops",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1"
+      ],
+      "description": "An overhaul for crops and food!",
+      "forge1201FileCount": 6,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "tHOKz6u4",
+        "version_number": "1.2.1",
+        "version_type": "release",
+        "date_published": "2026-04-19T05:21:33.670085Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "p7rDlfj1",
+            "hashes": {
+              "sha512": "a47f3cc965fb78b2db4d1553235971c6621194ba3ed3c8c27359b29705967f87f3a2cc1fc98ecf8b7946f584823859e40163df3420e97121a0d6205f4aa74450",
+              "sha1": "24a8135d6291875286adeabf39d3a6f798e756a4"
+            },
+            "url": "https://cdn.modrinth.com/data/6vBodrj1/versions/tHOKz6u4/DragNs_Crop_Overhaul-1.20.1-1.2.1.jar",
+            "filename": "DragNs_Crop_Overhaul-1.20.1-1.2.1.jar",
+            "primary": true,
+            "size": 6663211,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/dragns-crop-overhaul/version/tHOKz6u4"
+    },
+    {
+      "query": "Farming Plus",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "8C5suDL4",
+      "title": "FarmingPlus",
+      "projectUrl": "https://modrinth.com/project/farmingplus",
+      "sourceUrl": "https://github.com/Manuton04/FarmingPlus",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "unsupported",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "bukkit",
+        "bungeecord",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "declaredGameVersions": [
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2"
+      ],
+      "description": "FarmingPlus is a plugin that allows players to experience new mechanics in farming. It includes new enchantments, with their own enchanting GUI, rewards for farming, and more.",
+      "forge1201FileCount": 0,
+      "status": "no_matching_file_on_modrinth",
+      "evidence": "official project and strict Forge+1.20.1 version API"
+    },
+    {
+      "query": "Damp Soil",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "4DNCW3Fz",
+      "title": "Damp Soil",
+      "projectUrl": "https://modrinth.com/project/damp-soil",
+      "sourceUrl": "https://github.com/Sarinsa/Damp-Soil",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.16.5",
+        "1.18.2",
+        "1.19.2",
+        "1.19.3",
+        "1.20.1"
+      ],
+      "description": "Makes changes to farming, irrigation, agriculture and more",
+      "forge1201FileCount": 5,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "KXuJa8Ib",
+        "version_number": "1.20.1-5.3.11",
+        "version_type": "alpha",
+        "date_published": "2026-06-14T20:34:27.119379Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "wnt5n1ns",
+            "hashes": {
+              "sha1": "0805aa3686d758f9f7e3efdbd7f358df011eb17f",
+              "sha512": "8bf1e00b2d8dc8db8864544190ff2ca0cba3a7716a6f04607aaed9c334f8bf9e2a22358b250a59a5b44a292c80fc6092651d71994bc137f7f9758e82665b1874"
+            },
+            "url": "https://cdn.modrinth.com/data/4DNCW3Fz/versions/KXuJa8Ib/damp-soil-1.20.1-5.3.11.jar",
+            "filename": "damp-soil-1.20.1-5.3.11.jar",
+            "primary": true,
+            "size": 465356,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "e0bNACJD",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Serene Seasons",
+            "projectUrl": "https://modrinth.com/project/serene-seasons"
+          },
+          {
+            "version_id": "RL8g99i9",
+            "project_id": "ctPaIxnk",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Crust",
+            "projectUrl": "https://modrinth.com/project/crust"
+          },
+          {
+            "version_id": null,
+            "project_id": "ge1sOdFH",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Tough As Nails",
+            "projectUrl": "https://modrinth.com/project/tough-as-nails"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/damp-soil/version/KXuJa8Ib"
+    },
+    {
+      "query": "Quality Food",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "Ahdn1OE0",
+      "title": "Quality Food",
+      "projectUrl": "https://modrinth.com/project/quality-food",
+      "sourceUrl": "https://github.com/SiverDX/quality_food",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.19.2",
+        "1.20",
+        "1.20.1",
+        "1.21",
+        "1.21.1",
+        "26.1.2"
+      ],
+      "description": "This mod adds quality to food and certain food-related material (e.g. crops)",
+      "forge1201FileCount": 54,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "co59aDRX",
+        "version_number": "2.5.0",
+        "version_type": "release",
+        "date_published": "2026-12-03T17:47:40.626729Z",
+        "game_versions": [
+          "1.20.1",
+          "1.20"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "Aztf8fiE",
+            "hashes": {
+              "sha512": "cdf0c98e6713e3c6148320ec70198d17dda53c667bfc0d7bf7c867d8ca2729e13b8ec60612556a388f75ccfbcfb1df29d6330de651279f1cbea5df99577b2008",
+              "sha1": "ba9e6a19c6b92e284b53fafb859ca45039038d95"
+            },
+            "url": "https://cdn.modrinth.com/data/Ahdn1OE0/versions/co59aDRX/quality_food-1.20.1-2.5.0-all.jar",
+            "filename": "quality_food-1.20.1-2.5.0-all.jar",
+            "primary": true,
+            "size": 925629,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/quality-food/version/co59aDRX"
+    },
+    {
+      "query": "Ecliptic Seasons",
+      "group": "agriculture",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "ofdM7yJE",
+      "title": "Ecliptic Seasons",
+      "projectUrl": "https://modrinth.com/project/ecliptic-seasons",
+      "sourceUrl": "https://github.com/TeamTeaMC/Ecliptic-Seasons",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.21.1",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "A living seasonal world with changing landscapes, weather, crops, and 24 solar terms—even beyond the horizon.",
+      "forge1201FileCount": 80,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "UT0g5jJj",
+        "version_number": "0.15.6",
+        "version_type": "beta",
+        "date_published": "2026-11-24T02:40:42.566027Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "oJrUC1Ip",
+            "hashes": {
+              "sha1": "c2bc52b309055e3f7f181ed0b53bb5fb71e5a483",
+              "sha512": "eee6dc9189f991ebdf5327cde15ac520f533c737a6d470afb3e9146d0e48a9261734eaec81cf455d23de2529a0989b16c3ff0b7273ea8ad1f37a4db04b0a1690"
+            },
+            "url": "https://cdn.modrinth.com/data/ofdM7yJE/versions/UT0g5jJj/Ecliptic-Seasons-1.20.1-forge-0.15.6-all.jar",
+            "filename": "Ecliptic-Seasons-1.20.1-forge-0.15.6-all.jar",
+            "primary": true,
+            "size": 10302173,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/ecliptic-seasons/version/UT0g5jJj"
+    },
+    {
+      "query": "DragN's Livestock Overhaul",
+      "group": "livestock",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "fNM5n4ac",
+      "title": "DragN's Livestock Overhaul!",
+      "projectUrl": "https://modrinth.com/project/dragns-livestock-overhaul",
+      "sourceUrl": "https://github.com/DragN0007/Overhauled-Livestock",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.20.1"
+      ],
+      "description": "An overhaul for livestock & farm animals!",
+      "forge1201FileCount": 49,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "kEPXPF5A",
+        "version_number": "3.9.4",
+        "version_type": "release",
+        "date_published": "2026-08-25T01:25:30.508213Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "u4GafRmF",
+            "hashes": {
+              "sha512": "83389226dc1acdb86178949ff9d7b29669e2f3c0b7cab26dca7eae56eb0621b72dc4d9bde10a55988dc0ed76e5de2b64fe9d242e4974a1027268c0e75fb24b70",
+              "sha1": "0798fed9b7373f610a94a6abc9e65fb324beae48"
+            },
+            "url": "https://cdn.modrinth.com/data/fNM5n4ac/versions/kEPXPF5A/DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
+            "filename": "DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
+            "primary": true,
+            "size": 8036687,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/dragns-livestock-overhaul/version/kEPXPF5A"
+    },
+    {
+      "query": "Genetic Animals",
+      "group": "livestock",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "DYjPZExA",
+      "title": "Genetic Animals",
+      "projectUrl": "https://modrinth.com/project/genetic-animals",
+      "sourceUrl": null,
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.20",
+        "1.20.1"
+      ],
+      "description": "Realism upgrade for Minecraft's livestock and other animals with a true to life genetics core.",
+      "forge1201FileCount": 6,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "WBWFanRy",
+        "version_number": "0.11.21",
+        "version_type": "release",
+        "date_published": "2026-11-20T01:11:31.177281Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "iYHA24lf",
+            "hashes": {
+              "sha512": "f149f6e3beecb30f41ac7e67fd50b099137307a70be709b75cf2889c1c02813fd49b792be93cb0bb763d75a652b2416fb0edba2d21dd69705c8697f63fdd146d",
+              "sha1": "d408fd3fb7ae224a12f609de6b957460fb926d3f"
+            },
+            "url": "https://cdn.modrinth.com/data/DYjPZExA/versions/WBWFanRy/GeneticAnimals-0_11_16.jar",
+            "filename": "GeneticAnimals-0_11_16.jar",
+            "primary": true,
+            "size": 9138650,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/genetic-animals/version/WBWFanRy"
+    },
+    {
+      "query": "JJ: Farms and Agriculture",
+      "group": "livestock",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Better Villages",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Better Villages",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "ChoiceTheorem's Overhauled Village",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "fgmhI8kH",
+      "title": "ChoiceTheorem's Overhauled Village",
+      "projectUrl": "https://modrinth.com/project/ct-overhaul-village",
+      "sourceUrl": "https://github.com/ChoiceTheorem/ChoiceTheorem-s-overhauled-village",
+      "license": {
+        "id": "CC-BY-NC-ND-4.0",
+        "name": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+        "url": null
+      },
+      "clientSide": "unsupported",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.18.2-rc1",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Enhances and creates new villages and pillager outposts, that perfectly fit into your Minecraft world.",
+      "forge1201FileCount": 21,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "o7mg6MeV",
+        "version_number": "3.4.14",
+        "version_type": "release",
+        "date_published": "2025-04-24T15:43:36.783039Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "UutckrR4",
+            "hashes": {
+              "sha512": "66c5846c0065afb1bad3001bccaa32f58cb8e608c3914d6611a20e30fd145dd0487a6255ee410b72cfee6f28f06c19dda4216459b230ded693c2772b2576b28e",
+              "sha1": "8fa73fd4c5ae58636e159e54321651adf555ac44"
+            },
+            "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar",
+            "filename": "[forge]ctov-3.4.14.jar",
+            "primary": true,
+            "size": 6772753,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "XaDC71GB",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Lithostitched",
+            "projectUrl": "https://modrinth.com/project/lithostitched"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/ct-overhaul-village/version/o7mg6MeV"
+    },
+    {
+      "query": "Towns and Towers",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "DjLobEOy",
+      "title": "Towns and Towers",
+      "projectUrl": "https://modrinth.com/project/towns-and-towers",
+      "sourceUrl": null,
+      "license": {
+        "id": "CC-BY-NC-SA-4.0",
+        "name": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+        "url": null
+      },
+      "clientSide": "optional",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "datapack",
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Spice up your world with new villages, pillager outposts, and even new ships!",
+      "forge1201FileCount": 4,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "7ZwnSrVW",
+        "version_number": "1.12",
+        "version_type": "release",
+        "date_published": "2023-12-03T19:18:27.477830Z",
+        "game_versions": [
+          "1.19.3",
+          "1.19.4",
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.4"
+        ],
+        "loaders": [
+          "fabric",
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "ZEUjMsG6",
+            "hashes": {
+              "sha1": "5a28ec56457cf1bf154e993cf73dba0428a7921b",
+              "sha512": "ed734046c356bb996b628c2e0c47e64ba598c87016591fd77533069de68f27b8bfdcd2173d7d3db97f1981ebb806133c3d1751c330d539ade3d6c37ed2d5598f"
+            },
+            "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/7ZwnSrVW/Towns-and-Towers-1.12-Fabric%2BForge.jar",
+            "filename": "Towns-and-Towers-1.12-Fabric+Forge.jar",
+            "primary": true,
+            "size": 2864275,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "cl223EMc",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Cristel Lib",
+            "projectUrl": "https://modrinth.com/project/cristel-lib"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/towns-and-towers/version/7ZwnSrVW"
+    },
+    {
+      "query": "Countered's Settlement Roads",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Countered's Settlement Roads",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Vaskars Roads",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Vaskars Roads",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Data Driven Villagers",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Pueblo Vivo",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "eHek4dwc",
+      "title": "Pueblo_vivo",
+      "projectUrl": "https://modrinth.com/project/pueblo_vivo",
+      "sourceUrl": null,
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1"
+      ],
+      "description": "Pueblo Vivo turns vanilla Minecraft villages into living settlements with reputation, contracts, builder villagers, resources, threats, and Age-of-Empires-style progression.",
+      "forge1201FileCount": 6,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "C34ClE9m",
+        "version_number": "1.7.0",
+        "version_type": "beta",
+        "date_published": "2026-08-14T19:09:59.614007Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "V0yjgrFg",
+            "hashes": {
+              "sha512": "b51220cf62957565f63e20d119793d7280d6ec2b44aa300018e8ae88bb4bf95db69b0bfff550fbf706497c1eff9bd5533d57624ad98a8f4b5d42da14c18813ce",
+              "sha1": "c786074a0d8b25c897b374c3d69a8b26d3c2cdd0"
+            },
+            "url": "https://cdn.modrinth.com/data/eHek4dwc/versions/C34ClE9m/pueblovivo-1.7.0.jar",
+            "filename": "pueblovivo-1.7.0.jar",
+            "primary": true,
+            "size": 384129,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/pueblo_vivo/version/C34ClE9m"
+    },
+    {
+      "query": "Townstead",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "A4ZpjU2k",
+      "title": "Townstead",
+      "projectUrl": "https://modrinth.com/project/townstead",
+      "sourceUrl": "https://github.com/AetherianArtificer/Townstead",
+      "license": {
+        "id": "GPL-3.0-or-later",
+        "name": "GNU General Public License v3.0 or later",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "description": "An expansion for MCA Reborn to add more needs to your villagers, deeper systems, and mod integrations.",
+      "forge1201FileCount": 3,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "YDyncI9z",
+        "version_number": "0.8.1+1.20.1",
+        "version_type": "release",
+        "date_published": "2026-11-28T00:21:27.394235Z",
+        "game_versions": [
+          "1.20.6",
+          "1.20.5",
+          "1.20.4",
+          "1.20.3",
+          "1.20.2",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "GdF1eITw",
+            "hashes": {
+              "sha512": "7954f9ed2dfee39ad18686388ebc468f579268780133e11775a1219277697cbdd611ab6369b7927b6f31194c8084aa771c910d716bd40151b99ad1a13ccbe790",
+              "sha1": "f9ef7cde9f6503929deb622f7ec84dc8f44e898b"
+            },
+            "url": "https://cdn.modrinth.com/data/A4ZpjU2k/versions/YDyncI9z/townstead-0.8.1%2B1.20.1.jar",
+            "filename": "townstead-0.8.1+1.20.1.jar",
+            "primary": true,
+            "size": 45185024,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/townstead/version/YDyncI9z"
+    },
+    {
+      "query": "Village Diplomacy",
+      "group": "villages",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "nL13t6rJ",
+      "title": "Village Diplomacy",
+      "projectUrl": "https://modrinth.com/project/village-diplomacy",
+      "sourceUrl": "https://github.com/CesarMed06/Village-Diplomacy.git",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21.1"
+      ],
+      "description": "Complete reputation system for villages with unique NPC personalities, dynamic relationships, and iron golem behavior.",
+      "forge1201FileCount": 7,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "OxI0ZYZV",
+        "version_number": "1.5.1",
+        "version_type": "release",
+        "date_published": "2026-11-12T23:49:24.177821Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "U7rUg1g7",
+            "hashes": {
+              "sha512": "c37d0e36dc47611630b32a97454ee24f7c5ad075421a3cb586c152fdb64e2b3328342e6ac507a3c72a8ace5ce83ca70089ba8530db0c41e72a0d554045757ded",
+              "sha1": "075015de168537660d54083d2ef4559e049a9494"
+            },
+            "url": "https://cdn.modrinth.com/data/nL13t6rJ/versions/OxI0ZYZV/VillageDiplomacy-1.5.1-forge-1.20.1.jar",
+            "filename": "VillageDiplomacy-1.5.1-forge-1.20.1.jar",
+            "primary": true,
+            "size": 874187,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "H1sntfo8",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Guard Villagers",
+            "projectUrl": "https://modrinth.com/project/guard-villagers"
+          },
+          {
+            "version_id": null,
+            "project_id": "1W98a849",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "MCA Reborn",
+            "projectUrl": "https://modrinth.com/project/minecraft-comes-alive-reborn"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/village-diplomacy/version/OxI0ZYZV"
+    },
+    {
+      "query": "Bountiful",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "BpwWFOVM",
+      "title": "Bountiful",
+      "projectUrl": "https://modrinth.com/project/bountiful",
+      "sourceUrl": "https://github.com/ejektaflex/Bountiful/issues",
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.17.1",
+        "1.18-pre5",
+        "1.20.1",
+        "1.20.4",
+        "1.21",
+        "1.21.1"
+      ],
+      "description": "Adds bounty boards, giving rewards for collecting different blocks and items.",
+      "forge1201FileCount": 4,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "EM7Su3PD",
+        "version_number": "6.0.4+1.20.1",
+        "version_type": "release",
+        "date_published": "2024-11-25T21:00:54.369210Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "lI6Ikq4J",
+            "hashes": {
+              "sha1": "3627112f17aeef9018d98883a2469e7f90afc3c4",
+              "sha512": "63e460c967d4c38bad82e20eb35955f1bb22b505239fafb02aed60a43840f7417306cc99ea8da25bf7ea36d0a1c65347b3b20d0f597311dc7c4473908bd63705"
+            },
+            "url": "https://cdn.modrinth.com/data/BpwWFOVM/versions/EM7Su3PD/Bountiful-6.0.4%2B1.20.1-forge.jar",
+            "filename": "Bountiful-6.0.4+1.20.1-forge.jar",
+            "primary": true,
+            "size": 502662,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "9s6osm5g",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Cloth Config API",
+            "projectUrl": "https://modrinth.com/project/cloth-config"
+          },
+          {
+            "version_id": null,
+            "project_id": "ordsPcFz",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Kotlin for Forge",
+            "projectUrl": "https://modrinth.com/project/kotlin-for-forge"
+          },
+          {
+            "version_id": null,
+            "project_id": "zfbCkvdZ",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Kambrik",
+            "projectUrl": "https://modrinth.com/project/kambrik"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/bountiful/version/EM7Su3PD"
+    },
+    {
+      "query": "Farmer's Delight: Contracts & Feasts",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "1PHi8joa",
+      "title": "Farmer's Delight: Contracts & Feasts",
+      "projectUrl": "https://modrinth.com/project/farmers-delight-contracts-feasts",
+      "sourceUrl": "https://github.com/Flomik10002/FarmersDelightContractsFeasts",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": "https://github.com/Flomik10002/FarmersDelightContractsFeasts/blob/main/LICENSE"
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "A Farmer's Delight addon inspired by Bountiful, with food contracts, village order boards, recipe-aware rewards, customer factions and reputation progression.",
+      "forge1201FileCount": 1,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "oVRsb0Ql",
+        "version_number": "1.0.3",
+        "version_type": "release",
+        "date_published": "2026-07-31T23:37:46.280342Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "w4jsjLLd",
+            "hashes": {
+              "sha1": "b5541f0dffef20a4c7435ac7d321b4393fd8a5dd",
+              "sha512": "4408ae1ee26fdf46ecc760d541387bdfbf23fe7c3371d9d7719a36a26506f9742689b36b20091119f02d9c876e36f91e166b801dc837b27922dbc109859fbaf4"
+            },
+            "url": "https://cdn.modrinth.com/data/1PHi8joa/versions/oVRsb0Ql/farmerscontracts-1.0.3-forge-1.20.1.jar",
+            "filename": "farmerscontracts-1.0.3-forge-1.20.1.jar",
+            "primary": true,
+            "size": 171465,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": "XJKk7DgU",
+            "project_id": "R2OftAxM",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Farmer's Delight",
+            "projectUrl": "https://modrinth.com/project/farmers-delight"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/farmers-delight-contracts-feasts/version/oVRsb0Ql"
+    },
+    {
+      "query": "Village Contracts",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": [
+        {
+          "title": "Farmer's Delight: Contracts & Feasts",
+          "projectId": "1PHi8joa",
+          "url": "https://modrinth.com/project/farmers-delight-contracts-feasts"
+        }
+      ]
+    },
+    {
+      "query": "MCA: Quests",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "7Cq2Y0Rq",
+      "title": "MCA: Quests",
+      "projectUrl": "https://modrinth.com/project/mca-quests",
+      "sourceUrl": "https://github.com/otectus/MCAQuests",
+      "license": {
+        "id": "GPL-3.0-or-later",
+        "name": "GNU General Public License v3.0 or later",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "An RPG-style, datapack-driven quest system for MCA:Reborn villagers. Right-click a villager, open the new Quests menu, accept a job, complete it out in the world, and turn it in for sweet rewards and hearts.",
+      "forge1201FileCount": 7,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "YWVCBQGk",
+        "version_number": "1.7.1",
+        "version_type": "release",
+        "date_published": "2026-10-02T04:04:32.667931Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "gPKVphtv",
+            "hashes": {
+              "sha1": "669686c5518b627e79e6ea2c55031df27e8fee50",
+              "sha512": "d88a905cbc07ba2dfb9506bd2251e45639a86c081560ab29732b25159d77ea611614fcd6d1141a38389c1cee950df06ecb7af3b9ebd5a01c390ec79d0dbc3de1"
+            },
+            "url": "https://cdn.modrinth.com/data/7Cq2Y0Rq/versions/YWVCBQGk/mcaquests-1.7.1.jar",
+            "filename": "mcaquests-1.7.1.jar",
+            "primary": true,
+            "size": 3095719,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "1W98a849",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "MCA Reborn",
+            "projectUrl": "https://modrinth.com/project/minecraft-comes-alive-reborn"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/mca-quests/version/YWVCBQGk"
+    },
+    {
+      "query": "ContractsQuest",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "FTB Quests",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": [
+        {
+          "title": "FTB Quests Freeze Fix",
+          "projectId": "6Z1o0Fxu",
+          "url": "https://modrinth.com/project/ftb-quests-freeze-fix"
+        },
+        {
+          "title": "FTB Quests Optimizer",
+          "projectId": "oPwMsrcf",
+          "url": "https://modrinth.com/project/ftb-quests-optimizer"
+        },
+        {
+          "title": "ExtraQuests [FTB Quests]",
+          "projectId": "rMvP0ujv",
+          "url": "https://modrinth.com/project/extraquests"
+        }
+      ]
+    },
+    {
+      "query": "Miso Jobs & Careers",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Pufferfish's Skills",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "hqQqvaa4",
+      "title": "Pufferfish's Skills",
+      "projectUrl": "https://modrinth.com/project/skills",
+      "sourceUrl": "https://github.com/pufmat/skillsmod",
+      "license": {
+        "id": "LicenseRef-Custom",
+        "name": "",
+        "url": "https://github.com/pufmat/skillsmod/wiki/License"
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Adds a fully configurable skill system to the game.",
+      "forge1201FileCount": 49,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "zfbPzmtb",
+        "version_number": "0.19.2",
+        "version_type": "beta",
+        "date_published": "2026-10-08T19:22:08.560490Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "WG14n38F",
+            "hashes": {
+              "sha512": "5e9392f66663d197b1a2c938b64f19ba2c66e593ffe514838ffb64700bd2cffaf29935c3d2f07855b3b6a9f1cc7c939031f666164f029670daca421750cbe4a6",
+              "sha1": "7646e1a377506dcdd6d3b0806321ba429392155a"
+            },
+            "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar",
+            "filename": "puffish_skills-0.19.2-1.20-forge.jar",
+            "primary": true,
+            "size": 646512,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/skills/version/zfbPzmtb"
+    },
+    {
+      "query": "Project MMO: Farmer's Delight Compat",
+      "group": "contracts",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "kKiocPqN",
+      "title": "Project MMO: Farmer's Delight Compat",
+      "projectUrl": "https://modrinth.com/project/project-mmo-farmers-delight",
+      "sourceUrl": "https://github.com/Silvertide7/pmmo_farmers_compat",
+      "license": {
+        "id": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": null
+      },
+      "clientSide": "unsupported",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "Farmer's Delight cooking blocks now grant XP for the items they create.",
+      "forge1201FileCount": 3,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "Id8AyFOC",
+        "version_number": "1.20.1-2.1.0",
+        "version_type": "release",
+        "date_published": "2026-08-15T14:42:46.449448Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "BUS1dyhX",
+            "hashes": {
+              "sha512": "204a2299822cb4274fd5295e73159478ba521de092c18f428a480fe364de70593506f886eb1191ac00c41cc29c5e5cd9a6c49b9b8932762a341060d2bb20d422",
+              "sha1": "6d85b1dadbe69de007d541d65e9f121c3cdb7ee4"
+            },
+            "url": "https://cdn.modrinth.com/data/kKiocPqN/versions/Id8AyFOC/pmmo_farmers_compat-2.1.0.jar",
+            "filename": "pmmo_farmers_compat-2.1.0.jar",
+            "primary": true,
+            "size": 18684,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/project-mmo-farmers-delight/version/Id8AyFOC"
+    },
+    {
+      "query": "Lightman's Currency",
+      "group": "currency",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "wvMc8AJt",
+      "title": "Lightman's Currency",
+      "projectUrl": "https://modrinth.com/project/lightmans-currency",
+      "sourceUrl": "https://github.com/Lightman314/LightmansCurrency",
+      "license": {
+        "id": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.16.4",
+        "1.16.5",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.20.1",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "description": "A simple currency/economy mod that allows you to safely trade in a multiplayer environment.",
+      "forge1201FileCount": 95,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "CmqiNDe3",
+        "version_number": "1.20.1-2.3.0.6",
+        "version_type": "release",
+        "date_published": "2026-10-03T15:31:47.168621Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "7ihFOb42",
+            "hashes": {
+              "sha512": "3c32ccea9b7533ae72b4758c8d4655e72ae6282c39dd53d297a394da6b27861d7560ac2ffdc297ed14dcca11e902539601a7e34af44ddce3a2ebfbf4bf6e39df",
+              "sha1": "203a6c9fedc2606095ac80cd561c513c952a3a10"
+            },
+            "url": "https://cdn.modrinth.com/data/wvMc8AJt/versions/CmqiNDe3/lightmanscurrency-1.20.1-2.3.0.6.jar",
+            "filename": "lightmanscurrency-1.20.1-2.3.0.6.jar",
+            "primary": true,
+            "size": 10445573,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "nU0bVIaL",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Patchouli",
+            "projectUrl": "https://modrinth.com/project/patchouli"
+          },
+          {
+            "version_id": null,
+            "project_id": "vvuO3ImH",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Curios API",
+            "projectUrl": "https://modrinth.com/project/curios"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/lightmans-currency/version/CmqiNDe3"
+    },
+    {
+      "query": "Omni: Currency",
+      "group": "currency",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Living Market",
+      "group": "currency",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": [
+        {
+          "title": "Server Shop",
+          "projectId": "xhpAinmr",
+          "url": "https://modrinth.com/project/server-shop"
+        },
+        {
+          "title": "Villera",
+          "projectId": "PraI0jKw",
+          "url": "https://modrinth.com/project/villera"
+        },
+        {
+          "title": "ModernMC",
+          "projectId": "bnd2HJle",
+          "url": "https://modrinth.com/project/modernmc-moderntown"
+        }
+      ]
+    },
+    {
+      "query": "Q Shop",
+      "group": "currency",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": [
+        {
+          "title": "QShop Auto Buy",
+          "projectId": "hdDE5Mjs",
+          "url": "https://modrinth.com/project/qab"
+        }
+      ]
+    },
+    {
+      "query": "Create: Mobile Packages",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "1vXRfEHZ",
+      "title": "Create: Mobile Packages",
+      "projectUrl": "https://modrinth.com/project/create-mobile-packages",
+      "sourceUrl": "https://github.com/timplay33/Create-Mobile-Packages",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "Make your Create Packages Mobile",
+      "forge1201FileCount": 22,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "5KlbqQtT",
+        "version_number": "1.20.1-0.6.1",
+        "version_type": "release",
+        "date_published": "2026-02-20T17:46:37.292589Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "ykZcaGBz",
+            "hashes": {
+              "sha1": "d539e8b8a894918875907eb4597df86af17dc46e",
+              "sha512": "d1f18d661472ebdc123ada0f075ecc2f5489a6ed182a533a8b7e3bafdf6bb0b9f622d977411a9dcb65b48695784b57a2fcfcce51624657ba42117edb730bb416"
+            },
+            "url": "https://cdn.modrinth.com/data/1vXRfEHZ/versions/5KlbqQtT/create_mobile_packages-1.20.1-0.6.1.jar",
+            "filename": "create_mobile_packages-1.20.1-0.6.1.jar",
+            "primary": true,
+            "size": 489127,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "QMGO17gm",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Create Factory Logistics",
+            "projectUrl": "https://modrinth.com/project/create_factory_logistics"
+          },
+          {
+            "version_id": null,
+            "project_id": "LNytGWDc",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Create",
+            "projectUrl": "https://modrinth.com/project/create"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/create-mobile-packages/version/5KlbqQtT"
+    },
+    {
+      "query": "Create: Transit",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "TiQAYxVn",
+      "title": "Create: Transit",
+      "projectUrl": "https://modrinth.com/project/create-transit",
+      "sourceUrl": "https://github.com/xiao-e-yun/create-transit",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/xiao-e-yun/create-transit/blob/main/LICENSE"
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "Let one Create logistics network request from another",
+      "forge1201FileCount": 5,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "Tlpwc5va",
+        "version_number": "0.3.0-mc1.20.1",
+        "version_type": "release",
+        "date_published": "2026-11-25T13:01:35.369700Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "pN3GJtr5",
+            "hashes": {
+              "sha512": "f2da0fd5ea155f94116f24be4ffe876eda525aab08b46993ecec04cf3ad9c67ad28c6797e9f6be338f1aa01a4b187fb774e1a96aecc5b2635b5cd2e3d3ed284f",
+              "sha1": "849421ed508d6ed787ab103d7db987ddab56bb2c"
+            },
+            "url": "https://cdn.modrinth.com/data/TiQAYxVn/versions/Tlpwc5va/create-transit-mc1.20.1-0.3.0.jar",
+            "filename": "create-transit-mc1.20.1-0.3.0.jar",
+            "primary": true,
+            "size": 320833,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "LNytGWDc",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Create",
+            "projectUrl": "https://modrinth.com/project/create"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/create-transit/version/Tlpwc5va"
+    },
+    {
+      "query": "Create Railways Navigator",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "Dq3STxps",
+      "title": "Create Railways Navigator",
+      "projectUrl": "https://modrinth.com/project/create-railways-navigator",
+      "sourceUrl": "https://github.com/MisterJulsen/Create-Train-Navigator",
+      "license": {
+        "id": "LGPL-3.0-or-later",
+        "name": "GNU Lesser General Public License v3.0 or later",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.19.2",
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "A Minecraft Create Mod addon that adds several new features related to train navigation, such as improved display boards, a navigator for searching routes, new schedule entries, and more.",
+      "forge1201FileCount": 27,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "nnup2cL8",
+        "version_number": "0.10.1-beta+1.20.1-C6-forge",
+        "version_type": "beta",
+        "date_published": "2026-11-28T14:19:31.745313Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "7xK7Unhj",
+            "hashes": {
+              "sha512": "3a1338635bde5d6b39ed67b8e9c128b5fffee893bad611d4b8ebfee920b60e97d60bd1ec95e2798e879a1853206873a07a9f75b3ce4538508a80491f3698ad01",
+              "sha1": "9cd0e226857d3bc7ea5ac164d49223b9c969e9a3"
+            },
+            "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/nnup2cL8/createrailwaysnavigator-0.10.1-beta%2Bmc1.20.1-C6-forge.jar",
+            "filename": "createrailwaysnavigator-0.10.1-beta+mc1.20.1-C6-forge.jar",
+            "primary": true,
+            "size": 4674179,
+            "file_type": null
+          },
+          {
+            "id": "I76MLzpa",
+            "hashes": {
+              "sha1": "eeb4f75707623d7221a434373aa95f0c8f8491f9",
+              "sha512": "6ad5fe378c427600b8770bf10c2a5f031c7eca806668d7399208420f35b139cf292859d48d952bbf38611da62c769d7a9186a8b3fdb9f0ce6221db1dd853fe7f"
+            },
+            "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/nnup2cL8/createrailwaysnavigator-0.10.1-beta%2Bmc1.20.1-C6-forge-javadoc.jar",
+            "filename": "createrailwaysnavigator-0.10.1-beta+mc1.20.1-C6-forge-javadoc.jar",
+            "primary": false,
+            "size": 107417,
+            "file_type": null
+          },
+          {
+            "id": "tZzXEvPp",
+            "hashes": {
+              "sha1": "ead27b5f7ac998a1972aacce8d25e92c418d46f7",
+              "sha512": "a3006a5d92ec566db78685fda722578cb310c33b4a650d271d89fc5ee2ea023948be002c6330187a5cc9ed867ec787339965e103a854c33f2bba9379d45a9faf"
+            },
+            "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/nnup2cL8/createrailwaysnavigator-0.10.1-beta%2Bmc1.20.1-C6-forge-sources.jar",
+            "filename": "createrailwaysnavigator-0.10.1-beta+mc1.20.1-C6-forge-sources.jar",
+            "primary": false,
+            "size": 1552301,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/create-railways-navigator/version/nnup2cL8"
+    },
+    {
+      "query": "Create Advanced Schedules",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "KGBOhqwY",
+      "title": "Create Advanced Schedules",
+      "projectUrl": "https://modrinth.com/project/create-advanced-schedules",
+      "sourceUrl": "https://github.com/Sepp0168/create-advanced-schedules/",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "description": "Create Advanced Schedules adds programmable branching and time‑based logic to Create train schedules on Forge.",
+      "forge1201FileCount": 2,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "wxZdksMa",
+        "version_number": "1.1.1",
+        "version_type": "alpha",
+        "date_published": "2026-03-14T18:50:12.395078Z",
+        "game_versions": [
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4",
+          "1.20.5",
+          "1.20.6"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "axWHNq5f",
+            "hashes": {
+              "sha1": "e96b81dab8681bc3a30df3f7ce86de18295684a7",
+              "sha512": "bbbbb37a6b96ff7e37d625ac14cc9d0c5897254b272e7046c3e2b5fff100dc7bab494391ebb0b5f1e35a5243ae18287290267de9477b3c43a6c2a052d983e6b4"
+            },
+            "url": "https://cdn.modrinth.com/data/KGBOhqwY/versions/wxZdksMa/createadvancedschedules-1.1.1.jar",
+            "filename": "createadvancedschedules-1.1.1.jar",
+            "primary": true,
+            "size": 99058,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "LNytGWDc",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Create",
+            "projectUrl": "https://modrinth.com/project/create"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/create-advanced-schedules/version/wxZdksMa"
+    },
+    {
+      "query": "Storage Drawers",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "guitPqEi",
+      "title": "Storage Drawers",
+      "projectUrl": "https://modrinth.com/project/storagedrawers",
+      "sourceUrl": "https://github.com/jaquadro/StorageDrawers",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.10",
+        "1.10.2",
+        "1.11.2",
+        "1.12",
+        "1.12.1",
+        "1.12.2",
+        "1.14.4",
+        "1.15",
+        "1.15.1",
+        "1.15.2",
+        "1.16",
+        "1.16.1",
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.7.10",
+        "1.8.9",
+        "1.9.4",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Interactive bulk storage solution",
+      "forge1201FileCount": 47,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "53npfO5m",
+        "version_number": "1.20.1-12.15.1",
+        "version_type": "release",
+        "date_published": "2026-09-28T07:31:45.498815Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "pSznxIdS",
+            "hashes": {
+              "sha512": "920ff86c0de718bd25ee1d7c1e457defee5ce8b3a166769aba334f5dd669097ff2db46e16e37b85d983814f3d48d14af55985779b155b9932b46751ae30694eb",
+              "sha1": "9e6f098c376a96b699a1a883719976b0bbea9e20"
+            },
+            "url": "https://cdn.modrinth.com/data/guitPqEi/versions/53npfO5m/StorageDrawers-forge-1.20.1-12.15.1.jar",
+            "filename": "StorageDrawers-forge-1.20.1-12.15.1.jar",
+            "primary": true,
+            "size": 1205433,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/storagedrawers/version/53npfO5m"
+    },
+    {
+      "query": "Storage Delight",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "LTTvOp5L",
+      "title": "Storage Delight",
+      "projectUrl": "https://modrinth.com/project/storage-delight",
+      "sourceUrl": "https://github.com/axperty/storagedelight",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/axperty/storagedelight/blob/1.21.9-neoforge/LICENSE"
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Extra furniture for Farmer's Delight that makes your kitchen or any space look better.",
+      "forge1201FileCount": 14,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "Fx6EfJ42",
+        "version_number": "26.07.01-1.20-forge",
+        "version_type": "release",
+        "date_published": "2026-07-01T03:23:03.052770Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1",
+          "1.20.2"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "aLwJCpT4",
+            "hashes": {
+              "sha512": "307194c1d1532acf3d5ce68dee3e380faa6ce2cd98c7cdfc2b1b7980de22b7e88b5b4e5d189804654d1f7639be6a88928d4c8cabf395f7e396c5e45780164433",
+              "sha1": "8472533831014668ad74436da788835cbb543aa0"
+            },
+            "url": "https://cdn.modrinth.com/data/LTTvOp5L/versions/Fx6EfJ42/storagedelight-26.07.01-1.20-forge.jar",
+            "filename": "storagedelight-26.07.01-1.20-forge.jar",
+            "primary": true,
+            "size": 811734,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/storage-delight/version/Fx6EfJ42"
+    },
+    {
+      "query": "AstikorCarts Redux",
+      "group": "logistics",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "mnLFouB0",
+      "title": "AstikorCarts Redux",
+      "projectUrl": "https://modrinth.com/project/astikorcarts-redux",
+      "sourceUrl": "https://github.com/jusipat/astikor-carts-redux",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.21",
+        "1.21.1",
+        "1.21.8"
+      ],
+      "description": "Horse powered carts and plows, now for 1.20+!",
+      "forge1201FileCount": 6,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "I8Wr3Oid",
+        "version_number": "1.2.5",
+        "version_type": "release",
+        "date_published": "2026-08-16T02:07:58.349214Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "yXjWRLvp",
+            "hashes": {
+              "sha512": "f844b6992e87f1ca139ad1277cffa7c8f15a6523c536d16abc67b1fcca1663aea0572020f69ad0439b6834b6cda3d4bf72af72e40c54ed00ff5e8d420aaa662b",
+              "sha1": "77a95e6f367d286d903ea2bc2aa7145f2ec7108f"
+            },
+            "url": "https://cdn.modrinth.com/data/mnLFouB0/versions/I8Wr3Oid/astikorcartsredux-1.2.5.jar",
+            "filename": "astikorcartsredux-1.2.5.jar",
+            "primary": true,
+            "size": 530548,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/astikorcarts-redux/version/I8Wr3Oid"
+    },
+    {
+      "query": "Kaleidoscope Cookery",
+      "group": "cooking",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Kaleidoscope Cookery",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Kaleidoscope: Immersive Eating",
+      "group": "cooking",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Kaleidoscope Immersive Eating",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Hands-On Delight",
+      "group": "cooking",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Hands-On Delight",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Cinematic Interactions",
+      "group": "cooking",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Cinematic Interactions",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Farmer's Delight: Meal Mastery",
+      "group": "cooking",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "up8htK5I",
+      "title": "Farmer's Delight: Meal Mastery",
+      "projectUrl": "https://modrinth.com/project/farmers-delight-meal-mastery",
+      "sourceUrl": "https://github.com/XircTwerk/Meal-Mastery",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/XircTwerk/Meal-Mastery/blob/1.21.1/LICENSE"
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "description": "Per-recipe mastery, recipe discovery and a culinary journal for Farmer's Delight. Cook faster, plate star-rated food, add no new items.",
+      "forge1201FileCount": 3,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "VE8lx0FP",
+        "version_number": "1.0.2",
+        "version_type": "release",
+        "date_published": "2026-08-10T00:19:08.251492Z",
+        "game_versions": [
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4",
+          "1.20.5",
+          "1.20.6"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "da97l7pC",
+            "hashes": {
+              "sha512": "77d3262b34c4cab1e669bf676b33dd957d4567987a906732f9e8c9ec970d985f84539d14fa96a8a7104d7291e9c4da989246241918ce95023e1fb0788f00bb1a",
+              "sha1": "8f4d1e0d130aacaa2ae7550f9237a32a794286d6"
+            },
+            "url": "https://cdn.modrinth.com/data/up8htK5I/versions/VE8lx0FP/mealmastery-forge-1.20.1-1.0.2.jar",
+            "filename": "mealmastery-forge-1.20.1-1.0.2.jar",
+            "primary": true,
+            "size": 488822,
+            "file_type": "unknown"
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/farmers-delight-meal-mastery/version/VE8lx0FP"
+    },
+    {
+      "query": "LootJS",
+      "group": "exploration",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "fJFETWDN",
+      "title": "LootJS: KubeJS Addon",
+      "projectUrl": "https://modrinth.com/project/lootjs",
+      "sourceUrl": "https://github.com/AlmostReliable/lootjs",
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "unsupported",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.19.2",
+        "1.20.1",
+        "1.21",
+        "1.21.1",
+        "26.1.2"
+      ],
+      "description": "A Minecraft mod for packdevs to easily modify the loot system with KubeJS.",
+      "forge1201FileCount": 9,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "wltVDhRB",
+        "version_number": "1.20.1-2.13.1+forge",
+        "version_type": "release",
+        "date_published": "2026-01-30T16:31:51.682167Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "E51LIj3F",
+            "hashes": {
+              "sha1": "804deb0bd34d69cad873170642b9d7e47fa0d6ad",
+              "sha512": "c03a07caf451a272f8027a47bb951db73f19bb24d603b61f0328a1769568a98f3912ec6b7bf39218062add102cb8fa7b29ae4ca73731cfa2db09eaac8fcf1033"
+            },
+            "url": "https://cdn.modrinth.com/data/fJFETWDN/versions/wltVDhRB/lootjs-forge-1.20.1-2.13.1.jar",
+            "filename": "lootjs-forge-1.20.1-2.13.1.jar",
+            "primary": true,
+            "size": 242267,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "u6dRKJwZ",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Just Enough Items (JEI)",
+            "projectUrl": "https://modrinth.com/project/jei"
+          },
+          {
+            "version_id": null,
+            "project_id": "nfn13YXA",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Roughly Enough Items (REI)",
+            "projectUrl": "https://modrinth.com/project/rei"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/lootjs/version/wltVDhRB"
+    },
+    {
+      "query": "Lootr",
+      "group": "exploration",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "EltpO5cN",
+      "title": "Lootr",
+      "projectUrl": "https://modrinth.com/project/lootr",
+      "sourceUrl": "https://github.com/noobanidus/lootr",
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.12.2",
+        "1.16.4",
+        "1.16.5",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "22w24a",
+        "26.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "A mod that makes it so nobody misses out on Loot! All loot chests are instanced per player and visually unique.",
+      "forge1201FileCount": 17,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "mWTXC1ZX",
+        "version_number": "0.7.35.94",
+        "version_type": "release",
+        "date_published": "2025-11-26T03:16:17.725541Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "mVSbM8JG",
+            "hashes": {
+              "sha1": "1ec77a7df8adbf3290a296bf25b8f99f37a60020",
+              "sha512": "a04c6371376bfdac2b10cbb2bb9af7ded10ac26faaeb252b59aab2f02c2b2064c2c4ab665fb6ea218243e89d6f237d878c6951638bb948edead2c0a604dd023a"
+            },
+            "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar",
+            "filename": "lootr-forge-1.20-0.7.35.94.jar",
+            "primary": true,
+            "size": 463485,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/lootr/version/mWTXC1ZX"
+    },
+    {
+      "query": "Antique Atlas",
+      "group": "exploration",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "wHODup9j",
+      "title": "Antique Atlas",
+      "projectUrl": "https://modrinth.com/project/antique-atlas",
+      "sourceUrl": "https://github.com/AntiqueAtlasTeam/AntiqueAtlas",
+      "license": {
+        "id": "GPL-3.0-only",
+        "name": "GNU General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "required",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge"
+      ],
+      "declaredGameVersions": [
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17.1",
+        "1.18.2"
+      ],
+      "description": "Antique Atlas is a craftable item that enables a special map screen.",
+      "forge1201FileCount": 0,
+      "status": "no_matching_file_on_modrinth",
+      "evidence": "official project and strict Forge+1.20.1 version API"
+    },
+    {
+      "query": "Antique Atlas 4",
+      "group": "exploration",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "Y5Ve4Ui4",
+      "title": "Antique Atlas 4",
+      "projectUrl": "https://modrinth.com/project/antique-atlas-4",
+      "sourceUrl": "https://github.com/sisby-folk/antique-atlas",
+      "license": {
+        "id": "LGPL-3.0-or-later",
+        "name": "GNU Lesser General Public License v3.0 or later",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.19.2",
+        "1.20.1",
+        "1.21.1"
+      ],
+      "description": "A hand-drawn clientside world map, with map sharing, structure discovery, and less!\nA map frontend for Surveyor based on hunternif's Antique Atlas.",
+      "forge1201FileCount": 52,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "yIV6zMoy",
+        "version_number": "3.1.2+1.20",
+        "version_type": "release",
+        "date_published": "2026-01-05T08:51:06.542672Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "fabric",
+          "forge",
+          "quilt"
+        ],
+        "files": [
+          {
+            "id": "n10Zf2jy",
+            "hashes": {
+              "sha512": "c48f97b9e6bc6b9154283a11d2ada1951f9d57ab4aa881b9de4ba26fbe3ec6ea12fb6c25fec667ab2c64320824e72073d984406161a49bba37d2b84acb81192f",
+              "sha1": "0416003351b48bb2d39d1d2c1afde9780796ee12"
+            },
+            "url": "https://cdn.modrinth.com/data/Y5Ve4Ui4/versions/yIV6zMoy/antique-atlas-3.1.2%2B1.20.jar",
+            "filename": "antique-atlas-3.1.2+1.20.jar",
+            "primary": true,
+            "size": 886946,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": "P7uGFii0",
+            "project_id": "P7dR8mSH",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Fabric API",
+            "projectUrl": "https://modrinth.com/project/fabric-api"
+          },
+          {
+            "version_id": "ykwbsgaV",
+            "project_id": "4KjqhPc9",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Surveyor Map Framework",
+            "projectUrl": "https://modrinth.com/project/surveyor"
+          },
+          {
+            "version_id": null,
+            "project_id": "tNmWwdI2",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "McQoy",
+            "projectUrl": "https://modrinth.com/project/mcqoy"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/antique-atlas-4/version/yIV6zMoy"
+    },
+    {
+      "query": "Here Be Doodles",
+      "group": "exploration",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "status": "identity_requires_review",
+      "searchMatches": []
+    },
+    {
+      "query": "Dwarf's Tyranny",
+      "group": "fantasy",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Dwarf's Tyranny",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Goblin's Tyranny",
+      "group": "fantasy",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Goblin's Tyranny",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Weather Glass",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Weather Glass",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "Overtone",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "evidence": "previous official metadata, same date; see mod-candidates-20261204.json",
+      "previousRecord": "Overtone",
+      "status": "reused_prior_research"
+    },
+    {
+      "query": "AmbientSounds",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "fM515JnW",
+      "title": "AmbientSounds",
+      "projectUrl": "https://modrinth.com/project/ambientsounds",
+      "sourceUrl": "https://github.com/CreativeMD/AmbientSounds",
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.12.2",
+        "1.16.5",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "#listentonature",
+      "forge1201FileCount": 35,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "YOYpWGZg",
+        "version_number": "6.3.11",
+        "version_type": "release",
+        "date_published": "2026-10-19T11:45:08.172524Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "7pzBFjCR",
+            "hashes": {
+              "sha512": "fe83669162df1b24702f3f2356273db57bf7baca1ada2a5d269ec4354eb99ad768338f3c3ef33e791c5bed89b04ed46a1d23a08ce1b48e220f4fee2c3ccef856",
+              "sha1": "61f0bcbfd404de4aeb0627b5b83a72d069fb1825"
+            },
+            "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+            "filename": "AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+            "primary": true,
+            "size": 53432741,
+            "file_type": null
+          },
+          {
+            "id": "Zn7R7afs",
+            "hashes": {
+              "sha1": "3c7544003b3396e9f2e61777105296e7ecea09f5",
+              "sha512": "3f35569364abdfa2e649910fdfa2b5cd34c7dda740f038d93523739a74d1dca7f2e41ef7697cc99873c719cfbb207dc3188e8226409db9bf55a46481192601c8"
+            },
+            "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_SOURCE_v6.3.11_mc1.20.1.jar",
+            "filename": "AmbientSounds_FORGE_SOURCE_v6.3.11_mc1.20.1.jar",
+            "primary": false,
+            "size": 57725,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "OsZiaDHq",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "CreativeCore",
+            "projectUrl": "https://modrinth.com/project/creativecore"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/ambientsounds/version/YOYpWGZg"
+    },
+    {
+      "query": "Sound Physics Remastered",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "qyVF9oeo",
+      "title": "Sound Physics Remastered",
+      "projectUrl": "https://modrinth.com/project/sound-physics-remastered",
+      "sourceUrl": "https://github.com/henkelmax/sound-physics-remastered",
+      "license": {
+        "id": "GPL-3.0-only",
+        "name": "GNU General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "optional",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
+      "forge1201FileCount": 19,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "x0sJ9PeR",
+        "version_number": "forge-1.20.1-1.5.1",
+        "version_type": "alpha",
+        "date_published": "2025-09-25T14:25:25.304739Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "Ctr6XRxu",
+            "hashes": {
+              "sha1": "944b4673bcab118f411d050b2cd6b693262bb664",
+              "sha512": "5509a7b51ec1d57aae2af0a0200bda474539fcfe28303f3ff0158ba95b8e7a88ae023d8a9bd97d4626a6a8ce809506e19cdcb05b76e8be5bf8a0450c5d6a46b1"
+            },
+            "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+            "filename": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+            "primary": true,
+            "size": 206984,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "9s6osm5g",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Cloth Config API",
+            "projectUrl": "https://modrinth.com/project/cloth-config"
+          },
+          {
+            "version_id": null,
+            "project_id": "9eGKb6K1",
+            "file_name": null,
+            "dependency_type": "optional",
+            "projectTitle": "Simple Voice Chat",
+            "projectUrl": "https://modrinth.com/project/simple-voice-chat"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/sound-physics-remastered/version/x0sJ9PeR"
+    },
+    {
+      "query": "Falling Leaves",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "WhbRG4iK",
+      "title": "Falling Leaves",
+      "projectUrl": "https://modrinth.com/project/fallingleaves",
+      "sourceUrl": "https://github.com/Fourmisain/fallingleaves",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric"
+      ],
+      "declaredGameVersions": [
+        "1.16",
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "21w41a",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Adds a neat little particle effect to leaf blocks",
+      "forge1201FileCount": 0,
+      "status": "no_matching_file_on_modrinth",
+      "evidence": "official project and strict Forge+1.20.1 version API"
+    },
+    {
+      "query": "Embeddium",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "sk9rgfiA",
+      "title": "Embeddium",
+      "projectUrl": "https://modrinth.com/project/embeddium",
+      "sourceUrl": "https://github.com/FiniteReality/embeddium",
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.16.5",
+        "1.18.2",
+        "1.19.2",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.5-pre1",
+        "1.20.5-pre2",
+        "1.20.5-rc3",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.4",
+        "24w07a",
+        "24w09a",
+        "24w10a",
+        "24w11a",
+        "24w12a",
+        "24w13a",
+        "24w14a",
+        "24w14potato"
+      ],
+      "description": "A powerful, mod-friendly, FOSS client performance mod for NeoForge",
+      "forge1201FileCount": 57,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "UTbfe5d1",
+        "version_number": "0.3.31+mc1.20.1",
+        "version_type": "release",
+        "date_published": "2024-08-31T23:11:49.184634Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "ap13BApr",
+            "hashes": {
+              "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+              "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f"
+            },
+            "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+            "filename": "embeddium-0.3.31+mc1.20.1.jar",
+            "primary": true,
+            "size": 1320675,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "S1tndFDa",
+            "file_name": null,
+            "dependency_type": "incompatible",
+            "projectTitle": "TexTrue's Embeddium Options",
+            "projectUrl": "https://modrinth.com/project/textrues-embeddium-options"
+          },
+          {
+            "version_id": null,
+            "project_id": "4ZqxOvjD",
+            "file_name": null,
+            "dependency_type": "incompatible",
+            "projectTitle": "Rubidium",
+            "projectUrl": "https://modrinth.com/project/rubidium"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/embeddium/version/UTbfe5d1"
+    },
+    {
+      "query": "ModernFix",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "nmDcB62a",
+      "title": "ModernFix",
+      "projectUrl": "https://modrinth.com/project/modernfix",
+      "sourceUrl": "https://github.com/embeddedt/ModernFix",
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.16.4",
+        "1.16.5",
+        "1.18.2",
+        "1.19.2",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.2-pre3",
+        "1.20.2-pre4",
+        "1.20.2-rc1",
+        "1.20.2-rc2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.4",
+        "23w31a",
+        "23w32a",
+        "23w33a",
+        "23w42a",
+        "23w43a",
+        "23w45a",
+        "24w04a",
+        "24w09a",
+        "24w14a",
+        "26.1",
+        "26.1.2"
+      ],
+      "description": "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!",
+      "forge1201FileCount": 119,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "bN1zN6sT",
+        "version_number": "5.28.9+mc1.20.1",
+        "version_type": "release",
+        "date_published": "2026-11-28T02:07:15.673019Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "xb6XTyqh",
+            "hashes": {
+              "sha512": "3030c924c9b059fe7154c06d4c6c061eb152c5c543207cdf1e884775aac34842b8c2d279abf13e97a077a2835b845efddc717f11d6f134c99d5335d120754026",
+              "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
+            },
+            "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+            "filename": "modernfix-forge-5.28.9+mc1.20.1.jar",
+            "primary": true,
+            "size": 1045690,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/modernfix/version/bN1zN6sT"
+    },
+    {
+      "query": "FerriteCore",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "uXXizFIs",
+      "title": "FerriteCore",
+      "projectUrl": "https://modrinth.com/project/ferrite-core",
+      "sourceUrl": "https://github.com/malte0811/FerriteCore",
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Memory usage optimizations",
+      "forge1201FileCount": 2,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "DG5Fn9Sz",
+        "version_number": "6.0.1",
+        "version_type": "release",
+        "date_published": "2023-10-22T13:40:26.306516Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "5DAl5AST",
+            "hashes": {
+              "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+              "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c"
+            },
+            "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+            "filename": "ferritecore-6.0.1-forge.jar",
+            "primary": true,
+            "size": 123034,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/ferrite-core/version/DG5Fn9Sz"
+    },
+    {
+      "query": "ImmediatelyFast",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "5ZwdcRci",
+      "title": "ImmediatelyFast",
+      "projectUrl": "https://modrinth.com/project/immediatelyfast",
+      "sourceUrl": "https://github.com/RaphiMC/ImmediatelyFast",
+      "license": {
+        "id": "LGPL-3.0-or-later",
+        "name": "GNU Lesser General Public License v3.0 or later",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Speed up immediate mode rendering in Minecraft",
+      "forge1201FileCount": 35,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "rvsLEEZU",
+        "version_number": "1.5.5+1.20.4-forge",
+        "version_type": "release",
+        "date_published": "2026-06-30T21:36:34.225717Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1",
+          "1.20.2",
+          "1.20.3",
+          "1.20.4"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "JSBoPf73",
+            "hashes": {
+              "sha512": "8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323",
+              "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2"
+            },
+            "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+            "filename": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+            "primary": true,
+            "size": 532063,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/immediatelyfast/version/rvsLEEZU"
+    },
+    {
+      "query": "Entity Culling",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "NNAgCjsB",
+      "title": "Entity Culling",
+      "projectUrl": "https://modrinth.com/project/entityculling",
+      "sourceUrl": "https://github.com/tr7zw/EntityCulling",
+      "license": {
+        "id": "LicenseRef-tr7zw-Protective-License",
+        "name": "",
+        "url": "https://github.com/tr7zw/EntityCulling/blob/1.18/LICENSE-EntityCulling"
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "babric",
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.12.2",
+        "1.16",
+        "1.16.1",
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.3-pre1",
+        "1.19.3-pre2",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.7.10",
+        "1.8.8",
+        "1.8.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "b1.7.3"
+      ],
+      "description": "Using async path-tracing to hide Block-/Entities that are not visible",
+      "forge1201FileCount": 32,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "emm9vBGn",
+        "version_number": "1.12.2",
+        "version_type": "release",
+        "date_published": "2026-11-22T14:39:32.583589Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "xN2J6Br4",
+            "hashes": {
+              "sha512": "f1d419e2c252de3be766fa11cd8a4a489cd89f8923ee976c4bd736ff46ec149c0fe3a34e47998087f34df896e30773ddfa84ffa32aaa0da3b2217a7bd1cc8736",
+              "sha1": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9"
+            },
+            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
+            "filename": "entityculling-forge-1.12.2-mc1.20.1.jar",
+            "primary": true,
+            "size": 1529393,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/entityculling/version/emm9vBGn"
+    },
+    {
+      "query": "spark",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "l6YH9Als",
+      "title": "spark",
+      "projectUrl": "https://modrinth.com/project/spark",
+      "sourceUrl": "https://github.com/lucko/spark",
+      "license": {
+        "id": "GPL-3.0-only",
+        "name": "GNU General Public License v3.0 only",
+        "url": "https://github.com/lucko/spark/blob/master/LICENSE.txt"
+      },
+      "clientSide": "optional",
+      "serverSide": "optional",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "declaredGameVersions": [
+        "1.16.5",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "spark is a performance profiler for Minecraft clients, servers and proxies.",
+      "forge1201FileCount": 2,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "4FXHDE9F",
+        "version_number": "1.10.53-forge",
+        "version_type": "release",
+        "date_published": "2023-09-05T08:02:29.569207Z",
+        "game_versions": [
+          "1.20",
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge"
+        ],
+        "files": [
+          {
+            "id": "YAm66NKH",
+            "hashes": {
+              "sha512": "15c6a3753dcba380624643a1e19c856240e8f6bed280f908e1be12c6154a86284ac86405c806273842975e0b7270af93ea9b1db5cf575a3853e54e1088cf7343",
+              "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1"
+            },
+            "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+            "filename": "spark-1.10.53-forge.jar",
+            "primary": true,
+            "size": 3114590,
+            "file_type": null
+          }
+        ],
+        "dependencies": []
+      },
+      "downloadPage": "https://modrinth.com/project/spark/version/4FXHDE9F"
+    },
+    {
+      "query": "Oculus",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "GchcoXML",
+      "title": "Oculus",
+      "projectUrl": "https://modrinth.com/project/oculus",
+      "sourceUrl": "https://github.com/Asek3/Oculus",
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "mod",
+      "declaredLoaders": [
+        "forge",
+        "neoforge"
+      ],
+      "declaredGameVersions": [
+        "1.16.5",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.4",
+        "1.20",
+        "1.20.1"
+      ],
+      "description": "Unofficial Fork of \"Iris\", made to work with FML",
+      "forge1201FileCount": 7,
+      "status": "published_forge1201_metadata",
+      "evidence": "official project and strict Forge+1.20.1 version API",
+      "selected": {
+        "id": "iQ1SwGc3",
+        "version_number": "1.20.1-1.8.0",
+        "version_type": "release",
+        "date_published": "2024-12-24T23:33:42.216148Z",
+        "game_versions": [
+          "1.20.1"
+        ],
+        "loaders": [
+          "forge",
+          "neoforge"
+        ],
+        "files": [
+          {
+            "id": "7aacZyV2",
+            "hashes": {
+              "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+              "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
+            },
+            "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+            "filename": "oculus-mc1.20.1-1.8.0.jar",
+            "primary": true,
+            "size": 2851119,
+            "file_type": null
+          }
+        ],
+        "dependencies": [
+          {
+            "version_id": null,
+            "project_id": "sk9rgfiA",
+            "file_name": null,
+            "dependency_type": "required",
+            "projectTitle": "Embeddium",
+            "projectUrl": "https://modrinth.com/project/embeddium"
+          }
+        ]
+      },
+      "downloadPage": "https://modrinth.com/project/oculus/version/iQ1SwGc3"
+    },
+    {
+      "query": "Complementary Reimagined",
+      "group": "client",
+      "runtimeTested": false,
+      "installed": false,
+      "modId": null,
+      "apiStatus": "requires_review",
+      "configurationStatus": "requires_review",
+      "datapackStatus": "requires_review",
+      "saveRisk": "requires_review",
+      "projectId": "HVnmMxH1",
+      "title": "Complementary Shaders - Reimagined",
+      "projectUrl": "https://modrinth.com/project/complementary-reimagined",
+      "sourceUrl": "https://github.com/ComplementaryDevelopment/ComplementaryReimagined",
+      "license": {
+        "id": "LicenseRef-Custom",
+        "name": "",
+        "url": "https://github.com/ComplementaryDevelopment/ComplementaryReimagined/blob/main/License.txt"
+      },
+      "clientSide": "required",
+      "serverSide": "unsupported",
+      "projectType": "shader",
+      "declaredLoaders": [
+        "iris",
+        "optifine"
+      ],
+      "declaredGameVersions": [
+        "1.10",
+        "1.10.1",
+        "1.10.2",
+        "1.11",
+        "1.11.1",
+        "1.11.2",
+        "1.12",
+        "1.12.1",
+        "1.12.2",
+        "1.13",
+        "1.13.1",
+        "1.13.2",
+        "1.14",
+        "1.14.1",
+        "1.14.2",
+        "1.14.3",
+        "1.14.4",
+        "1.15",
+        "1.15.1",
+        "1.15.2",
+        "1.16",
+        "1.16.1",
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.7.10",
+        "1.8",
+        "1.8.1",
+        "1.8.2",
+        "1.8.3",
+        "1.8.4",
+        "1.8.5",
+        "1.8.6",
+        "1.8.7",
+        "1.8.8",
+        "1.8.9",
+        "1.9",
+        "1.9.1",
+        "1.9.2",
+        "1.9.3",
+        "1.9.4",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "description": "Preserving the elements of Minecraft with exceptional quality, detail, and performance.",
+      "forge1201FileCount": 0,
+      "status": "no_matching_file_on_modrinth",
+      "evidence": "official project and strict Forge+1.20.1 version API"
+    }
+  ]
+}

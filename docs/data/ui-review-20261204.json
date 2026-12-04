@@ -1,0 +1,458 @@
+{
+  "scope": "real rendering and tab/arrow hit areas; artistic judgment recorded separately",
+  "captures": [
+    {
+      "volume": "overworld",
+      "screenshot": "review-overworld-ru_ru-scale1.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "other"
+      ],
+      "screenHeight": 800,
+      "screenWidth": 1280,
+      "language": "ru_ru",
+      "guiScale": 1,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "116584fea6caab09fcdb2e966221f9d531dd1b526bc1543d44898a64bfc8fc50"
+    },
+    {
+      "volume": "ocean",
+      "screenshot": "review-ocean-ru_ru-scale1.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying"
+      ],
+      "screenHeight": 800,
+      "screenWidth": 1280,
+      "language": "ru_ru",
+      "guiScale": 1,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "2cbf01ae413a0c8b3d5667d2cea1a8abe1fb3923d66f89f47917337760ee85ad"
+    },
+    {
+      "volume": "nether",
+      "screenshot": "review-nether-ru_ru-scale1.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "frying"
+      ],
+      "screenHeight": 800,
+      "screenWidth": 1280,
+      "language": "ru_ru",
+      "guiScale": 1,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "505673861f2fd906291fd9bbf7cc6e3bc1f08ca317ce66c0983936a720ab962c"
+    },
+    {
+      "volume": "end",
+      "screenshot": "review-end-ru_ru-scale1.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying",
+        "other"
+      ],
+      "screenHeight": 800,
+      "screenWidth": 1280,
+      "language": "ru_ru",
+      "guiScale": 1,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "9128004c270212b24923c21a3db6ab8a0a9c311cd15870343c9521fe231e8cf6"
+    },
+    {
+      "volume": "winemaking",
+      "screenshot": "review-winemaking-ru_ru-scale1.png",
+      "tabs": [
+        "contents",
+        "all",
+        "wine",
+        "beer",
+        "cider",
+        "mead",
+        "other_drinks",
+        "keg"
+      ],
+      "screenHeight": 800,
+      "screenWidth": 1280,
+      "language": "ru_ru",
+      "guiScale": 1,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "6df48c4bd670f1a55ac4f3ded34ad343e6ac60f606e657f5c6e9470381c6449c"
+    },
+    {
+      "volume": "overworld",
+      "screenshot": "review-overworld-ru_ru-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "other"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "ru_ru",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "b7e70a57962353538e6d531dbe8130e73923832333ec51bed75cfaa58c66b56b"
+    },
+    {
+      "volume": "ocean",
+      "screenshot": "review-ocean-ru_ru-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "ru_ru",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "7c8dbc01460055a2b3f22b752574fb6ec6c8f65d845a7392c93478d51c148a3e"
+    },
+    {
+      "volume": "nether",
+      "screenshot": "review-nether-ru_ru-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "frying"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "ru_ru",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "6a9b38e9eb0c2a61413a44a885a718f75aa8f5c34ed08c520c46f586a450f035"
+    },
+    {
+      "volume": "end",
+      "screenshot": "review-end-ru_ru-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying",
+        "other"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "ru_ru",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "b0758f1367b3ad3ab1a116f2e99168896d8fc87f0586dce7a8c298ee5b34c18d"
+    },
+    {
+      "volume": "winemaking",
+      "screenshot": "review-winemaking-ru_ru-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "wine",
+        "beer",
+        "cider",
+        "mead",
+        "other_drinks",
+        "keg"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "ru_ru",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "95ddd1666edafcd02dfca21681199eca661ea3cc37587d175b5f47e567abf6b3"
+    },
+    {
+      "volume": "overworld",
+      "screenshot": "review-overworld-ru_ru-scale3.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "other"
+      ],
+      "screenHeight": 267,
+      "screenWidth": 427,
+      "language": "ru_ru",
+      "guiScale": 3,
+      "hitAreas": "PASS",
+      "scale": 0.938914,
+      "sha256": "d6acbd9de861385c78c6b4931bdd71b4be00ea5fbeb89b05c47536d6fbd7b189"
+    },
+    {
+      "volume": "ocean",
+      "screenshot": "review-ocean-ru_ru-scale3.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying"
+      ],
+      "screenHeight": 267,
+      "screenWidth": 427,
+      "language": "ru_ru",
+      "guiScale": 3,
+      "hitAreas": "PASS",
+      "scale": 0.938914,
+      "sha256": "5bdee55e79199387cc00eb9fff67adfdbc5e5f9e57735c6d78998f3fea00aed0"
+    },
+    {
+      "volume": "nether",
+      "screenshot": "review-nether-ru_ru-scale3.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "frying"
+      ],
+      "screenHeight": 267,
+      "screenWidth": 427,
+      "language": "ru_ru",
+      "guiScale": 3,
+      "hitAreas": "PASS",
+      "scale": 0.938914,
+      "sha256": "e8a1f494991fea7ee68e38f837a2916dd1703ae5a7f21710ab2004e338fab194"
+    },
+    {
+      "volume": "end",
+      "screenshot": "review-end-ru_ru-scale3.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying",
+        "other"
+      ],
+      "screenHeight": 267,
+      "screenWidth": 427,
+      "language": "ru_ru",
+      "guiScale": 3,
+      "hitAreas": "PASS",
+      "scale": 0.938914,
+      "sha256": "11719cfeb8f70c9d73736d7d6231a5ba671951329bbf895029286448da0a40aa"
+    },
+    {
+      "volume": "winemaking",
+      "screenshot": "review-winemaking-ru_ru-scale3.png",
+      "tabs": [
+        "contents",
+        "all",
+        "wine",
+        "beer",
+        "cider",
+        "mead",
+        "other_drinks",
+        "keg"
+      ],
+      "screenHeight": 267,
+      "screenWidth": 427,
+      "language": "ru_ru",
+      "guiScale": 3,
+      "hitAreas": "PASS",
+      "scale": 0.938914,
+      "sha256": "e91d5513015a1f9b60e56d04ad0bc90afd4e75517e564f547616dc7f9816dfe1"
+    },
+    {
+      "volume": "overworld",
+      "screenshot": "review-overworld-en_us-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "other"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "en_us",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "471980538de489acbef3476303fab51b37604792d5ad7e2434565db7ecf7f6f1"
+    },
+    {
+      "volume": "ocean",
+      "screenshot": "review-ocean-en_us-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "en_us",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "9bc62727af25d763303e3c4dfa3188d2c6589a5aedbcae463cd62cffa862060f"
+    },
+    {
+      "volume": "nether",
+      "screenshot": "review-nether-en_us-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "frying"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "en_us",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "05a3ccdbfeb1dd65d9820e2fb9c975caad972e2b394ae85ff598f03b7bf55abb"
+    },
+    {
+      "volume": "end",
+      "screenshot": "review-end-en_us-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "crafting",
+        "pot",
+        "board",
+        "frying",
+        "other"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "en_us",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "8f10dda7c83d8ff22404fe5c8c9bac66eb34c38b779de68844d775ebc6bdabf3"
+    },
+    {
+      "volume": "winemaking",
+      "screenshot": "review-winemaking-en_us-scale2.png",
+      "tabs": [
+        "contents",
+        "all",
+        "wine",
+        "beer",
+        "cider",
+        "mead",
+        "other_drinks",
+        "keg"
+      ],
+      "screenHeight": 400,
+      "screenWidth": 640,
+      "language": "en_us",
+      "guiScale": 2,
+      "hitAreas": "PASS",
+      "scale": 1.0,
+      "sha256": "41aa41ab09ee829448fbcfe587d1b1e237232a78a6e90ae2545f1e8d8aec4c1a"
+    }
+  ],
+  "status": "PASS",
+  "gameVersion": "0.2.13.1-alpha",
+  "newGameCode": false,
+  "assetAlphaAnalysis": [
+    {
+      "volume": "overworld",
+      "sha256": "75a906c859c7fd6d38e3e708c6860266cfe533090a033f0f780ac66101401b74",
+      "size": [
+        512,
+        256
+      ],
+      "transparentInRenderedRect": 288,
+      "translucentInRenderedRect": 0,
+      "transparentInInnerRect": 0,
+      "note": "alpha outside the book silhouette is part of the supplied PNG; not automatically a rendering bug"
+    },
+    {
+      "volume": "ocean",
+      "sha256": "c4cd27dd58380906342d1ff796362f32fa2a99f45bd36f2c9fe0fc057a4ea9dc",
+      "size": [
+        512,
+        256
+      ],
+      "transparentInRenderedRect": 288,
+      "translucentInRenderedRect": 0,
+      "transparentInInnerRect": 0,
+      "note": "alpha outside the book silhouette is part of the supplied PNG; not automatically a rendering bug"
+    },
+    {
+      "volume": "nether",
+      "sha256": "2281cbe5ebb2f73e8709fa288779a2ae2d53de3f1ae073a59077536a5d09d762",
+      "size": [
+        512,
+        256
+      ],
+      "transparentInRenderedRect": 288,
+      "translucentInRenderedRect": 0,
+      "transparentInInnerRect": 0,
+      "note": "alpha outside the book silhouette is part of the supplied PNG; not automatically a rendering bug"
+    },
+    {
+      "volume": "end",
+      "sha256": "8c84aefaddad61279f62e083741ee498b166fc50527a80ab7be24d2f0a95e14a",
+      "size": [
+        512,
+        256
+      ],
+      "transparentInRenderedRect": 288,
+      "translucentInRenderedRect": 0,
+      "transparentInInnerRect": 0,
+      "note": "alpha outside the book silhouette is part of the supplied PNG; not automatically a rendering bug"
+    },
+    {
+      "volume": "winemaking",
+      "sha256": "fc84b14e7abf03e590d4ea18bcc2f463697291f2b7b4a739b56e4393b18ff356",
+      "size": [
+        512,
+        256
+      ],
+      "transparentInRenderedRect": 288,
+      "translucentInRenderedRect": 0,
+      "transparentInInnerRect": 0,
+      "note": "alpha outside the book silhouette is part of the supplied PNG; not automatically a rendering bug"
+    }
+  ]
+}
