@@ -1,0 +1,5295 @@
+{
+  "schema": 1,
+  "status": "design_only_NOT_a_datapack",
+  "activationEnabled": false,
+  "gameVersion": "0.2.13.1-alpha",
+  "catalogSha256": "3afb5c751a9a338daa1ccd2a21a01fcaa4ca0861a780cebefbb35d6e81182a23",
+  "profileManifestSha256": "dc72b13e61a15198a41abcfb4c25fe1c818fda19220f851d5ce555bff3565b2e",
+  "vanillaEvidence": {
+    "sha256": "16c690f52a92ef272f3e3a5a841cbb24dadff19da5a895885b9520c5a108be38",
+    "scope": "targeted loot table paths only; no full registry export"
+  },
+  "pools": {
+    "overworld": [
+      {
+        "registryId": "brewinandchewin:beer",
+        "nameRu": "Пиво",
+        "nameEn": "Beer",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/beer_from_water",
+          "brewinandchewin:fermenting/beer_from_water",
+          "brewinandchewin:pouring/beer"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:bloody_mary",
+        "nameRu": "Кровавая Мэри",
+        "nameEn": "Bloody Mary",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/bloody_mary_from_vodka",
+          "brewinandchewin:fermenting/bloody_mary_from_vodka",
+          "brewinandchewin:pouring/bloody_mary"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:creamy_onion_soup",
+        "nameRu": "Сливочно-луковый суп",
+        "nameEn": "Creamy Onion Soup",
+        "supportedRecipeIds": [
+          "brewinandchewin:cooking/creamy_onion_soup",
+          "farmerscroptopia:brewinandchewin/creamy_onion_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "brewinandchewin:egg_grog",
+        "nameRu": "Яичный грог",
+        "nameEn": "Egg Grog",
+        "supportedRecipeIds": [
+          "brewinandchewin:pouring/egg_grog",
+          "delightful:integration/brewinandchewin/fermenting/egg_grog_from_milk_and_ginger",
+          "delightful:integration/brewinandchewin/fermenting/egg_grog_from_milk_and_ginger"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:horror_lasagna",
+        "nameRu": "Ужасная лазанья",
+        "nameEn": "Horror Lasagna",
+        "supportedRecipeIds": [
+          "brewinandchewin:cooking/horror_lasagna",
+          "farmerscroptopia:brewinandchewin/horror_lasagna"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "brewinandchewin:mead",
+        "nameRu": "Медовуха",
+        "nameEn": "Mead",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/mead_from_honey",
+          "brewinandchewin:fermenting/mead_from_honey",
+          "brewinandchewin:pouring/mead"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:pale_jane",
+        "nameRu": "Бледная Джейн",
+        "nameEn": "Pale Jane",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/pale_jane_from_rice_wine",
+          "brewinandchewin:fermenting/pale_jane_from_rice_wine",
+          "brewinandchewin:pouring/pale_jane"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:rice_wine",
+        "nameRu": "Рисовое вино",
+        "nameEn": "Rice Wine",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/rice_wine_from_water",
+          "brewinandchewin:fermenting/rice_wine_from_water",
+          "brewinandchewin:pouring/rice_wine"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:saccharine_rum",
+        "nameRu": "Сахариновый ром",
+        "nameEn": "Saccharine Rum",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/saccharine_rum_from_mead",
+          "brewinandchewin:fermenting/saccharine_rum_from_mead",
+          "brewinandchewin:pouring/saccharine_rum"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:strongroot_ale",
+        "nameRu": "Крепкий корневой эль",
+        "nameEn": "Strongroot Ale",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/strongroot_ale_from_beer",
+          "brewinandchewin:fermenting/strongroot_ale_from_beer",
+          "brewinandchewin:pouring/strongroot_ale"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:vegetable_omelet",
+        "nameRu": "Овощной омлет",
+        "nameEn": "Vegetable Omelet",
+        "supportedRecipeIds": [
+          "brewinandchewin:cooking/vegetable_omelet",
+          "farmerscroptopia:brewinandchewin/vegetable_omelet"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "brewinandchewin:vodka",
+        "nameRu": "Водка",
+        "nameEn": "Vodka",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/vodka_from_water",
+          "brewinandchewin:fermenting/vodka_from_water",
+          "brewinandchewin:pouring/vodka"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "crabbersdelight:clam_chowder",
+        "nameRu": "Суп из моллюсков",
+        "nameEn": "Clam Chowder",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/clam_chowder",
+          "farmersdelight:cooking/clam_chowder"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "crabbersdelight:coconut_pudding",
+        "nameRu": "Кокосовый пудинг",
+        "nameEn": "Coconut Pudding",
+        "supportedRecipeIds": [
+          "farmersdelight:cooking/coconut_pudding"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "crabbersdelight:jar_of_pickles",
+        "nameRu": "Банка с огурцами",
+        "nameEn": "Jar of Pickles",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/jar_of_pickles",
+          "farmersdelight:cooking/jar_of_pickles"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:ajvar",
+        "nameRu": "Айвар",
+        "nameEn": "Ajvar",
+        "supportedRecipeIds": [
+          "croptopia:shaped_ajvar"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:ajvar_toast",
+        "nameRu": "Тост с айваром",
+        "nameEn": "Ajvar Toast",
+        "supportedRecipeIds": [
+          "croptopia:shaped_ajvar_toast"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:almond_brittle",
+        "nameRu": "Миндальный грильяж",
+        "nameEn": "Almond Brittle",
+        "supportedRecipeIds": [
+          "croptopia:almond_brittle"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:apple_juice",
+        "nameRu": "Яблочный сок",
+        "nameEn": "Apple Juice",
+        "supportedRecipeIds": [
+          "croptopia:apple_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:apple_pie",
+        "nameRu": "Яблочный пирог",
+        "nameEn": "Apple Pie",
+        "supportedRecipeIds": [
+          "croptopia:apple_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:apricot_jam",
+        "nameRu": "Абрикосовое варенье",
+        "nameEn": "Apricot Jam",
+        "supportedRecipeIds": [
+          "croptopia:apricot_jam",
+          "farmerscroptopia:croptopia_cooking/apricot_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:artichoke_dip",
+        "nameRu": "Артишоковый соус",
+        "nameEn": "Artichoke Dip",
+        "supportedRecipeIds": [
+          "croptopia:artichoke_dip"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:avocado_toast",
+        "nameRu": "Тост с авокадо",
+        "nameEn": "Avocado Toast",
+        "supportedRecipeIds": [
+          "croptopia:shaped_avocado_toast"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:baked_crepes",
+        "nameRu": "Свежеиспечённые блины",
+        "nameEn": "Baked Crêpes",
+        "supportedRecipeIds": [
+          "croptopia:baked_crepes"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:banana_cream_pie",
+        "nameRu": "Торт с банановым кремом",
+        "nameEn": "Banana Cream Pie",
+        "supportedRecipeIds": [
+          "croptopia:banana_cream_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:banana_nut_bread",
+        "nameRu": "Банановый ореховый хлеб",
+        "nameEn": "Banana Nut Bread",
+        "supportedRecipeIds": [
+          "croptopia:banana_nut_bread"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:banana_smoothie",
+        "nameRu": "Банановый коктейль",
+        "nameEn": "Banana Smoothie",
+        "supportedRecipeIds": [
+          "croptopia:banana_smoothie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:beef_jerky",
+        "nameRu": "Вяленая говядина",
+        "nameEn": "Beef Jerky",
+        "supportedRecipeIds": [
+          "croptopia:beef_jerky"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:beef_stew",
+        "nameRu": "Тушёная говядина",
+        "nameEn": "Beef Stew",
+        "supportedRecipeIds": [
+          "croptopia:shaped_beef_stew"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:beef_stir_fry",
+        "nameRu": "Говядина стир-фрай",
+        "nameEn": "Beef Stir Fry",
+        "supportedRecipeIds": [
+          "croptopia:shaped_beef_stir_fry"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:beef_wellington",
+        "nameRu": "Говядина Веллингтон",
+        "nameEn": "Beef Wellington",
+        "supportedRecipeIds": [
+          "croptopia:shaped_beef_wellington"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:beer",
+        "nameRu": "Пиво",
+        "nameEn": "Beer",
+        "supportedRecipeIds": [
+          "croptopia:beer"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "croptopia:beetroot_salad",
+        "nameRu": "Свёкольный салат",
+        "nameEn": "Beetroot Salad",
+        "supportedRecipeIds": [
+          "croptopia:beetroot_salad",
+          "farmerscroptopia:croptopia_cooking/beetroot_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:blackberry_jam",
+        "nameRu": "Ежевичный варенье",
+        "nameEn": "Blackberry Jam",
+        "supportedRecipeIds": [
+          "croptopia:blackberry_jam",
+          "farmerscroptopia:croptopia_cooking/blackberry_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:blt",
+        "nameRu": "Сэндвич с беконом, салатом и томатом",
+        "nameEn": "Bacon Lettuce Tomato Sandwich",
+        "supportedRecipeIds": [
+          "croptopia:blt"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:blueberry_jam",
+        "nameRu": "Черничный варенье",
+        "nameEn": "Blueberry Jam",
+        "supportedRecipeIds": [
+          "croptopia:blueberry_jam",
+          "farmerscroptopia:croptopia_cooking/blueberry_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:borscht",
+        "nameRu": "Борщ",
+        "nameEn": "Borscht",
+        "supportedRecipeIds": [
+          "croptopia:borscht",
+          "farmerscroptopia:croptopia_cooking/borscht"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:brownies",
+        "nameRu": "Шоколадные брауни",
+        "nameEn": "Brownies",
+        "supportedRecipeIds": [
+          "croptopia:brownies"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:burrito",
+        "nameRu": "Буррито",
+        "nameEn": "Burrito",
+        "supportedRecipeIds": [
+          "croptopia:burrito"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:buttered_green_beans",
+        "nameRu": "Зелёная фасоль с маслом",
+        "nameEn": "Buttered Green Beans",
+        "supportedRecipeIds": [
+          "croptopia:shaped_buttered_green_beans"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:buttered_toast",
+        "nameRu": "Тост с маслом",
+        "nameEn": "Buttered Toast",
+        "supportedRecipeIds": [
+          "croptopia:buttered_toast"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cabbage_roll",
+        "nameRu": "Капустный ролл",
+        "nameEn": "Cabbage Roll",
+        "supportedRecipeIds": [
+          "croptopia:cabbage_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:caesar_salad",
+        "nameRu": "Салат цезарь",
+        "nameEn": "Caesar Salad",
+        "supportedRecipeIds": [
+          "croptopia:caesar_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:candied_kumquats",
+        "nameRu": "Карамельный кумкват",
+        "nameEn": "Candied Kumquats",
+        "supportedRecipeIds": [
+          "croptopia:candied_kumquats"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:candied_nuts",
+        "nameRu": "Засахаренные орехи",
+        "nameEn": "Candied Nuts",
+        "supportedRecipeIds": [
+          "croptopia:candied_nuts"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:candy_corn",
+        "nameRu": "Ириски «Кэнди корн»",
+        "nameEn": "Candy Corn",
+        "supportedRecipeIds": [
+          "croptopia:candy_corn"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:carnitas",
+        "nameRu": "Карнитас",
+        "nameEn": "Carnitas",
+        "supportedRecipeIds": [
+          "croptopia:carnitas"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cashew_chicken",
+        "nameRu": "Курица с кешью",
+        "nameEn": "Cashew Chicken",
+        "supportedRecipeIds": [
+          "croptopia:cashew_chicken"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cheese_pizza",
+        "nameRu": "Сырная пицца",
+        "nameEn": "Cheese Pizza",
+        "supportedRecipeIds": [
+          "croptopia:cheese_pizza"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cheeseburger",
+        "nameRu": "Чизбургер",
+        "nameEn": "Cheeseburger",
+        "supportedRecipeIds": [
+          "croptopia:cheeseburger"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cheesy_asparagus",
+        "nameRu": "Сырная спаржа",
+        "nameEn": "Cheesy Asparagus",
+        "supportedRecipeIds": [
+          "croptopia:shaped_cheesy_asparagus"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cherry_jam",
+        "nameRu": "Вишнёвое варенье",
+        "nameEn": "Cherry Jam",
+        "supportedRecipeIds": [
+          "croptopia:cherry_jam",
+          "farmerscroptopia:croptopia_cooking/cherry_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cherry_pie",
+        "nameRu": "Вишнёвый пирог",
+        "nameEn": "Cherry Pie",
+        "supportedRecipeIds": [
+          "croptopia:cherry_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chicken_and_dumplings",
+        "nameRu": "Курица с клёцками",
+        "nameEn": "Chicken and Dumplings",
+        "supportedRecipeIds": [
+          "croptopia:chicken_and_dumplings",
+          "farmerscroptopia:croptopia_cooking/chicken_and_dumplings"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chicken_and_noodles",
+        "nameRu": "Курица с лапшой",
+        "nameEn": "Chicken and Noodles",
+        "supportedRecipeIds": [
+          "croptopia:chicken_and_noodles",
+          "farmerscroptopia:croptopia_cooking/chicken_and_noodles"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chicken_and_rice",
+        "nameRu": "Курица с рисом",
+        "nameEn": "Chicken and Rice",
+        "supportedRecipeIds": [
+          "croptopia:chicken_and_rice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chili_relleno",
+        "nameRu": "Фаршированный перец чили",
+        "nameEn": "Chili Relleno",
+        "supportedRecipeIds": [
+          "croptopia:chili_relleno",
+          "farmerscroptopia:croptopia_cooking/chili_relleno"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chimichanga",
+        "nameRu": "Чимичанга",
+        "nameEn": "Chimichanga",
+        "supportedRecipeIds": [
+          "croptopia:chimichanga",
+          "farmerscroptopia:croptopia_cooking/chimichanga"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chocolate",
+        "nameRu": "Шоколад",
+        "nameEn": "Chocolate",
+        "supportedRecipeIds": [
+          "croptopia:chocolate",
+          "farmerscroptopia:croptopia_cooking/chocolate"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chocolate_ice_cream",
+        "nameRu": "Шоколадное мороженное",
+        "nameEn": "Chocolate Ice Cream",
+        "supportedRecipeIds": [
+          "croptopia:shaped_chocolate_ice_cream",
+          "farmerscroptopia:croptopia_cooking/shaped_chocolate_ice_cream"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:chocolate_milkshake",
+        "nameRu": "Шоколадный молочный коктейль",
+        "nameEn": "Chocolate Milkshake",
+        "supportedRecipeIds": [
+          "croptopia:chocolate_milkshake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:churros",
+        "nameRu": "Чуррос",
+        "nameEn": "Churros",
+        "supportedRecipeIds": [
+          "croptopia:churros"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cinnamon_roll",
+        "nameRu": "Булочка с корицей",
+        "nameEn": "Cinnamon Roll",
+        "supportedRecipeIds": [
+          "croptopia:cinnamon_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:coffee",
+        "nameRu": "Кофе",
+        "nameEn": "Coffee",
+        "supportedRecipeIds": [
+          "croptopia:coffee"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cornish_pasty",
+        "nameRu": "Корнуоллский пирожок",
+        "nameEn": "Cornish Pasty",
+        "supportedRecipeIds": [
+          "croptopia:shaped_cornish_pasty"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cranberry_juice",
+        "nameRu": "Клюквенный сок",
+        "nameEn": "Cranberry Juice",
+        "supportedRecipeIds": [
+          "croptopia:cranberry_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:crema",
+        "nameRu": "Сливки",
+        "nameEn": "Crema",
+        "supportedRecipeIds": [
+          "croptopia:crema"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:croque_madame",
+        "nameRu": "Крок-мадам",
+        "nameEn": "Croque Madame",
+        "supportedRecipeIds": [
+          "croptopia:croque_madame"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:croque_monsieur",
+        "nameRu": "Крок-месье",
+        "nameEn": "Croque Monsieur",
+        "supportedRecipeIds": [
+          "croptopia:croque_monsieur"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:cucumber_salad",
+        "nameRu": "Огуречный салат",
+        "nameEn": "Cucumber Salad",
+        "supportedRecipeIds": [
+          "croptopia:cucumber_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:dauphine_potatoes",
+        "nameRu": "Картофель по-дофински",
+        "nameEn": "Dauphine Potatoes",
+        "supportedRecipeIds": [
+          "croptopia:dauphine_potatoes"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:doughnut",
+        "nameRu": "Пончик",
+        "nameEn": "Doughnut",
+        "supportedRecipeIds": [
+          "croptopia:doughnut"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:egg_roll",
+        "nameRu": "Яичный рулет",
+        "nameEn": "Egg Roll",
+        "supportedRecipeIds": [
+          "croptopia:egg_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:eggplant_parmesan",
+        "nameRu": "Баклажанный пармезан",
+        "nameEn": "Eggplant Parmesan",
+        "supportedRecipeIds": [
+          "croptopia:shaped_eggplant_parmesan"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:elderberry_jam",
+        "nameRu": "Варенье из ягоды бузины",
+        "nameEn": "Elderberry Jam",
+        "supportedRecipeIds": [
+          "croptopia:elderberry_jam",
+          "farmerscroptopia:croptopia_cooking/elderberry_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:enchilada",
+        "nameRu": "Энчилада",
+        "nameEn": "Enchilada",
+        "supportedRecipeIds": [
+          "croptopia:enchilada"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:eton_mess",
+        "nameRu": "Итонская путаница",
+        "nameEn": "Eton Mess",
+        "supportedRecipeIds": [
+          "croptopia:shaped_eton_mess"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:fajitas",
+        "nameRu": "Фахита",
+        "nameEn": "Fajitas",
+        "supportedRecipeIds": [
+          "croptopia:fajitas"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:figgy_pudding",
+        "nameRu": "Инжирный пудинг",
+        "nameEn": "Figgy Pudding",
+        "supportedRecipeIds": [
+          "croptopia:shaped_figgy_pudding"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:fish_and_chips",
+        "nameRu": "Рыба с картошкой фри",
+        "nameEn": "Fish and Chips",
+        "supportedRecipeIds": [
+          "croptopia:shaped_fish_and_chips"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:french_fries",
+        "nameRu": "Картофель фри",
+        "nameEn": "French Fries",
+        "supportedRecipeIds": [
+          "croptopia:french_fries",
+          "farmerscroptopia:croptopia_cooking/french_fries"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:fried_chicken",
+        "nameRu": "Жареная курица",
+        "nameEn": "Fried Chicken",
+        "supportedRecipeIds": [
+          "croptopia:fried_chicken"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:fruit_cake",
+        "nameRu": "Фруктовый торт",
+        "nameEn": "Fruit Cake",
+        "supportedRecipeIds": [
+          "croptopia:shaped_fruit_cake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:fruit_salad",
+        "nameRu": "Фруктовый салат",
+        "nameEn": "Fruit Salad",
+        "supportedRecipeIds": [
+          "croptopia:fruit_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:fruit_smoothie",
+        "nameRu": "Фруктовый коктейль",
+        "nameEn": "Fruit Smoothie",
+        "supportedRecipeIds": [
+          "croptopia:fruit_smoothie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:goulash",
+        "nameRu": "Гуляш",
+        "nameEn": "Goulash",
+        "supportedRecipeIds": [
+          "croptopia:goulash"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:grape_jam",
+        "nameRu": "Виноградное варенье",
+        "nameEn": "Grape Jam",
+        "supportedRecipeIds": [
+          "croptopia:grape_jam",
+          "farmerscroptopia:croptopia_cooking/grape_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:grape_juice",
+        "nameRu": "Виноградный сок",
+        "nameEn": "Grape Juice",
+        "supportedRecipeIds": [
+          "croptopia:grape_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:grilled_cheese",
+        "nameRu": "Сэндвич с сыром-гриль",
+        "nameEn": "Grilled Cheese",
+        "supportedRecipeIds": [
+          "croptopia:grilled_cheese"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:grilled_eggplant",
+        "nameRu": "Запечённый баклажан",
+        "nameEn": "Grilled Eggplant",
+        "supportedRecipeIds": [
+          "croptopia:shaped_grilled_eggplant"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:ham_sandwich",
+        "nameRu": "Бутерброд с ветчиной",
+        "nameEn": "Ham Sandwich",
+        "supportedRecipeIds": [
+          "croptopia:ham_sandwich"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:hamburger",
+        "nameRu": "Гамбургер",
+        "nameEn": "Hamburger",
+        "supportedRecipeIds": [
+          "croptopia:hamburger"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:hashed_brown",
+        "nameRu": "Мелконарезанное кофе",
+        "nameEn": "Hashed Browns",
+        "supportedRecipeIds": [
+          "croptopia:hashed_brown"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:horchata",
+        "nameRu": "Орчата",
+        "nameEn": "Horchata",
+        "supportedRecipeIds": [
+          "croptopia:horchata"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:kale_chips",
+        "nameRu": "Чипсы из кудрявой капусты",
+        "nameEn": "Kale Chips",
+        "supportedRecipeIds": [
+          "croptopia:kale_chips"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:kale_smoothie",
+        "nameRu": "Коктейль из кудрявой капусты",
+        "nameEn": "Kale Smoothie",
+        "supportedRecipeIds": [
+          "croptopia:kale_smoothie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:kiwi_sorbet",
+        "nameRu": "Сорбет из киви",
+        "nameEn": "Kiwi Sorbet",
+        "supportedRecipeIds": [
+          "croptopia:shaped_kiwi_sorbet"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:leafy_salad",
+        "nameRu": "Листовой салат",
+        "nameEn": "Leafy Salad",
+        "supportedRecipeIds": [
+          "croptopia:leafy_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:leek_soup",
+        "nameRu": "Суп из лука-порея",
+        "nameEn": "Leek Soup",
+        "supportedRecipeIds": [
+          "croptopia:leek_soup"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:lemon_chicken",
+        "nameRu": "Курица с лимоном",
+        "nameEn": "Lemon Chicken",
+        "supportedRecipeIds": [
+          "croptopia:lemon_chicken",
+          "farmerscroptopia:croptopia_cooking/lemon_chicken"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:lemon_coconut_bar",
+        "nameRu": "Кокосово-лимонный батончик",
+        "nameEn": "Lemon Coconut Bar",
+        "supportedRecipeIds": [
+          "croptopia:shaped_lemon_coconut_bar"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:lemonade",
+        "nameRu": "Лимонад",
+        "nameEn": "Lemonade",
+        "supportedRecipeIds": [
+          "croptopia:lemonade"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:limeade",
+        "nameRu": "Лаймнад",
+        "nameEn": "Limeade",
+        "supportedRecipeIds": [
+          "croptopia:limeade"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:macaron",
+        "nameRu": "Макарон",
+        "nameEn": "Macaron",
+        "supportedRecipeIds": [
+          "croptopia:macaron"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:mango_ice_cream",
+        "nameRu": "Манговое мороженное",
+        "nameEn": "Mango Ice Cream",
+        "supportedRecipeIds": [
+          "croptopia:mango_ice_cream",
+          "farmerscroptopia:croptopia_cooking/mango_ice_cream"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:mashed_potatoes",
+        "nameRu": "Картофельное пюре",
+        "nameEn": "Mashed Potatoes",
+        "supportedRecipeIds": [
+          "croptopia:mashed_potatoes"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:mead",
+        "nameRu": "Медовуха",
+        "nameEn": "Mead",
+        "supportedRecipeIds": [
+          "croptopia:mead"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "croptopia:melon_juice",
+        "nameRu": "Арбузный сок",
+        "nameEn": "Melon Juice",
+        "supportedRecipeIds": [
+          "croptopia:melon_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:meringue",
+        "nameRu": "Безе",
+        "nameEn": "Meringue",
+        "supportedRecipeIds": [
+          "croptopia:meringue"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:nether_star_cake",
+        "nameRu": null,
+        "nameEn": "Nether Star Cake",
+        "supportedRecipeIds": [
+          "croptopia:nether_star_cake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:nougat",
+        "nameRu": "Нуга",
+        "nameEn": "Nougat",
+        "supportedRecipeIds": [
+          "croptopia:nougat"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:nutty_cookie",
+        "nameRu": "Ореховое печенье",
+        "nameEn": "Nutty Cookie",
+        "supportedRecipeIds": [
+          "croptopia:nutty_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:oatmeal",
+        "nameRu": "Овсяная каша",
+        "nameEn": "Oatmeal",
+        "supportedRecipeIds": [
+          "croptopia:oatmeal"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:onion_rings",
+        "nameRu": "Луковые кольца",
+        "nameEn": "Onion Rings",
+        "supportedRecipeIds": [
+          "croptopia:onion_rings",
+          "farmerscroptopia:croptopia_cooking/onion_rings"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:orange_juice",
+        "nameRu": "Апельсиновый сок",
+        "nameEn": "Orange Juice",
+        "supportedRecipeIds": [
+          "croptopia:orange_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:peach_jam",
+        "nameRu": "Персиковое варенье",
+        "nameEn": "Peach Jam",
+        "supportedRecipeIds": [
+          "croptopia:peach_jam",
+          "farmerscroptopia:croptopia_cooking/peach_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:peanut_butter_and_jam",
+        "nameRu": "Сэндвич с арахисовым маслом и вареньем",
+        "nameEn": "Peanut Butter and Jam",
+        "supportedRecipeIds": [
+          "croptopia:peanut_butter_and_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:peanut_butter_with_celery",
+        "nameRu": "Арахисовое масло с сельдереем",
+        "nameEn": "Peanut Butter With Celery",
+        "supportedRecipeIds": [
+          "croptopia:shaped_peanut_butter_with_celery"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pecan_ice_cream",
+        "nameRu": "Мороженное с орехами-пекан",
+        "nameEn": "Pecan Ice Cream",
+        "supportedRecipeIds": [
+          "croptopia:pecan_ice_cream",
+          "farmerscroptopia:croptopia_cooking/pecan_ice_cream"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pecan_pie",
+        "nameRu": "Пирог с орехами пекан",
+        "nameEn": "Pecan Pie",
+        "supportedRecipeIds": [
+          "croptopia:pecan_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pepperoni",
+        "nameRu": "Пепперони",
+        "nameEn": "Pepperoni",
+        "supportedRecipeIds": [
+          "croptopia:pepperoni"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pineapple_juice",
+        "nameRu": "Ананасовый сок",
+        "nameEn": "Pineapple Juice",
+        "supportedRecipeIds": [
+          "croptopia:pineapple_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pineapple_pepperoni_pizza",
+        "nameRu": "Пепперони с ананасом",
+        "nameEn": "Pineapple Pepperoni Pizza",
+        "supportedRecipeIds": [
+          "croptopia:pineapple_pepperoni_pizza"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pizza",
+        "nameRu": "Пицца",
+        "nameEn": "Pizza",
+        "supportedRecipeIds": [
+          "croptopia:pizza"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pork_and_beans",
+        "nameRu": "Свинина с фасолью",
+        "nameEn": "Pork and Beans",
+        "supportedRecipeIds": [
+          "croptopia:pork_and_beans"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pork_jerky",
+        "nameRu": "Вяленая свинина",
+        "nameEn": "Pork Jerky",
+        "supportedRecipeIds": [
+          "croptopia:pork_jerky"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:potato_chips",
+        "nameRu": "Картофельные чипсы",
+        "nameEn": "Potato Chips",
+        "supportedRecipeIds": [
+          "croptopia:potato_chips"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:potato_soup",
+        "nameRu": "Картофельный суп",
+        "nameEn": "Potato Soup",
+        "supportedRecipeIds": [
+          "croptopia:shaped_potato_soup"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:protein_bar",
+        "nameRu": "Протеиновый батончик",
+        "nameEn": "Protein Bar",
+        "supportedRecipeIds": [
+          "croptopia:protein_bar"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pumpkin_bars",
+        "nameRu": "Тыквенный батончик",
+        "nameEn": "Pumpkin Bar",
+        "supportedRecipeIds": [
+          "croptopia:pumpkin_bars"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pumpkin_soup",
+        "nameRu": "Тыквенный суп",
+        "nameEn": "Pumpkin Soup",
+        "supportedRecipeIds": [
+          "croptopia:pumpkin_soup",
+          "farmerscroptopia:croptopia_cooking/pumpkin_soup"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:pumpkin_spice_latte",
+        "nameRu": "Тыквенный кофе латте с пряностями",
+        "nameEn": "Pumpkin Spice Latte",
+        "supportedRecipeIds": [
+          "croptopia:pumpkin_spice_latte"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:quesadilla",
+        "nameRu": "Кесадилья",
+        "nameEn": "Quesadilla",
+        "supportedRecipeIds": [
+          "croptopia:quesadilla"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:quiche",
+        "nameRu": "Лоранский пирог",
+        "nameEn": "Quiche",
+        "supportedRecipeIds": [
+          "croptopia:quiche"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:raisin_oatmeal_cookie",
+        "nameRu": "Овсяное печенье с изюмом",
+        "nameEn": "Raisin Oatmeal Cookie",
+        "supportedRecipeIds": [
+          "croptopia:raisin_oatmeal_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:raspberry_jam",
+        "nameRu": "Малиновое варенье",
+        "nameEn": "Raspberry Jam",
+        "supportedRecipeIds": [
+          "croptopia:raspberry_jam",
+          "farmerscroptopia:croptopia_cooking/raspberry_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:ratatouille",
+        "nameRu": "Рататуй",
+        "nameEn": "Ratatouille",
+        "supportedRecipeIds": [
+          "croptopia:shaped_ratatouille"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:refried_beans",
+        "nameRu": "Фасолевая икра",
+        "nameEn": "Refried Beans",
+        "supportedRecipeIds": [
+          "croptopia:refried_beans"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:rhubarb_crisp",
+        "nameRu": "Чипсы из ревеня",
+        "nameEn": "Rhubarb Crisp",
+        "supportedRecipeIds": [
+          "croptopia:shaped_rhubarb_crisp"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:rhubarb_pie",
+        "nameRu": "Ревеневый пирог",
+        "nameEn": "Rhubarb Pie",
+        "supportedRecipeIds": [
+          "croptopia:rhubarb_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:roasted_asparagus",
+        "nameRu": "Жареная спаржа",
+        "nameEn": "Roasted Asparagus",
+        "supportedRecipeIds": [
+          "croptopia:shaped_roasted_asparagus"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:roasted_radishes",
+        "nameRu": "Жареная редиска",
+        "nameEn": "Roasted Radishes",
+        "supportedRecipeIds": [
+          "croptopia:shaped_roasted_radishes"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:roasted_squash",
+        "nameRu": "Жареная тыква",
+        "nameEn": "Roasted Squash",
+        "supportedRecipeIds": [
+          "croptopia:shaped_roasted_squash"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:roasted_turnips",
+        "nameRu": "Жареная репа",
+        "nameEn": "Roasted Turnips",
+        "supportedRecipeIds": [
+          "croptopia:shaped_roasted_turnips"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:rum",
+        "nameRu": "Ром",
+        "nameEn": "Rum",
+        "supportedRecipeIds": [
+          "croptopia:rum"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "croptopia:rum_raisin_ice_cream",
+        "nameRu": "Мороженое с ромом и изюмом",
+        "nameEn": "Rum Raisin Ice Cream",
+        "supportedRecipeIds": [
+          "croptopia:rum_raisin_ice_cream",
+          "farmerscroptopia:croptopia_cooking/rum_raisin_ice_cream"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:saguaro_juice",
+        "nameRu": "Сок из цереуса",
+        "nameEn": "Saguaro Juice",
+        "supportedRecipeIds": [
+          "croptopia:saguaro_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:salsa",
+        "nameRu": "Сальса",
+        "nameEn": "Salsa",
+        "supportedRecipeIds": [
+          "croptopia:salsa"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:saucy_chips",
+        "nameRu": "Чипсы с соусом",
+        "nameEn": "Saucy Chips",
+        "supportedRecipeIds": [
+          "croptopia:saucy_chips"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:sausage",
+        "nameRu": "Сосиска",
+        "nameEn": "Sausage",
+        "supportedRecipeIds": [
+          "croptopia:sausage"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:scones",
+        "nameRu": "Скон",
+        "nameEn": "Scones",
+        "supportedRecipeIds": [
+          "croptopia:shaped_scones"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:scrambled_eggs",
+        "nameRu": "Яичница-болтунья",
+        "nameEn": "Scrambled Eggs",
+        "supportedRecipeIds": [
+          "croptopia:scrambled_eggs"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:shepherds_pie",
+        "nameRu": "Пастуший пирог",
+        "nameEn": "Shepherd's Pie",
+        "supportedRecipeIds": [
+          "croptopia:shaped_shepherds_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:snicker_doodle",
+        "nameRu": "Печенье «Сникердудл»",
+        "nameEn": "Snicker Doodle",
+        "supportedRecipeIds": [
+          "croptopia:snicker_doodle"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:soy_milk",
+        "nameRu": "Соевое молоко",
+        "nameEn": "Soy Milk",
+        "supportedRecipeIds": [
+          "croptopia:soy_milk"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:spaghetti_squash",
+        "nameRu": "Тыква-спагетти",
+        "nameEn": "Spaghetti Squash",
+        "supportedRecipeIds": [
+          "croptopia:spaghetti_squash"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:steamed_broccoli",
+        "nameRu": "Пареная брокколи",
+        "nameEn": "Steamed Broccoli",
+        "supportedRecipeIds": [
+          "croptopia:shaped_steamed_broccoli"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:steamed_green_beans",
+        "nameRu": "Пареная зеленая фасоль",
+        "nameEn": "Steamed Green Beans",
+        "supportedRecipeIds": [
+          "croptopia:shaped_steamed_green_beans"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:steamed_rice",
+        "nameRu": "Пареный рис",
+        "nameEn": "Steamed Rice",
+        "supportedRecipeIds": [
+          "croptopia:steamed_rice",
+          "farmerscroptopia:croptopia_cooking/steamed_rice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:sticky_toffee_pudding",
+        "nameRu": "Финиковый пудинг с карамелью",
+        "nameEn": "Sticky Toffee Pudding",
+        "supportedRecipeIds": [
+          "croptopia:shaped_sticky_toffee_pudding"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:stir_fry",
+        "nameRu": "Стир-фрай",
+        "nameEn": "Stir Fry",
+        "supportedRecipeIds": [
+          "croptopia:shaped_stir_fry"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:strawberry_ice_cream",
+        "nameRu": "Клубничное мороженное",
+        "nameEn": "Strawberry Ice Cream",
+        "supportedRecipeIds": [
+          "croptopia:strawberry_ice_cream",
+          "farmerscroptopia:croptopia_cooking/strawberry_ice_cream"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:strawberry_jam",
+        "nameRu": "Клубничное варенье",
+        "nameEn": "Strawberry Jam",
+        "supportedRecipeIds": [
+          "croptopia:strawberry_jam",
+          "farmerscroptopia:croptopia_cooking/strawberry_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:strawberry_smoothie",
+        "nameRu": "Клубничный коктейль",
+        "nameEn": "Strawberry Smoothie",
+        "supportedRecipeIds": [
+          "croptopia:strawberry_smoothie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:stuffed_artichoke",
+        "nameRu": "Фаршированный артишок",
+        "nameEn": "Stuffed Artichoke",
+        "supportedRecipeIds": [
+          "croptopia:shaped_stuffed_artichoke"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:stuffed_poblanos",
+        "nameRu": "Фаршированный перец-паблано",
+        "nameEn": "Stuffed Poblanos",
+        "supportedRecipeIds": [
+          "croptopia:stuffed_poblanos",
+          "farmerscroptopia:croptopia_cooking/stuffed_poblanos"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:supreme_pizza",
+        "nameRu": "Пицца суприм",
+        "nameEn": "Supreme Pizza",
+        "supportedRecipeIds": [
+          "croptopia:supreme_pizza"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:sweet_crepes",
+        "nameRu": "Сладостные блины",
+        "nameEn": "Sweet Crêpes",
+        "supportedRecipeIds": [
+          "croptopia:sweet_crepes"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:sweet_potato_fries",
+        "nameRu": "Сладкий картофель фри",
+        "nameEn": "Sweet Potato Fries",
+        "supportedRecipeIds": [
+          "croptopia:sweet_potato_fries",
+          "farmerscroptopia:croptopia_cooking/sweet_potato_fries"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:taco",
+        "nameRu": "Тако",
+        "nameEn": "Taco",
+        "supportedRecipeIds": [
+          "croptopia:taco"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tamales",
+        "nameRu": "Тамал",
+        "nameEn": "Tamales",
+        "supportedRecipeIds": [
+          "croptopia:tamales",
+          "farmerscroptopia:croptopia_cooking/tamales"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tea",
+        "nameRu": "Чай",
+        "nameEn": "Tea",
+        "supportedRecipeIds": [
+          "croptopia:shaped_tea"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:toast_sandwich",
+        "nameRu": "Сэндвич с тостом",
+        "nameEn": "Toast Sandwich",
+        "supportedRecipeIds": [
+          "croptopia:shaped_toast_sandwich"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:toast_with_jam",
+        "nameRu": "Тост с вареньем",
+        "nameEn": "Toast With Jam",
+        "supportedRecipeIds": [
+          "croptopia:toast_with_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tofu_and_dumplings",
+        "nameRu": "Клёцки с тофу",
+        "nameEn": "Tofu and Dumplings",
+        "supportedRecipeIds": [
+          "croptopia:tofu_and_dumplings",
+          "farmerscroptopia:croptopia_cooking/tofu_and_dumplings"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tofuburger",
+        "nameRu": "Тофубургер",
+        "nameEn": "Tofuburger",
+        "supportedRecipeIds": [
+          "croptopia:tofuburger"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tomato_juice",
+        "nameRu": "Томатный сок",
+        "nameEn": "Tomato Juice",
+        "supportedRecipeIds": [
+          "croptopia:tomato_juice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tortilla",
+        "nameRu": "Тортилья",
+        "nameEn": "Tortilla",
+        "supportedRecipeIds": [
+          "croptopia:tortilla"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tostada",
+        "nameRu": "Тостада",
+        "nameEn": "Tostada",
+        "supportedRecipeIds": [
+          "croptopia:tostada"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:trail_mix",
+        "nameRu": "Смесь сухофруктов и орехов",
+        "nameEn": "Trail Mix",
+        "supportedRecipeIds": [
+          "croptopia:trail_mix"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:treacle_tart",
+        "nameRu": "Пирог с патокой",
+        "nameEn": "Treacle Tart",
+        "supportedRecipeIds": [
+          "croptopia:shaped_treacle_tart"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:tres_leche_cake",
+        "nameRu": "Торт «Три молока»",
+        "nameEn": "Tres Leche Cake",
+        "supportedRecipeIds": [
+          "croptopia:tres_leche_cake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:trifle",
+        "nameRu": "Трайфл",
+        "nameEn": "Trifle",
+        "supportedRecipeIds": [
+          "croptopia:shaped_trifle"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:vanilla_ice_cream",
+        "nameRu": "Ванильное мороженное",
+        "nameEn": "Vanilla Ice Cream",
+        "supportedRecipeIds": [
+          "croptopia:vanilla_ice_cream",
+          "farmerscroptopia:croptopia_cooking/vanilla_ice_cream"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:veggie_salad",
+        "nameRu": "Овощной салат",
+        "nameEn": "Veggie Salad",
+        "supportedRecipeIds": [
+          "croptopia:veggie_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:wine",
+        "nameRu": "Вино",
+        "nameEn": "Wine",
+        "supportedRecipeIds": [
+          "croptopia:wine"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "croptopia:yam_jam",
+        "nameRu": "Варенье из батата",
+        "nameEn": "Yam Jam",
+        "supportedRecipeIds": [
+          "croptopia:yam_jam",
+          "farmerscroptopia:croptopia_cooking/yam_jam"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "croptopia:yoghurt",
+        "nameRu": "Йогурт",
+        "nameEn": "Yoghurt",
+        "supportedRecipeIds": [
+          "croptopia:yoghurt"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:avocado_toast",
+        "nameRu": "Авокадо-тост",
+        "nameEn": "Avocado Toast",
+        "supportedRecipeIds": [
+          "culturaldelights:avocado_toast",
+          "veggiesdelight:compat/culturaldelight/avocado_toast"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:beef_burrito",
+        "nameRu": "Буррито с говядиной",
+        "nameEn": "Beef Burrito",
+        "supportedRecipeIds": [
+          "culturaldelights:beef_burrito",
+          "veggiesdelight:compat/culturaldelight/beef_burrito"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:chicken_taco",
+        "nameRu": "Куриное тако",
+        "nameEn": "Chicken Taco",
+        "supportedRecipeIds": [
+          "culturaldelights:chicken_taco",
+          "veggiesdelight:compat/culturaldelight/chicken_taco"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:creamed_corn",
+        "nameRu": "Кукуруза со сливками",
+        "nameEn": "Creamed Corn",
+        "supportedRecipeIds": [
+          "culturaldelights:cooking/creamed_corn",
+          "farmerscroptopia:culturaldelights/creamed_corn"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:eggplant_burger",
+        "nameRu": "Баклажановый бургер",
+        "nameEn": "Eggplant Burger",
+        "supportedRecipeIds": [
+          "culturaldelights:eggplant_burger",
+          "veggiesdelight:compat/culturaldelight/eggplant_burger"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:elote",
+        "nameRu": "Элот",
+        "nameEn": "Elote",
+        "supportedRecipeIds": [
+          "culturaldelights:cooking/elote",
+          "farmerscroptopia:culturaldelights/elote"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:empanada",
+        "nameRu": "Эмпанада",
+        "nameEn": "Empanada",
+        "supportedRecipeIds": [
+          "culturaldelights:cooking/empanada",
+          "farmerscroptopia:culturaldelights/empanada",
+          "ramadandelight:compat/culturaldelight/cooking/empanada",
+          "veggiesdelight:compat/culturaldelight/cooking/empanada"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:hearty_salad",
+        "nameRu": "Сытный салат",
+        "nameEn": "Hearty Salad",
+        "supportedRecipeIds": [
+          "culturaldelights:hearty_salad",
+          "veggiesdelight:compat/culturaldelight/hearty_salad"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:mutton_sandwich",
+        "nameRu": "Сэндвич с бараниной",
+        "nameEn": "Mutton Sandwich",
+        "supportedRecipeIds": [
+          "culturaldelights:mutton_sandwich",
+          "veggiesdelight:compat/culturaldelight/mutton_sandwich"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:poached_eggplants",
+        "nameRu": "Баклажаны-пашот",
+        "nameEn": "Poached Eggplants",
+        "supportedRecipeIds": [
+          "culturaldelights:cooking/poached_eggplants",
+          "farmerscroptopia:culturaldelights/poached_eggplants"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "culturaldelights:pork_wrap",
+        "nameRu": "Рулет с свининой",
+        "nameEn": "Pork Wrap",
+        "supportedRecipeIds": [
+          "culturaldelights:pork_wrap",
+          "ramadandelight:compat/culturaldelight/pork_wrap"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "delightful:cactus_chili",
+        "nameRu": "Кактусовый чили",
+        "nameEn": "Cactus Chili",
+        "supportedRecipeIds": [
+          "delightful:food/cooking/cactus_chili_from_corn",
+          "farmerscroptopia:delightful/cactus_chili"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "delightful:cactus_soup",
+        "nameRu": "Кактусовый суп",
+        "nameEn": "Cactus Soup",
+        "supportedRecipeIds": [
+          "delightful:food/cooking/cactus_soup",
+          "farmerscroptopia:delightful/cactus_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "delightful:sinigang",
+        "nameRu": "Синиганг",
+        "nameEn": "Sinigang",
+        "supportedRecipeIds": [
+          "delightful:food/cooking/sinigang",
+          "farmerscroptopia:delightful/sinigang"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:apple_cider",
+        "nameRu": "Яблочный сидр",
+        "nameEn": "Apple Cider",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/apple_cider",
+          "farmersdelight:cooking/apple_cider"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "farmersdelight:apple_pie_slice",
+        "nameRu": "Кусочек яблочного пирога",
+        "nameEn": "Slice of Apple Pie",
+        "supportedRecipeIds": [
+          "farmersdelight:cutting/apple_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:bacon_and_eggs",
+        "nameRu": "Яичница с беконом",
+        "nameEn": "Bacon and Eggs",
+        "supportedRecipeIds": [
+          "farmersdelight:bacon_and_eggs"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:bacon_sandwich",
+        "nameRu": "Сэндвич с беконом",
+        "nameEn": "Bacon Sandwich",
+        "supportedRecipeIds": [
+          "farmersdelight:bacon_sandwich"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:barbecue_stick",
+        "nameRu": "Барбекю на палочке",
+        "nameEn": "Barbecue on a Stick",
+        "supportedRecipeIds": [
+          "farmersdelight:barbecue_stick"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:beef_stew",
+        "nameRu": "Тушёная говядина",
+        "nameEn": "Beef Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/beef_stew",
+          "farmersdelight:cooking/beef_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:bone_broth",
+        "nameRu": "Костный бульон",
+        "nameEn": "Bone Broth",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/bone_broth",
+          "farmersdelight:cooking/bone_broth"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:cabbage_rolls",
+        "nameRu": "Голубцы",
+        "nameEn": "Cabbage Rolls",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/cabbage_rolls",
+          "farmersdelight:cooking/cabbage_rolls"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:chicken_sandwich",
+        "nameRu": "Сэндвич с курицей",
+        "nameEn": "Chicken Sandwich",
+        "supportedRecipeIds": [
+          "farmersdelight:chicken_sandwich"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:chicken_soup",
+        "nameRu": "Куриный суп",
+        "nameEn": "Chicken Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/chicken_soup",
+          "farmersdelight:cooking/chicken_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:chocolate_pie_slice",
+        "nameRu": "Кусочек шоколадного пирога",
+        "nameEn": "Slice of Chocolate Pie",
+        "supportedRecipeIds": [
+          "farmersdelight:cutting/chocolate_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:dumplings",
+        "nameRu": "Пельмени",
+        "nameEn": "Dumplings",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/dumplings",
+          "farmersdelight:cooking/dumplings",
+          "ramadandelight:compat/farmersdelight/cooking/dumplings"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:egg_sandwich",
+        "nameRu": "Сэндвич с яйцом",
+        "nameEn": "Egg Sandwich",
+        "supportedRecipeIds": [
+          "farmersdelight:egg_sandwich"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:fried_rice",
+        "nameRu": "Жареный рис",
+        "nameEn": "Fried Rice",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/fried_rice",
+          "farmersdelight:cooking/fried_rice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:fruit_salad",
+        "nameRu": "Фруктовый салат",
+        "nameEn": "Fruit Salad",
+        "supportedRecipeIds": [
+          "farmersdelight:fruit_salad"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:hamburger",
+        "nameRu": "Гамбургер",
+        "nameEn": "Hamburger",
+        "supportedRecipeIds": [
+          "farmersdelight:hamburger"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:melon_popsicle",
+        "nameRu": "Арбузное эскимо",
+        "nameEn": "Melon Popsicle",
+        "supportedRecipeIds": [
+          "delightful:food/melon_popsicle_from_mini_melon",
+          "farmersdelight:melon_popsicle"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:mixed_salad",
+        "nameRu": "Смешанный салат",
+        "nameEn": "Mixed Salad",
+        "supportedRecipeIds": [
+          "farmersdelight:mixed_salad",
+          "veggiesdelight:compat/farmersdelight/mixed_salad"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:mushroom_rice",
+        "nameRu": "Рис с грибами",
+        "nameEn": "Mushroom Rice",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/mushroom_rice",
+          "farmersdelight:cooking/mushroom_rice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:mutton_wrap",
+        "nameRu": "Рулет с бараниной",
+        "nameEn": "Mutton Wrap",
+        "supportedRecipeIds": [
+          "farmersdelight:mutton_wrap",
+          "ramadandelight:compat/farmersdelight/mutton_wrap"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:onion_soup",
+        "nameRu": "Луковый суп",
+        "nameEn": "Onion Soup",
+        "supportedRecipeIds": [
+          "farmersdelight:cooking/onion_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:pasta_with_meatballs",
+        "nameRu": "Паста с фрикадельками",
+        "nameEn": "Pasta with Meatballs",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/pasta_with_meatballs",
+          "farmersdelight:cooking/pasta_with_meatballs"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:pasta_with_mutton_chop",
+        "nameRu": "Паста с рубленой бараниной",
+        "nameEn": "Pasta with Mutton Chop",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/pasta_with_mutton_chop",
+          "farmersdelight:cooking/pasta_with_mutton_chop"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:pumpkin_soup",
+        "nameRu": "Тыквенный суп",
+        "nameEn": "Pumpkin Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/pumpkin_soup",
+          "farmersdelight:cooking/pumpkin_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:ratatouille",
+        "nameRu": "Рататуй",
+        "nameEn": "Ratatouille",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/ratatouille",
+          "farmersdelight:cooking/ratatouille"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:roasted_mutton_chops",
+        "nameRu": "Обжареная рубленая баранина",
+        "nameEn": "Roasted Mutton Chops",
+        "supportedRecipeIds": [
+          "farmersdelight:roasted_mutton_chops"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:steak_and_potatoes",
+        "nameRu": "Стейк с картофелем",
+        "nameEn": "Steak and Potatoes",
+        "supportedRecipeIds": [
+          "farmersdelight:steak_and_potatoes"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:stuffed_potato",
+        "nameRu": "Фаршированный картофель",
+        "nameEn": "Stuffed Potato",
+        "supportedRecipeIds": [
+          "farmersdelight:stuffed_potato",
+          "ramadandelight:compat/farmersdelight/stuffed_potato"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:sweet_berry_cheesecake_slice",
+        "nameRu": "Кусочек чизкейка со сладкими ягодами",
+        "nameEn": "Slice of Sweet Berry Cheesecake",
+        "supportedRecipeIds": [
+          "farmersdelight:cutting/sweet_berry_cheesecake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:vegetable_noodles",
+        "nameRu": "Овощная лапша",
+        "nameEn": "Vegetable Noodles",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/vegetable_noodles",
+          "farmersdelight:cooking/vegetable_noodles"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "farmersdelight:vegetable_soup",
+        "nameRu": "Овощной суп",
+        "nameEn": "Vegetable Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/vegetable_soup",
+          "farmersdelight:cooking/vegetable_soup",
+          "veggiesdelight:compat/farmersdelight/cooking/vegetable_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:apple_jelly",
+        "nameRu": null,
+        "nameEn": "Apple Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/apple_jelly",
+          "fruitsdelight:apple_jelly",
+          "fruitsdelight:cooking/apple_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:bayberry_cookie",
+        "nameRu": null,
+        "nameEn": "Bayberry Cookie",
+        "supportedRecipeIds": [
+          "fruitsdelight:bayberry_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:bayberry_jelly",
+        "nameRu": null,
+        "nameEn": "Bayberry Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/bayberry_jelly",
+          "fruitsdelight:bayberry_jelly",
+          "fruitsdelight:cooking/bayberry_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:bellini_cocktail",
+        "nameRu": null,
+        "nameEn": "Bellini Cocktail",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/bellini_cocktail",
+          "fruitsdelight:cooking/bellini_cocktail"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:blueberry_custard",
+        "nameRu": null,
+        "nameEn": "Blueberry Custard",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/blueberry_custard",
+          "fruitsdelight:cooking/blueberry_custard"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:blueberry_jelly",
+        "nameRu": null,
+        "nameEn": "Blueberry Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/blueberry_jelly",
+          "fruitsdelight:blueberry_jelly",
+          "fruitsdelight:cooking/blueberry_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:blueberry_muffin",
+        "nameRu": null,
+        "nameEn": "Blueberry Muffin",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/blueberry_muffin",
+          "fruitsdelight:cooking/blueberry_muffin"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:cranberry_cookie",
+        "nameRu": null,
+        "nameEn": "Cranberry Cookie",
+        "supportedRecipeIds": [
+          "fruitsdelight:cranberry_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:cranberry_jelly",
+        "nameRu": null,
+        "nameEn": "Cranberry Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/cranberry_jelly",
+          "fruitsdelight:cooking/cranberry_jelly",
+          "fruitsdelight:cranberry_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:cranberry_muffin",
+        "nameRu": null,
+        "nameEn": "Cranberry Muffin",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/cranberry_muffin",
+          "fruitsdelight:cooking/cranberry_muffin"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:durian_jelly",
+        "nameRu": null,
+        "nameEn": "Durian Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/durian_jelly",
+          "fruitsdelight:cooking/durian_jelly",
+          "fruitsdelight:durian_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:durian_pie",
+        "nameRu": null,
+        "nameEn": "Durian Pie",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/durian_pie",
+          "fruitsdelight:cooking/durian_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:fig_chicken_stew",
+        "nameRu": null,
+        "nameEn": "Fig Chicken Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/fig_chicken_stew",
+          "fruitsdelight:cooking/fig_chicken_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:fig_jelly",
+        "nameRu": null,
+        "nameEn": "Fig Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/fig_jelly",
+          "fruitsdelight:cooking/fig_jelly",
+          "fruitsdelight:fig_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:fig_tart",
+        "nameRu": null,
+        "nameEn": "Fig Tart",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/fig_tart",
+          "fruitsdelight:cooking/fig_tart"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:glowberry_jelly",
+        "nameRu": null,
+        "nameEn": "Glowberry Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/glowberry_jelly",
+          "fruitsdelight:cooking/glowberry_jelly",
+          "fruitsdelight:glowberry_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:hamimelon_jelly",
+        "nameRu": null,
+        "nameEn": "Hamimelon Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/hamimelon_jelly",
+          "fruitsdelight:cooking/hamimelon_jelly",
+          "fruitsdelight:hamimelon_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:hamimelon_shaved_ice",
+        "nameRu": null,
+        "nameEn": "Hamimelon Shaved Ice",
+        "supportedRecipeIds": [
+          "fruitsdelight:hamimelon_shaved_ice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:hawberry_jelly",
+        "nameRu": null,
+        "nameEn": "Hawberry Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/hawberry_jelly",
+          "fruitsdelight:cooking/hawberry_jelly",
+          "fruitsdelight:hawberry_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:hawberry_sheet",
+        "nameRu": null,
+        "nameEn": "Hawberry Sheet",
+        "supportedRecipeIds": [
+          "fruitsdelight:hawberry_sheet"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:hawberry_stick",
+        "nameRu": null,
+        "nameEn": "Hawberry Stick",
+        "supportedRecipeIds": [
+          "fruitsdelight:hawberry_stick"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:hawberry_tea",
+        "nameRu": null,
+        "nameEn": "Hawberry Tea",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/hawberry_tea",
+          "fruitsdelight:cooking/hawberry_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:kiwi_jelly",
+        "nameRu": null,
+        "nameEn": "Kiwi Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/kiwi_jelly",
+          "fruitsdelight:cooking/kiwi_jelly",
+          "fruitsdelight:kiwi_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lemon_cookie",
+        "nameRu": null,
+        "nameEn": "Lemon Cookie",
+        "supportedRecipeIds": [
+          "fruitsdelight:lemon_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lemon_jelly",
+        "nameRu": null,
+        "nameEn": "Lemon Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/lemon_jelly",
+          "fruitsdelight:cooking/lemon_jelly",
+          "fruitsdelight:lemon_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lemon_juice",
+        "nameRu": null,
+        "nameEn": "Lemon Juice",
+        "supportedRecipeIds": [
+          "fruitsdelight:lemon_juice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lemon_tart",
+        "nameRu": null,
+        "nameEn": "Lemon Tart",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/lemon_tart",
+          "fruitsdelight:cooking/lemon_tart"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lychee_cherry_tea",
+        "nameRu": null,
+        "nameEn": "Lychee Cherry Tea",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/lychee_cherry_tea",
+          "fruitsdelight:cooking/lychee_cherry_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lychee_chicken",
+        "nameRu": null,
+        "nameEn": "Lychee Chicken",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/lychee_chicken",
+          "fruitsdelight:cooking/lychee_chicken"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:lychee_jelly",
+        "nameRu": null,
+        "nameEn": "Lychee Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/lychee_jelly",
+          "fruitsdelight:cooking/lychee_jelly",
+          "fruitsdelight:lychee_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:mango_jelly",
+        "nameRu": null,
+        "nameEn": "Mango Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/mango_jelly",
+          "fruitsdelight:cooking/mango_jelly",
+          "fruitsdelight:mango_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:mango_milkshake",
+        "nameRu": null,
+        "nameEn": "Mango Milkshake",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/mango_milkshake",
+          "fruitsdelight:cooking/mango_milkshake"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:mango_tea",
+        "nameRu": null,
+        "nameEn": "Mango Tea",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/mango_tea",
+          "fruitsdelight:cooking/mango_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:mangosteen_cake",
+        "nameRu": null,
+        "nameEn": "Mangosteen Cake",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/mangosteen_cake",
+          "fruitsdelight:cooking/mangosteen_cake"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:mangosteen_jelly",
+        "nameRu": null,
+        "nameEn": "Mangosteen Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/mangosteen_jelly",
+          "fruitsdelight:cooking/mangosteen_jelly",
+          "fruitsdelight:mangosteen_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:mangosteen_tea",
+        "nameRu": null,
+        "nameEn": "Mangosteen Tea",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/mangosteen_tea",
+          "fruitsdelight:cooking/mangosteen_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:melon_jelly",
+        "nameRu": null,
+        "nameEn": "Melon Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/melon_jelly",
+          "fruitsdelight:cooking/melon_jelly",
+          "fruitsdelight:melon_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:orange_chicken",
+        "nameRu": null,
+        "nameEn": "Orange Chicken",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/orange_chicken",
+          "fruitsdelight:cooking/orange_chicken"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:orange_jelly",
+        "nameRu": null,
+        "nameEn": "Orange Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/orange_jelly",
+          "fruitsdelight:cooking/orange_jelly",
+          "fruitsdelight:orange_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:orange_juice",
+        "nameRu": null,
+        "nameEn": "Orange Juice",
+        "supportedRecipeIds": [
+          "fruitsdelight:orange_juice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:orange_marinated_pork",
+        "nameRu": null,
+        "nameEn": "Orange Marinated Pork",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/orange_marinated_pork",
+          "fruitsdelight:cooking/orange_marinated_pork"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:peach_jelly",
+        "nameRu": null,
+        "nameEn": "Peach Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/peach_jelly",
+          "fruitsdelight:cooking/peach_jelly",
+          "fruitsdelight:peach_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:peach_tea",
+        "nameRu": null,
+        "nameEn": "Peach Tea",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/peach_tea",
+          "fruitsdelight:cooking/peach_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:pear_jelly",
+        "nameRu": null,
+        "nameEn": "Pear Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/pear_jelly",
+          "fruitsdelight:cooking/pear_jelly",
+          "fruitsdelight:pear_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:pear_juice",
+        "nameRu": null,
+        "nameEn": "Pear Juice",
+        "supportedRecipeIds": [
+          "fruitsdelight:pear_juice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:pear_with_rock_sugar",
+        "nameRu": null,
+        "nameEn": "Pear with Rock Sugar",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/pear_with_rock_sugar",
+          "fruitsdelight:cooking/pear_with_rock_sugar"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:persimmon_cookie",
+        "nameRu": null,
+        "nameEn": "Persimmon Cookie",
+        "supportedRecipeIds": [
+          "fruitsdelight:persimmon_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:persimmon_jelly",
+        "nameRu": null,
+        "nameEn": "Persimmon Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/persimmon_jelly",
+          "fruitsdelight:cooking/persimmon_jelly",
+          "fruitsdelight:persimmon_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:pineapple_jelly",
+        "nameRu": null,
+        "nameEn": "Pineapple Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/pineapple_jelly",
+          "fruitsdelight:cooking/pineapple_jelly",
+          "fruitsdelight:pineapple_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:pineapple_marinated_pork",
+        "nameRu": null,
+        "nameEn": "Pineapple Marinated Pork",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/pineapple_marinated_pork",
+          "fruitsdelight:cooking/pineapple_marinated_pork"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:pineapple_pie",
+        "nameRu": null,
+        "nameEn": "Pineapple Pie",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/pineapple_pie",
+          "fruitsdelight:cooking/pineapple_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "fruitsdelight:sweetberry_jelly",
+        "nameRu": null,
+        "nameEn": "Sweetberry Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/sweetberry_jelly",
+          "fruitsdelight:cooking/sweetberry_jelly",
+          "fruitsdelight:sweetberry_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "minecraft:beetroot_soup",
+        "nameRu": null,
+        "nameEn": "Beetroot Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/beetroot_soup",
+          "farmersdelight:cooking/beetroot_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "minecraft:cookie",
+        "nameRu": null,
+        "nameEn": "Cookie",
+        "supportedRecipeIds": [
+          "delightful:food/cookie",
+          "minecraft:cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "minecraft:mushroom_stew",
+        "nameRu": null,
+        "nameEn": "Mushroom Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/mushroom_stew",
+          "farmersdelight:cooking/mushroom_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "minecraft:rabbit_stew",
+        "nameRu": null,
+        "nameEn": "Rabbit Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/rabbit_stew",
+          "farmersdelight:cooking/rabbit_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "miners_delight:bat_rolls",
+        "nameRu": null,
+        "nameEn": "Bat Rolls",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/bat_rolls",
+          "minersdelight:cooking/bat_rolls"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "miners_delight:bat_soup",
+        "nameRu": null,
+        "nameEn": "Bat Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/bat_soup",
+          "minersdelight:cooking/bat_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "miners_delight:cave_soup",
+        "nameRu": null,
+        "nameEn": "Cave Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/cave_soup",
+          "minersdelight:cooking/cave_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "miners_delight:insect_stew",
+        "nameRu": null,
+        "nameEn": "Insect Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/insect_stew",
+          "minersdelight:cooking/alt_insect_stew",
+          "minersdelight:cooking/insect_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "miners_delight:pasta_with_veggieballs",
+        "nameRu": null,
+        "nameEn": "Pasta With Veggieballs",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/pasta_with_veggieballs",
+          "miners_delight:cooking/pasta_with_veggieballs",
+          "minersdelight:cooking/pasta_with_veggieballs"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "miners_delight:takoyaki",
+        "nameRu": null,
+        "nameEn": "Takoyaki",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/takoyaki",
+          "miners_delight:cooking/takoyaki",
+          "minersdelight:cooking/takoyaki"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:carrot_soup",
+        "nameRu": "Морковный суп",
+        "nameEn": "Carrot Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/carrot_soup",
+          "moredelight:cooking/carrot_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:cooked_rice_with_beef",
+        "nameRu": "Вареный Рис с Говядиной",
+        "nameEn": "Cooked Rice with Beef",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/cooked_rice_with_beef",
+          "moredelight:cooking/cooked_rice_with_beef"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:cooked_rice_with_chicken_cuts",
+        "nameRu": "Вареный Рис с Курицей",
+        "nameEn": "Cooked Rice with Chicken Cuts",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/cooked_rice_with_chicken_cuts",
+          "moredelight:cooking/cooked_rice_with_chicken_cuts"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:cooked_rice_with_porkchop",
+        "nameRu": "Вареный Рис со Свиной Отбивной",
+        "nameEn": "Cooked Rice with Porkchop",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/cooked_rice_with_porkchop",
+          "moredelight:cooking/cooked_rice_with_porkchop"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:creamy_pasta_with_chicken_cuts",
+        "nameRu": "Сливочная Паста с Курицей",
+        "nameEn": "Creamy Pasta with Chicken Cuts",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/creamy_pasta_with_chicken_cuts",
+          "moredelight:cooking/creamy_pasta_with_chicken_cuts",
+          "veggiesdelight:compat/moredelight/cooking/creamy_pasta_with_chicken_cuts"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:creamy_pasta_with_ham",
+        "nameRu": "Сливочная Паста с Ветчиной",
+        "nameEn": "Creamy Pasta with Ham",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/creamy_pasta_with_ham",
+          "moredelight:cooking/creamy_pasta_with_ham",
+          "veggiesdelight:compat/moredelight/cooking/creamy_pasta_with_ham"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:diced_potatoes_with_beef",
+        "nameRu": "Картофель Кубиками с Говядиной",
+        "nameEn": "Diced Potatoes with Beef",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/diced_potatoes_with_beef",
+          "moredelight:cooking/diced_potatoes_with_beef",
+          "veggiesdelight:compat/moredelight/cooking/diced_potatoes_with_beef"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:diced_potatoes_with_chicken_cuts",
+        "nameRu": "Картофель Кубиками с Курицей",
+        "nameEn": "Diced Potatoes with Chicken Cuts",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/diced_potatoes_with_chicken_cuts",
+          "moredelight:cooking/diced_potatoes_with_chicken_cuts",
+          "veggiesdelight:compat/moredelight/cooking/diced_potatoes_with_chicken_cuts"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:diced_potatoes_with_egg_and_tomato",
+        "nameRu": "Картофель Кубиками с Яйцом и Помидором",
+        "nameEn": "Diced Potatoes with Egg and Tomato",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/diced_potatoes_with_egg_and_tomato",
+          "moredelight:cooking/diced_potatoes_with_egg_and_tomato",
+          "veggiesdelight:compat/moredelight/cooking/diced_potatoes_with_egg_and_tomato"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:diced_potatoes_with_porkchop",
+        "nameRu": "Картофель Кубиками со Свиной Отбивной",
+        "nameEn": "Diced Potatoes with Porkchop",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/diced_potatoes_with_porkchop",
+          "moredelight:cooking/diced_potatoes_with_porkchop",
+          "veggiesdelight:compat/moredelight/cooking/diced_potatoes_with_porkchop"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:mashed_potatoes",
+        "nameRu": "Картофельное пюре",
+        "nameEn": "Mashed Potatoes",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/mashed_potatoes",
+          "moredelight:cooking/mashed_potatoes"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "moredelight:potato_salad",
+        "nameRu": "Картофельный салат",
+        "nameEn": "Potato Salad",
+        "supportedRecipeIds": [
+          "farmerscroptopia:moredelight/potato_salad",
+          "moredelight:cooking/potato_salad"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "mynethersdelight:chilidog",
+        "nameRu": "Чили-дог",
+        "nameEn": "Chilidog",
+        "supportedRecipeIds": [
+          "delightful:integration/mynethersdelight/chilidog_from_cactus_chili",
+          "delightful:integration/mynethersdelight/cooking/chilidog_from_cactus_chili",
+          "farmerscroptopia:mynethersdelight/chilidog",
+          "mynethersdelight:cooking/chilidog"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "mynethersdelight:hot_wings",
+        "nameRu": "Горячие крылышки",
+        "nameEn": "Hot Wings",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/hot_wings",
+          "mynethersdelight:cooking/hot_wings",
+          "mynethersdelight:crafting/hot_wings_bucket_alt"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "mynethersdelight:spicy_curry",
+        "nameRu": "Острый карри",
+        "nameEn": "Spicy Curry",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/spicy_curry",
+          "mynethersdelight:cooking/spicy_curry"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "ramadandelight:chorba",
+        "nameRu": "Чорба",
+        "nameEn": "Chorba",
+        "supportedRecipeIds": [
+          "ramadandelight:cooking/chorba"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "ramadandelight:date_syrup",
+        "nameRu": "Финиковый сироп",
+        "nameEn": "Date Syrup",
+        "supportedRecipeIds": [
+          "ramadandelight:cooking/date_syrup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "ramadandelight:haleem",
+        "nameRu": "Халим",
+        "nameEn": "Haleem",
+        "supportedRecipeIds": [
+          "ramadandelight:cooking/haleem"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "ramadandelight:harira",
+        "nameRu": "Харира",
+        "nameEn": "Harira",
+        "supportedRecipeIds": [
+          "ramadandelight:cooking/harira"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "ramadandelight:hummus_tahini",
+        "nameRu": "Хумус с тахини",
+        "nameEn": "Hummus Tahini",
+        "supportedRecipeIds": [
+          "ramadandelight:cooking/hummus"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "ramadandelight:tagine",
+        "nameRu": "Курица с тажином",
+        "nameEn": "Tagine Chicken",
+        "supportedRecipeIds": [
+          "ramadandelight:compat/moredelight/cooking/tagine",
+          "ramadandelight:cooking/tagine"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "trailandtales_delight:ancient_coffee",
+        "nameRu": null,
+        "nameEn": "Ancient Coffee",
+        "supportedRecipeIds": [
+          "trailandtales_delight:cooking/ancient_coffee"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "trailandtales_delight:cherry_petal_tea",
+        "nameRu": null,
+        "nameEn": "Cherry Petal Tea",
+        "supportedRecipeIds": [
+          "trailandtales_delight:cooking/cherry_petal_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "trailandtales_delight:crystal_crabapple_cider",
+        "nameRu": null,
+        "nameEn": "Crystal Crabapple Cider",
+        "supportedRecipeIds": [
+          "trailandtales_delight:cooking/crystal_crabapple_cider"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "trailandtales_delight:pitcher_plant_tea",
+        "nameRu": null,
+        "nameEn": "Pitcher Plant Tea",
+        "supportedRecipeIds": [
+          "trailandtales_delight:cooking/pitcher_plant_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "trailandtales_delight:torchflower_tea",
+        "nameRu": null,
+        "nameEn": "Torchflower Tea",
+        "supportedRecipeIds": [
+          "trailandtales_delight:cooking/torchflower_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:broccoli_soup",
+        "nameRu": "Суп из брокколи",
+        "nameEn": "Broccoli Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/broccoli_soup",
+          "veggiesdelight:cooking/broccoli_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:cacciatore",
+        "nameRu": "Каччиаторе",
+        "nameEn": "Cacciatore",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/cacciatore",
+          "veggiesdelight:compat/vintagedelight/cooking/cacciatore",
+          "veggiesdelight:cooking/cacciatore"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:carrot_juice",
+        "nameRu": "Морковный сок",
+        "nameEn": "Carrot Juice",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/carrot_juice",
+          "veggiesdelight:cooking/carrot_juice"
+        ],
+        "maxStackSize": 32,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:cauliflower_kuku",
+        "nameRu": "Куку из цветной капусты",
+        "nameEn": "Cauliflower Kuku",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/cauliflower_kuku",
+          "veggiesdelight:compat/vintagedelight/cooking/cauliflower_kuku",
+          "veggiesdelight:cooking/cauliflower_kuku"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:cauliflower_soup",
+        "nameRu": "Суп из цветной капусты",
+        "nameEn": "Cauliflower Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/cauliflower_soup",
+          "veggiesdelight:cooking/cauliflower_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:dandelion_juice",
+        "nameRu": "Сок из одуванчика",
+        "nameEn": "Dandelion Juice",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/dandelion_juice",
+          "veggiesdelight:cooking/dandelion_juice"
+        ],
+        "maxStackSize": 32,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:garlic_chicken_stew",
+        "nameRu": "Тушеная курица с чесноком",
+        "nameEn": "Garlic Chicken Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/garlic_chicken_stew",
+          "veggiesdelight:cooking/garlic_chicken_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:mashed_potatoes",
+        "nameRu": "Картофельное пюре",
+        "nameEn": "Mashed Potatoes",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/mashed_potatoes",
+          "veggiesdelight:cooking/mashed_potatoes"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:pasta_with_broccoli",
+        "nameRu": "Паста с брокколи",
+        "nameEn": "Pasta With Broccoli",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/pasta_with_broccoli",
+          "veggiesdelight:cooking/pasta_with_broccoli"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:potato_noodles",
+        "nameRu": "Картофельная лапша",
+        "nameEn": "Potato Noodles",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/potato_noodles",
+          "veggiesdelight:cooking/potato_noodles"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:rice_and_vegetables",
+        "nameRu": "Рис с овощами",
+        "nameEn": "Rice And Vegetables",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/rice_and_vegetables",
+          "veggiesdelight:cooking/rice_and_vegetables"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:roasted_vegetables",
+        "nameRu": "Запеченные овощи",
+        "nameEn": "Roasted Vegetables",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/roasted_veggies",
+          "veggiesdelight:compat/culturaldelight/cooking/roasted_veggies",
+          "veggiesdelight:cooking/roasted_veggies"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:shakshouka",
+        "nameRu": "Шакшука",
+        "nameEn": "Shakshouka",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/shakshouka",
+          "veggiesdelight:compat/culturaldelight/cooking/shakshouka",
+          "veggiesdelight:cooking/shakshouka"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:stuffed_zucchinis",
+        "nameRu": "Фаршированый цукини",
+        "nameEn": "Stuffed Zucchinis",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/stuffed_zucchinis",
+          "veggiesdelight:cooking/stuffed_zucchinis"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:turnip_beef_stew",
+        "nameRu": "Тушёная говядина с репой",
+        "nameEn": "Turnip Beef Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/turnip_beef_stew",
+          "veggiesdelight:cooking/turnip_beef_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:turnip_cake",
+        "nameRu": "Пирог с репой",
+        "nameEn": "Turnip Cake",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/turnip_cake",
+          "veggiesdelight:compat/culturaldelight/cooking/turnip_cake",
+          "veggiesdelight:cooking/turnip_cake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      },
+      {
+        "registryId": "veggiesdelight:turnip_water",
+        "nameRu": "Вода с репой",
+        "nameEn": "Turnip Water",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/turnip_water",
+          "veggiesdelight:cooking/turnip_water"
+        ],
+        "maxStackSize": 32,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "overworld"
+      }
+    ],
+    "ocean": [
+      {
+        "registryId": "brewinandchewin:cheesy_pasta",
+        "nameRu": "Сырная паста",
+        "nameEn": "Pasta with Cheese",
+        "supportedRecipeIds": [
+          "brewinandchewin:cooking/cheesy_pasta",
+          "farmerscroptopia:brewinandchewin/cheesy_pasta"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "brewinandchewin:salty_folly",
+        "nameRu": "Солёная глупость",
+        "nameEn": "Salty Folly",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/salty_folly_from_vodka",
+          "brewinandchewin:fermenting/salty_folly_from_vodka",
+          "brewinandchewin:pouring/salty_folly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "crabbersdelight:bisque",
+        "nameRu": "Биск",
+        "nameEn": "Bisque",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/bisque",
+          "farmersdelight:cooking/bisque"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "crabbersdelight:clam_bake",
+        "nameRu": "Запеканка из моллюсков",
+        "nameEn": "Clam Bake",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/clam_bake",
+          "farmersdelight:cooking/clam_bake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "crabbersdelight:crab_cakes",
+        "nameRu": "Крабовые котлеты",
+        "nameEn": "Crab Cakes",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/crab_cakes",
+          "farmersdelight:cooking/crab_cakes"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "crabbersdelight:seafood_gumbo",
+        "nameRu": "Гамбо из морепродуктов",
+        "nameEn": "Seafood Gumbo",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/seafood_gumbo",
+          "farmersdelight:cooking/seafood_gumbo"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "crabbersdelight:shrimp_fried_rice",
+        "nameRu": "Жареный рис с креветками",
+        "nameEn": "Shrimp Fried Rice",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/shrimp_fried_rice",
+          "farmersdelight:cooking/shrimp_fried_rice"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "crabbersdelight:stuffed_nautilus_shell",
+        "nameRu": "Фаршированная раковина наутилуса",
+        "nameEn": "Stuffed Nautilus Shell",
+        "supportedRecipeIds": [
+          "farmerscroptopia:crabbersdelight/stuffed_nautilus_shell",
+          "farmersdelight:cooking/stuffed_nautilus_shell"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:anchovy_pizza",
+        "nameRu": "Пицца с анчоусами",
+        "nameEn": "Anchovy Pizza",
+        "supportedRecipeIds": [
+          "croptopia:anchovy_pizza"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:crab_legs",
+        "nameRu": "Крабовые ножки",
+        "nameEn": "Crab Legs",
+        "supportedRecipeIds": [
+          "croptopia:crab_legs"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:deep_fried_shrimp",
+        "nameRu": "Жареная креветка",
+        "nameEn": "Deep Fried Shrimp",
+        "supportedRecipeIds": [
+          "croptopia:deep_fried_shrimp"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:fried_calamari",
+        "nameRu": "Жареный кальмар",
+        "nameEn": "Fried Calamari",
+        "supportedRecipeIds": [
+          "croptopia:fried_calamari"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:grilled_oysters",
+        "nameRu": "Запечённая устрица",
+        "nameEn": "Grilled Oysters",
+        "supportedRecipeIds": [
+          "croptopia:grilled_oysters"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:steamed_clams",
+        "nameRu": "Варёный моллюск",
+        "nameEn": "Steamed Clams",
+        "supportedRecipeIds": [
+          "croptopia:steamed_clams"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:steamed_crab",
+        "nameRu": "Варёный краб",
+        "nameEn": "Steamed Crab",
+        "supportedRecipeIds": [
+          "croptopia:steamed_crab",
+          "farmerscroptopia:croptopia_cooking/steamed_crab"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:sushi",
+        "nameRu": "Суши",
+        "nameEn": "Sushi",
+        "supportedRecipeIds": [
+          "croptopia:sushi"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "croptopia:tuna_roll",
+        "nameRu": "Ролл с тунцом",
+        "nameEn": "Tuna Roll",
+        "supportedRecipeIds": [
+          "croptopia:tuna_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:calamari_roll",
+        "nameRu": "Ролл из каламари",
+        "nameEn": "Calamari Roll",
+        "supportedRecipeIds": [
+          "culturaldelights:calamari_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:chicken_roll",
+        "nameRu": "Ролл из курицы",
+        "nameEn": "Chicken Roll",
+        "supportedRecipeIds": [
+          "culturaldelights:chicken_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:chicken_roll_slice",
+        "nameRu": "Ломтик ролла из курицы",
+        "nameEn": "Chicken Roll Slice",
+        "supportedRecipeIds": [
+          "culturaldelights:cutting/chicken_roll_slice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:egg_roll",
+        "nameRu": "Яичный ролл",
+        "nameEn": "Egg Roll",
+        "supportedRecipeIds": [
+          "culturaldelights:egg_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:fish_taco",
+        "nameRu": "Рыбное тако",
+        "nameEn": "Fish Taco",
+        "supportedRecipeIds": [
+          "culturaldelights:fish_taco"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:midori_roll",
+        "nameRu": "Ролл мидори",
+        "nameEn": "Midori Roll",
+        "supportedRecipeIds": [
+          "culturaldelights:midori_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:pufferfish_roll",
+        "nameRu": "Ролл из иглобрюха",
+        "nameEn": "Pufferfish Roll",
+        "supportedRecipeIds": [
+          "culturaldelights:pufferfish_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:rice_ball",
+        "nameRu": "Рисовый шарик",
+        "nameEn": "Rice Ball",
+        "supportedRecipeIds": [
+          "culturaldelights:rice_ball"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "culturaldelights:tropical_roll",
+        "nameRu": "Тропический ролл",
+        "nameEn": "Tropical Roll",
+        "supportedRecipeIds": [
+          "culturaldelights:tropical_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "farmersdelight:baked_cod_stew",
+        "nameRu": "Запечённая тушёная треска",
+        "nameEn": "Baked Cod Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/baked_cod_stew",
+          "farmersdelight:cooking/baked_cod_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "farmersdelight:fish_stew",
+        "nameRu": "Тушёная рыба",
+        "nameEn": "Fish Stew",
+        "supportedRecipeIds": [
+          "delightful:food/cooking/fish_stew_from_animal_fat",
+          "farmerscroptopia:farmersdelight/fish_stew",
+          "farmersdelight:cooking/fish_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "farmersdelight:grilled_salmon",
+        "nameRu": "Лосось на гриле",
+        "nameEn": "Grilled Salmon",
+        "supportedRecipeIds": [
+          "farmersdelight:grilled_salmon"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "farmersdelight:noodle_soup",
+        "nameRu": "Лапшичный суп",
+        "nameEn": "Noodle Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/noodle_soup",
+          "farmersdelight:cooking/noodle_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "farmersdelight:squid_ink_pasta",
+        "nameRu": "Паста с чернилами спрута",
+        "nameEn": "Squid Ink Pasta",
+        "supportedRecipeIds": [
+          "farmerscroptopia:farmersdelight/squid_ink_pasta",
+          "farmersdelight:cooking/squid_ink_pasta"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "miners_delight:glow_ink_pasta",
+        "nameRu": null,
+        "nameEn": "Glow Ink Pasta",
+        "supportedRecipeIds": [
+          "farmerscroptopia:miners_delight/glow_ink_pasta",
+          "miners_delight:cooking/glow_ink_pasta",
+          "minersdelight:cooking/glow_ink_pasta"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:baked_tentacle_on_a_stick",
+        "nameRu": null,
+        "nameEn": "Baked Tentacle on a Stick",
+        "supportedRecipeIds": [
+          "oceansdelight:baked_tentacle_on_a_stick",
+          "oceansdelight:baked_tentacle_on_a_stick_from_campfire_cooking",
+          "oceansdelight:baked_tentacle_on_a_stick_from_smoking"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:braised_sea_pickle",
+        "nameRu": null,
+        "nameEn": "Braised Sea Pickle",
+        "supportedRecipeIds": [
+          "farmerscroptopia:oceansdelight/braised_sea_pickle",
+          "oceansdelight:cooking/braised_sea_pickle"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:cabbage_wrapped_elder_guardian",
+        "nameRu": null,
+        "nameEn": "Cabbage Wrapped Elder Guardian",
+        "supportedRecipeIds": [
+          "oceansdelight:cabbage_wrapped_elder_guardian"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:cooked_stuffed_cod",
+        "nameRu": null,
+        "nameEn": "Cooked Stuffed Cod",
+        "supportedRecipeIds": [
+          "oceansdelight:cooked_stuffed_cod",
+          "oceansdelight:cooked_stuffed_cod_from_campfire_cooking",
+          "oceansdelight:cooked_stuffed_cod_from_smoking"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:elder_guardian_roll",
+        "nameRu": null,
+        "nameEn": "Roll of Elder Guardian",
+        "supportedRecipeIds": [
+          "oceansdelight:food/elder_guardian_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:fugu_roll",
+        "nameRu": null,
+        "nameEn": "Fugu Roll",
+        "supportedRecipeIds": [
+          "oceansdelight:food/fugu_roll"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:honey_fried_kelp",
+        "nameRu": null,
+        "nameEn": "Honey Fried Kelp",
+        "supportedRecipeIds": [
+          "farmerscroptopia:oceansdelight/honey_fried_kelp",
+          "oceansdelight:cooking/honey_fried_kelp"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:seagrass_salad",
+        "nameRu": null,
+        "nameEn": "Seagrass Salad",
+        "supportedRecipeIds": [
+          "oceansdelight:seagrass_salad"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "oceansdelight:squid_rings",
+        "nameRu": null,
+        "nameEn": "Squid Rings",
+        "supportedRecipeIds": [
+          "farmerscroptopia:oceansdelight/squid_rings",
+          "oceansdelight:cooking/squid_rings"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "ramadandelight:sayadieh",
+        "nameRu": "Сайадия",
+        "nameEn": "Sayadieh",
+        "supportedRecipeIds": [
+          "ramadandelight:cooking/sayadieh"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      },
+      {
+        "registryId": "veggiesdelight:fish_and_chips",
+        "nameRu": "Рыба с жареным картофелем",
+        "nameEn": "Fish And Chips",
+        "supportedRecipeIds": [
+          "farmerscroptopia:veggiesdelight/fish_and_chips",
+          "veggiesdelight:compat/moredelight/cooking/fish_and_chips",
+          "veggiesdelight:cooking/fish_and_chips"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "ocean"
+      }
+    ],
+    "nether": [
+      {
+        "registryId": "brewinandchewin:dread_nog",
+        "nameRu": "Ужасный ног",
+        "nameEn": "Dread Nog",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/dread_nog_from_egg_grog",
+          "brewinandchewin:fermenting/dread_nog_from_egg_grog",
+          "brewinandchewin:pouring/dread_nog"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:red_rum",
+        "nameRu": "Красный ром",
+        "nameEn": "Red Rum",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/red_rum_from_bloody_mary",
+          "brewinandchewin:fermenting/red_rum_from_bloody_mary",
+          "brewinandchewin:pouring/red_rum"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:scarlet_pierogi",
+        "nameRu": "Алые вареники",
+        "nameEn": "Scarlet Pierogi",
+        "supportedRecipeIds": [
+          "brewinandchewin:cooking/scarlet_pierogi",
+          "farmerscroptopia:brewinandchewin/scarlet_pierogi"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "brewinandchewin:steel_toe_stout",
+        "nameRu": "Стаут «Стальной носок»",
+        "nameEn": "Steel-Toe Stout",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/steel_toe_stout_from_strongroot_ale",
+          "brewinandchewin:fermenting/steel_toe_stout_from_strongroot_ale",
+          "brewinandchewin:pouring/steel_toe_stout"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "brewinandchewin:withering_dross",
+        "nameRu": "Иссушающий шлак",
+        "nameEn": "Withering Dross",
+        "supportedRecipeIds": [
+          "brewinandchewin:fermenting/withering_dross_from_salty_folly",
+          "brewinandchewin:fermenting/withering_dross_from_salty_folly",
+          "brewinandchewin:pouring/withering_dross"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "culturaldelights:spicy_curry",
+        "nameRu": "Острое карри",
+        "nameEn": "Spicy Curry",
+        "supportedRecipeIds": [
+          "culturaldelights:cooking/spicy_curry",
+          "farmerscroptopia:culturaldelights/spicy_curry",
+          "veggiesdelight:compat/culturaldelight/cooking/spicy_curry"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:boiled_egg",
+        "nameRu": "Варёное яйцо",
+        "nameEn": "Boiled Egg",
+        "supportedRecipeIds": [
+          "mynethersdelight:boiled_egg_cooking",
+          "mynethersdelight:boiled_egg_from_campfire_cooking",
+          "mynethersdelight:boiled_egg_from_smoking",
+          "mynethersdelight:cooking/boiled_egg"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:crimson_stroganoff",
+        "nameRu": "Багровый бефстроганов",
+        "nameEn": "Crimson Stroganoff",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/crimson_stroganoff",
+          "mynethersdelight:cooking/crimson_stroganoff"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:deviled_egg",
+        "nameRu": "Дьявольское яйцо",
+        "nameEn": "Deviled Egg",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/deviled_egg",
+          "mynethersdelight:cooking/deviled_egg"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:egg_soup",
+        "nameRu": "Яичный суп",
+        "nameEn": "Egg Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/egg_soup",
+          "mynethersdelight:cooking/egg_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:fried_hoglin_chop",
+        "nameRu": "Жареная отбивная из хоглина",
+        "nameEn": "Fried Hoglin Chop",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/fried_hoglin_chop",
+          "mynethersdelight:cooking/fried_hoglin_chop"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:fries_ghasta",
+        "nameRu": "Гаста с картофелем фри",
+        "nameEn": "Fries Ghasta",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/fries_ghasta",
+          "mynethersdelight:cooking/fries_ghasta"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:giant_takoyaki",
+        "nameRu": "Гигантские такояки",
+        "nameEn": "Giant Takoyaki",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/giant_tentacles",
+          "mynethersdelight:cooking/giant_takoyaki"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:hot_cream",
+        "nameRu": "Горячий крем",
+        "nameEn": "Hot Cream",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/hotcream",
+          "mynethersdelight:cooking/hot_cream",
+          "mynethersdelight:crafting/hotcream_bucket"
+        ],
+        "maxStackSize": 3,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:rock_soup",
+        "nameRu": "Каменный суп",
+        "nameEn": "Rock Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/rock_soup",
+          "mynethersdelight:cooking/rock_soup",
+          "mynethersdelight:crafting/rock_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:sausage_and_potatoes",
+        "nameRu": "Сосиска с картофелем",
+        "nameEn": "Sausage and Potatoes",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/sausage_and_potatoes",
+          "mynethersdelight:cooking/sausage_and_potatoes"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:scotch_eggs",
+        "nameRu": "Яйца по-шотландски",
+        "nameEn": "Scotch Eggs",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/scotch_eggs",
+          "mynethersdelight:cooking/scotch_eggs"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:spicy_hoglin_stew",
+        "nameRu": "Острое рагу из хоглина",
+        "nameEn": "Spicy Hoglin Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/spicy_hoglin_stew",
+          "mynethersdelight:cooking/spicy_hoglin_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:spicy_noodle_soup",
+        "nameRu": "Острый суп с лапшой",
+        "nameEn": "Spicy Noodle Soup",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/spicy_noodle_soup",
+          "mynethersdelight:cooking/spicy_noodle_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:strider_stew",
+        "nameRu": "Рагу из лавомерки",
+        "nameEn": "Strider Stew",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/strider_stew",
+          "mynethersdelight:cooking/strider_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:strider_with_grilled_fungus",
+        "nameRu": "Лавомерка с грибами на гриле",
+        "nameEn": "Strider with Grilled Fungus",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/strider_and_grilled_fungus",
+          "mynethersdelight:cooking/strider_with_grilled_fungus"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      },
+      {
+        "registryId": "mynethersdelight:twisted_ghasta",
+        "nameRu": "Скрученная гаста",
+        "nameEn": "Twisted Ghasta",
+        "supportedRecipeIds": [
+          "farmerscroptopia:mynethersdelight/twisted_ghasta",
+          "mynethersdelight:cooking/twisted_ghasta"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "nether"
+      }
+    ],
+    "end": [
+      {
+        "registryId": "ends_delight:assorted_salad",
+        "nameRu": "Салат-ассорти",
+        "nameEn": "Assorted Salad",
+        "supportedRecipeIds": [
+          "ends_delight:food/assorted_salad"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:bubble_tea",
+        "nameRu": "Чай с пузырьками",
+        "nameEn": "Bubble Tea",
+        "supportedRecipeIds": [
+          "ends_delight:food/bubble_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_cookie",
+        "nameRu": "Печенье с плодами хоруса",
+        "nameEn": "Chorus Cookie",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_cookie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_flower_pie",
+        "nameRu": "Пирог с цветком хоруса",
+        "nameEn": "Chorus Flower Pie",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_flower_pie"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_flower_tea",
+        "nameRu": "Чай из цветка хоруса",
+        "nameEn": "Chorus Flower Tea",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_flower_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_fruit_milk_tea",
+        "nameRu": "Молочный чай с плодом хоруса",
+        "nameEn": "Chorus Fruit Milk Tea",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_fruit_milk_tea"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_fruit_pie_slice",
+        "nameRu": "Кусочек пирога с плодом хоруса",
+        "nameEn": "Slice of Chorus Fruit Pie",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_fruit_pie_cutting"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_fruit_popsicle",
+        "nameRu": "Эскимо из плода хоруса",
+        "nameEn": "Chorus Fruit Popsicle",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_fruit_popsicle"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:chorus_fruit_wine",
+        "nameRu": "Вино из плода хоруса",
+        "nameEn": "Chorus Fruit Wine",
+        "supportedRecipeIds": [
+          "ends_delight:food/chorus_fruit_wine"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "winemaking"
+      },
+      {
+        "registryId": "ends_delight:dragon_breath_and_chorus_soup",
+        "nameRu": "Суп с хорусом и драконьим дыханием",
+        "nameEn": "Dragon's Breath and Chorus Soup",
+        "supportedRecipeIds": [
+          "ends_delight:food/dragon_breath_and_chorus_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:dragon_breath_soda",
+        "nameRu": "Газировка с драконьим дыханием",
+        "nameEn": "Dragon's Breath Soda",
+        "supportedRecipeIds": [
+          "ends_delight:food/dragon_breath_soda"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:end_barbecue_stick",
+        "nameRu": "Эндер-барбекю",
+        "nameEn": "End Barbecue Stick",
+        "supportedRecipeIds": [
+          "ends_delight:food/end_barbecue_stick"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:end_mixed_salad",
+        "nameRu": "Смешанный салат Энда",
+        "nameEn": "End Mixed Salad",
+        "supportedRecipeIds": [
+          "ends_delight:food/end_mixed_salad"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:ender_bamboo_rice",
+        "nameRu": "Эндер-бамбуковый рис",
+        "nameEn": "Ender Bamboo Rice",
+        "supportedRecipeIds": [
+          "ends_delight:food/ender_bamboo_rice"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:ender_congee",
+        "nameRu": "Эндер-каша",
+        "nameEn": "Ender Congee",
+        "supportedRecipeIds": [
+          "ends_delight:food/ender_congee"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:ender_noodle",
+        "nameRu": "Эндер-лапша",
+        "nameEn": "Ender Noodle",
+        "supportedRecipeIds": [
+          "ends_delight:food/ender_noodle"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:ender_sausage",
+        "nameRu": "Эндер-сосиска",
+        "nameEn": "Ender Sausage",
+        "supportedRecipeIds": [
+          "ends_delight:food_campfire_cooking/ender_sausage_campfire",
+          "ends_delight:food_smelting/ender_sausage",
+          "ends_delight:food_smoking/ender_sausage_smoking"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:enderman_gristle_stew",
+        "nameRu": "Тушёные хрящи эндермена",
+        "nameEn": "Enderman Gristle Stew",
+        "supportedRecipeIds": [
+          "ends_delight:food/enderman_gristle_stew"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:roasted_dragon_steak",
+        "nameRu": "Обжареный драконий стейк",
+        "nameEn": "Roasted Dragon Steak",
+        "supportedRecipeIds": [
+          "ends_delight:food/roasted_dragon_steak"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:shulker_omelette",
+        "nameRu": "Омлет из шалкера",
+        "nameEn": "Shulker Omelette",
+        "supportedRecipeIds": [
+          "ends_delight:food_campfire_cooking/shulker_omelette_campfire",
+          "ends_delight:food_smelting/shulker_omelette",
+          "ends_delight:food_smoking/shulker_omelette_smoking"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:shulker_soup",
+        "nameRu": "Суп из шалкера",
+        "nameEn": "Shulker Soup",
+        "supportedRecipeIds": [
+          "ends_delight:food/shulker_soup"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:stir_fried_shulker_meat",
+        "nameRu": "Обжаренное шалкеровое мясо",
+        "nameEn": "Stir Fried Shulker Meat",
+        "supportedRecipeIds": [
+          "ends_delight:food/stir_fried_shulker_meat"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "ends_delight:stuffed_rice_cake",
+        "nameRu": "Фаршированный рисовый пирог",
+        "nameEn": "Stuffed Rice Cake",
+        "supportedRecipeIds": [
+          "ends_delight:food/stuffed_rice_cake"
+        ],
+        "maxStackSize": 64,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      },
+      {
+        "registryId": "fruitsdelight:chorus_jelly",
+        "nameRu": null,
+        "nameEn": "Chorus Jam",
+        "supportedRecipeIds": [
+          "farmerscroptopia:fruitsdelight/chorus_jelly",
+          "fruitsdelight:chorus_jelly",
+          "fruitsdelight:cooking/chorus_jelly"
+        ],
+        "maxStackSize": 16,
+        "registryEvidence": "0.2.13.1 runtime catalog; original 27-file profile manifest",
+        "volume": "end"
+      }
+    ],
+    "underground": []
+  },
+  "structures": [
+    {
+      "id": "village",
+      "chancePercent": 65,
+      "distinctDishes": {
+        "min": 1,
+        "max": 3
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "overworld": 100
+      },
+      "lootTableIds": [
+        "minecraft:chests/village/village_armorer",
+        "minecraft:chests/village/village_butcher",
+        "minecraft:chests/village/village_cartographer",
+        "minecraft:chests/village/village_desert_house",
+        "minecraft:chests/village/village_fisher",
+        "minecraft:chests/village/village_fletcher",
+        "minecraft:chests/village/village_mason",
+        "minecraft:chests/village/village_plains_house",
+        "minecraft:chests/village/village_savanna_house",
+        "minecraft:chests/village/village_shepherd",
+        "minecraft:chests/village/village_snowy_house",
+        "minecraft:chests/village/village_taiga_house",
+        "minecraft:chests/village/village_tannery",
+        "minecraft:chests/village/village_temple",
+        "minecraft:chests/village/village_toolsmith",
+        "minecraft:chests/village/village_weaponsmith"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "dungeon",
+      "chancePercent": 85,
+      "distinctDishes": {
+        "min": 2,
+        "max": 4
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "overworld": 100
+      },
+      "lootTableIds": [
+        "minecraft:chests/simple_dungeon"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "mineshaft",
+      "chancePercent": 90,
+      "distinctDishes": {
+        "min": 2,
+        "max": 4
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "underground": 80,
+        "overworld": 20
+      },
+      "lootTableIds": [
+        "minecraft:chests/abandoned_mineshaft"
+      ],
+      "requiresReview": [
+        "underground"
+      ]
+    },
+    {
+      "id": "shipwreck",
+      "chancePercent": 90,
+      "distinctDishes": {
+        "min": 2,
+        "max": 4
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "ocean": 85,
+        "overworld": 15
+      },
+      "lootTableIds": [
+        "minecraft:chests/shipwreck_supply",
+        "minecraft:chests/shipwreck_map",
+        "minecraft:chests/shipwreck_treasure"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "underwater_ruins",
+      "chancePercent": 85,
+      "distinctDishes": {
+        "min": 1,
+        "max": 3
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "ocean": 85,
+        "overworld": 15
+      },
+      "lootTableIds": [
+        "minecraft:chests/underwater_ruin_small",
+        "minecraft:chests/underwater_ruin_big"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "buried_treasure",
+      "chancePercent": 100,
+      "distinctDishes": {
+        "min": 3,
+        "max": 5
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "ocean": 85,
+        "overworld": 15
+      },
+      "lootTableIds": [
+        "minecraft:chests/buried_treasure"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "nether_fortress",
+      "chancePercent": 90,
+      "distinctDishes": {
+        "min": 2,
+        "max": 4
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "nether": 100
+      },
+      "lootTableIds": [
+        "minecraft:chests/nether_bridge"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "bastion",
+      "chancePercent": 100,
+      "distinctDishes": {
+        "min": 3,
+        "max": 5
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "nether": 100
+      },
+      "lootTableIds": [
+        "minecraft:chests/bastion_bridge",
+        "minecraft:chests/bastion_hoglin_stable",
+        "minecraft:chests/bastion_other",
+        "minecraft:chests/bastion_treasure"
+      ],
+      "requiresReview": []
+    },
+    {
+      "id": "end_city",
+      "chancePercent": 100,
+      "distinctDishes": {
+        "min": 3,
+        "max": 5
+      },
+      "itemsPerDish": {
+        "min": 1,
+        "max": 2
+      },
+      "poolWeights": {
+        "end": 100
+      },
+      "lootTableIds": [
+        "minecraft:chests/end_city_treasure"
+      ],
+      "requiresReview": []
+    }
+  ],
+  "excluded": [
+    {
+      "registryId": "fruitsdelight:hawberry_roll",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "fruitsdelight:jelly_bread",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "fruitsdelight:mango_salad",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "brewinandchewin:glittering_grenadine",
+      "reasons": [
+        "geography_requires_review"
+      ]
+    },
+    {
+      "registryId": "create_winery:bordeaux",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:cabernet_sauvignon",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:champaign",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:chardonnay",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:cider",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:merlot",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:pinot_noir",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:riesling",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:rose",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "create_winery:zinfandel",
+      "reasons": [
+        "no_supported_recipe"
+      ]
+    },
+    {
+      "registryId": "delightful:ender_nectar",
+      "reasons": [
+        "geography_requires_review"
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "underground",
+      "reason": "catalog confirms four geographic regions only; no verified subterranean ingredient/source mapping. Do not infer solely from mod namespace or item name. Do not silently replace the approved 80/20 split."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "fixtureSetup": "coins/inventories supplied afresh per case; test market manually registered",
+  "cases": [
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1003,
+          "productCount": 0,
+          "wheat": 63
+        },
+        {
+          "actor": 1,
+          "coins": 1002,
+          "productCount": 0,
+          "wheat": 63
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "sale_one",
+      "marketAfter": 17,
+      "marketBefore": 15
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1002,
+          "productCount": 0,
+          "wheat": 63
+        },
+        {
+          "actor": 1,
+          "coins": 1002,
+          "productCount": 0,
+          "wheat": 63
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "lag_price",
+      "marketAfter": 19,
+      "marketBefore": 17
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1093,
+          "productCount": 0,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 1014,
+          "productCount": 0,
+          "wheat": 50
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "sale_stack",
+      "marketAfter": 97,
+      "marketBefore": 19
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 980,
+          "productCount": 1,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 980,
+          "productCount": 1,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "buy_board",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 996,
+          "productCount": 64,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 996,
+          "productCount": 64,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "hotbar_full",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 999,
+          "productCount": 64,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 999,
+          "productCount": 64,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "partial_stack",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "full_inventory",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 980,
+          "productCount": 1,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 980,
+          "productCount": 1,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "replay",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "forged",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "stale",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 1000,
+          "productCount": 0,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "death",
+      "marketAfter": 97,
+      "marketBefore": 97
+    },
+    {
+      "actors": [
+        {
+          "actor": 0,
+          "coins": 980,
+          "productCount": 1,
+          "wheat": 0
+        },
+        {
+          "actor": 1,
+          "coins": 980,
+          "productCount": 1,
+          "wheat": 0
+        }
+      ],
+      "connectedAtStart": 2,
+      "status": "PASS",
+      "case": "disconnect",
+      "marketAfter": 97,
+      "marketBefore": 97
+    }
+  ],
+  "runtime": "dedicated server and actual network clients",
+  "peakConnections": 2,
+  "fixtureSourcesSha256": {
+    "EconomyClientProbe.java": "447ded1aa7cc6a30e1118da868bba58264d7255fac336132657a32970d990750",
+    "EconomyNetworkProbe.java": "9a0c6915a676fae478ade69c867fb361251c8237982eed9f69975234d30cb300"
+  },
+  "date": "2026-12-04",
+  "releaseJarSha256": "ffa30c5dbd02a17e88a45a5d5371a3063923c6ea2b332ecc42e77876b644d37f",
+  "latency": {
+    "type": "local opaque TCP relay",
+    "delayPerReadMs": 100,
+    "enabledAfterBothPlayersJoined": true,
+    "wanLossOrJitterTested": false
+  },
+  "fixtureSourceHashScope": "raw Windows working-tree bytes compiled by javac; Git normalizes CRLF to LF",
+  "fixtureSourcesGitBlobSha256": {
+    "EconomyClientProbe.java": "dc282c18c832d12cbae475289607318ddd1705acb07bdb4760d8855168204742",
+    "EconomyNetworkProbe.java": "273f851239e5f997b7bf6b0c17957fa0d9ff4c1b53ed19effdf5809d6517cb7f"
+  }
+}

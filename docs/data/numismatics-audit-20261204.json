@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "sourceFile": "CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
+  "sha256": "f37d91367b2adecdae67cc27b15fa902584d1241607990809d6388d3c59014fd",
+  "loadedVersion": "1.1.0+forge-mc1.20.1",
+  "declaredLicense": "LGPL",
+  "requiredCreateRange": "[6.0.8,6.1.0)",
+  "separateSavedData": "numismatics_bank",
+  "htWalletLinked": false,
+  "otherModsRootClassFilesScanned": 10005,
+  "otherModsRootClassReferences": [],
+  "nestedJarInternalsRecursivelyAudited": false,
+  "clientEvidence": "client-numfree-20261204.json",
+  "serverEvidence": "server-audit-20261204.json",
+  "nonzeroNumismaticsAssetsMigrated": false,
+  "workingProfileModified": false
+}
