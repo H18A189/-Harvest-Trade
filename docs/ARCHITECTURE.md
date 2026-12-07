@@ -79,3 +79,9 @@ docs/encyclopedia_catalog.json — компактный schema4, не игров
 `RegionalLoot` загружает schema1 `data/harvesttrade/harvesttrade_loot/regions.json` через server resource reload. `LootSelection` выбирает уникальные блюда/количества; `LootFillMixin` вызывается на RETURN vanilla fill (mapped и obfuscated selector). Проверяются точный tableID, серверный поток и класс vanilla block/minecart container; Lootr/модифицированные контейнеры не подключены. Только пустые слоты после оригинальных наград, без повторного ролла/выпадения.
 
 Одноразовость использует штатное потребление LootTable у контейнера до fill, не новый флаг деревни. WORLD_LOOT использует прежний мировой HMAC-ключ/schema1 с отдельным Source, без Quality. Старые ручные подписи совместимы; `tradeQuality` принимает только достоверное ручное происхождение. Внешний egg C остаётся политикой съедобности/автоматизации, не торговым сертификатом. [Проверки и границы](SURVIVAL_ALPHA_0.2.14.md).
+
+## Registry-адаптер технических торговцев0.2.15
+
+`TraderAdapters` читает server JSON с external profession/workstation/Offer/ограничениями. `Mentor.Menu` и `PlayerTradeTransaction` остаются единственным покупочным путём:36слотов, серверный snapshot каталога, token/sequence/профессия/рабочее место/жизнь/дистанция, полный план до debit и rollback. Для адаптера фиксируется Binding(UUID деревни,официальные весы); `marketNear` только читает сохранённые рынки. Нет новых NPC/block RegistryID и отдельного экономического SavedData.
+
+`ExternalTraderMixin` скрывает offers у подключённых server Villager, но возвращает исходные Offers в сериализованный NBT; обычные NPC не затронуты.0.2.15 использует проверенный runtime selector `m_7380_` записи, не `m_7378_` чтения. Дополнительные ограничения8товаров поступают в P3 только при доступном профиле/товаре. Без CBV нет прямых ссылок на его классы, дополнительных ограничений и ложных рынков. [Игровая матрица](TECHNICAL_TRADERS.md).

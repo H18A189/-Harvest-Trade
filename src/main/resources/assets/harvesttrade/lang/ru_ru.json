@@ -590,5 +590,7 @@
   "encyclopedia.harvesttrade.keg_authorship": "Бочонок: изучение при употреблении. Ручное авторство жидкости пока не подтверждается.",
   "encyclopedia.harvesttrade.fluid_in": "Вход: %s mB ",
   "encyclopedia.harvesttrade.fluid_out": "Выход: %s mB ",
-  "cooking.harvesttrade.origin.4": "Найдено в мире — не принимается Кулинаром"
+  "cooking.harvesttrade.origin.4": "Найдено в мире — не принимается Кулинаром",
+  "trader.harvesttrade.equipment": "Оборудование для механизации хозяйства. Оплата из кошелька HT.",
+  "trader.harvesttrade.no_market": "Нужны рабочее место и действующая официальная лавка деревни поблизости."
 }
