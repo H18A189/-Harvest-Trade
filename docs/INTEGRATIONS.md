@@ -96,3 +96,7 @@ SmallShips/CarryOn не добавлять; BorninChaos в резерве. Bette
 [Аудит71кандидата и всех задач](MOD_REUSE_AUDIT.md) отделяет авторские заявления/конкретный файл/JAR/API от runtime.12новых JAR прочитаны адресно, новые gameplay-кандидаты не установлены. [Плановый26manifest без Numismatics](data/planned-core-no-numismatics.json) сохраняет исходные хеши, [исторический27manifest](data/modpack-manifest.json) не изменён. Два реальных клиента/сделки/restart26профиля проверены; полный список рецептов27/26 и старые Num-активы — нет. [Протокол](NUMFREE_NETWORK_2026-12-04.md).
 
 Предпочтения: установленный Create/FD для логистики/компоста, один Serene либо Ecliptic для сезонов, один livestock эксперимент, один village/road генератор. Bountiful — первый динамический-contract кандидат, HT reward/demand адаптер ещё нужен. Pueblo Vivo и DDV изучены адресно, не заменяют registry/market автоматически. Точная стоимость/состав утверждаются после групповых тестов; общий большой список выше не означает уже установленную сборку.
+
+## Адресный пилот04.12 после первичного аудита
+
+[MODPACK_PILOT](MODPACK_PILOT_2026-12-04.md) содержит реальные client/dedicated проверки, точные manifest/hashes четырёх официальных файлов и осторожные измерения ModernFix/FerriteCore/Embeddium/spark. Embeddium экспериментален из-за Diegesis tainted-instance; Serene/GlitchCore не запускались, подготовлен только data-only сезонный preflight. Нет утверждения о готовом животноводстве/новых деревнях/атмосфере.26база остаётся следующим тестовым составом; исторические27JAR/миры не менялись.

@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "version": "0.2.14-alpha",
+  "baseCommit": "16b1a7a",
+  "forgeLoadedVersionVerifiedClientAndServer": "0.2.14-alpha",
+  "cleanJarSha256": "042b884682a25dc8baec88874a83411e400073df92567e604200a29bf603c658",
+  "testedJarSha256": "6dca9321e335b7dc8db886abc9e1346a7cddfbdf1f77dc561e7eac225bf503d4",
+  "allUncompressedJarEntriesMatchTested": true,
+  "diagnosticClassesInRelease": false,
+  "originalTexturePngFilesUnchanged": 67,
+  "catalog442UnchangedSha256": "3afb5c751a9a338daa1ccd2a21a01fcaa4ca0861a780cebefbb35d6e81182a23",
+  "unitSummary": "LOOT_SELECTION PASS 819004 checks; themed ratio=0.8001407329222451; actual-family chances={bastion=1.0, buried_treasure=1.0, dungeon=0.8569, end_city=1.0, mineshaft=0.902, nether_fortress=0.9036, shipwreck=0.8958, underwater_ruins=0.8473, village=0.6477}",
+  "existingNumericAssertions": 875309,
+  "marketMath": "PASS",
+  "results": {
+    "containers": {
+      "scope": "placed real chest/minecart containers with actual vanilla table IDs and Nether/End family dimensions; not naturally found structures",
+      "examples": [
+        {
+          "extraItems": 8,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204000,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204001,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204002,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 8,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204003,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204004,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 9,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204005,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 3,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204006,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 7,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204007,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 7,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204008,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 2,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204009,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 1
+        },
+        {
+          "extraItems": 4,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204010,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204011,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 9,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204012,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 4,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204013,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 5,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204014,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204015,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 8,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204016,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 4,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204017,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204018,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204019,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 7,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204020,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 4,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204021,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204022,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 7,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204023,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 9,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204024,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 5,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204025,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204026,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204027,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 8,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204028,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 4,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204029,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204030,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 7,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204031,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 5
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204032,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        },
+        {
+          "extraItems": 4,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204033,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 3
+        },
+        {
+          "extraItems": 6,
+          "dimension": "minecraft:the_nether",
+          "seed": 20261204034,
+          "table": "minecraft:chests/bastion_bridge",
+          "originalRewardsPreserved": true,
+          "reopenAndBlockEntitySaveLoad": "PASS",
+          "distinctFoods": 4
+        }
+      ],
+      "status": "PASS",
+      "realWorldContainerFills": 1110,
+      "families": {
+        "bastion": 123,
+        "buried_treasure": 69,
+        "dungeon": 77,
+        "end_city": 121,
+        "mineshaft": 15,
+        "nether_fortress": 110,
+        "shipwreck": 111,
+        "underwater_ruins": 103,
+        "village": 91
+      },
+      "tableCount": 30
+    },
+    "security": {
+      "splitStack": true,
+      "legacyManualA": true,
+      "actualMinecart": true,
+      "status": "PASS",
+      "forgedSourceRejected": true,
+      "createPackageWorldSource": true,
+      "crossItemRejected": true,
+      "strippedMarkerNotTradeable": true,
+      "fullChestOriginalPreserved": true
+    },
+    "consumption": {
+      "receiptDidNotTeach": true,
+      "status": "PASS",
+      "realClientConsumption": true,
+      "item": "minecraft:cookie",
+      "personalKnowledge": true,
+      "noCookingXp": true
+    },
+    "chunk-reload": {
+      "foodPreserved": true,
+      "actualChunkUnloadEvent": true,
+      "lootTableConsumed": true,
+      "status": "PASS"
+    },
+    "restart": {
+      "consumedLootTableRetained": true,
+      "knowledgeRetained": true,
+      "status": "PASS",
+      "noXp": true
+    },
+    "transfer": {
+      "clientNetworkDrop": true,
+      "noXp": true,
+      "vanillaItemPickup": true,
+      "splitQuantityPreserved": true,
+      "scope": "fixture-minted sealed cookie; actual container rolls covered in separate main run",
+      "status": "PASS",
+      "realClients": 2,
+      "receiverNotTaughtByPickup": true,
+      "tradeRejected": true,
+      "sourceAndSignaturePreserved": true
+    },
+    "resource-reload": {
+      "actualServerReloadResources": true,
+      "status": "PASS",
+      "tables": 30,
+      "persistedContainerUnchanged": true,
+      "publicTradingStillDisabled": true
+    },
+    "runtime-pools": {
+      "unavailableOrNonEdible": [],
+      "pools": {
+        "end": {
+          "configured": 24,
+          "registeredEdible": 24
+        },
+        "nether": {
+          "configured": 21,
+          "registeredEdible": 21
+        },
+        "ocean": {
+          "configured": 42,
+          "registeredEdible": 42
+        },
+        "overworld": {
+          "configured": 337,
+          "registeredEdible": 337
+        },
+        "underground": {
+          "configured": 4,
+          "registeredEdible": 4
+        }
+      }
+    }
+  },
+  "mainProcesses": [
+    {
+      "epoch": 1,
+      "serverExit": 0,
+      "clientExit": [
+        0
+      ],
+      "failure": false
+    },
+    {
+      "epoch": 2,
+      "serverExit": 0,
+      "clientExit": [
+        0
+      ],
+      "failure": false
+    }
+  ],
+  "transferProcesses": [
+    {
+      "epoch": "transfer",
+      "serverExit": 0,
+      "clients": 2,
+      "clientExit": [
+        0,
+        0
+      ],
+      "failure": false
+    }
+  ],
+  "scope": "New isolated loopback worlds/26 original JAR; no owner world; cases are placed containers using real loot tables, not naturally found structures. No raw player/world/key data."
+}
