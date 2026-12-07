@@ -1,0 +1,48 @@
+{
+  "sourceCatalogSha256": "3afb5c751a9a338daa1ccd2a21a01fcaa4ca0861a780cebefbb35d6e81182a23",
+  "minersJarSha256": "a335a6d61b87b9656584ea003972d98f3044e6a90e54627a527f0f5ef52f0ae3",
+  "underground": [
+    {
+      "registryId": "miners_delight:bat_rolls",
+      "recipeId": "minersdelight:cooking/bat_rolls",
+      "ingredient": "miners_delight:bat_wing",
+      "source": "bat knife-loot source"
+    },
+    {
+      "registryId": "miners_delight:bat_soup",
+      "recipeId": "minersdelight:cooking/bat_soup",
+      "ingredient": "miners_delight:bat_wing",
+      "source": "bat knife-loot source"
+    },
+    {
+      "registryId": "miners_delight:cave_soup",
+      "recipeId": "minersdelight:cooking/cave_soup",
+      "ingredient": "miners_delight:cave_carrot",
+      "source": "underground feature height <=48, air on base_stone_overworld"
+    },
+    {
+      "registryId": "miners_delight:insect_stew",
+      "recipeId": "minersdelight:cooking/insect_stew",
+      "ingredient": "miners_delight:arthropod",
+      "source": "cave spider knife-loot source"
+    }
+  ],
+  "excludedBarrierOnlyRecipes": [
+    "crabbersdelight:clam_chowder",
+    "crabbersdelight:seafood_gumbo",
+    "brewinandchewin:scarlet_pierogi"
+  ],
+  "poolSizes": {
+    "overworld": 337,
+    "ocean": 42,
+    "nether": 21,
+    "end": 24,
+    "underground": 4
+  },
+  "excludedThemeCandidates": {
+    "miners_delight:glow_ink_pasta": "Existing geography ocean retained; not silently moved to ordinary mineshaft branch",
+    "miners_delight:pasta_with_veggieballs": "Alternative vegan_patty source not proved here",
+    "miners_delight:takoyaki": "Tentacle alternatives are not exclusively subterranean"
+  },
+  "note": "Underground is an ingredient/source theme, not a fifth encyclopedia geography. Mineshaft ordinary branch excludes themed subset. No catalog changes."
+}

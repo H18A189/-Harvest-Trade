@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "status": "PASS within recorded scope",
+  "platform": "Minecraft 1.20.1 / Forge 47.4.28 / Java17 / Create6.0.8",
+  "sourceCommit": "16b1a7a",
+  "power": "diagnostic setSpeed +/-128 RPM; real block entities, world ticks, recipes and hopper transfers",
+  "supplementOnly": true,
+  "cases": [
+    {
+      "name": "crafter_four_control",
+      "status": "PASS",
+      "observedPhases": [
+        "ACCEPTING",
+        "CRAFTING",
+        "EXPORTING",
+        "IDLE",
+        "WAITING"
+      ],
+      "outputViaVanillaHopper": 1,
+      "crafterBlocks": 4,
+      "ingredients": 4,
+      "inputHoppersObservedEmptyAfterTransfer": 4
+    },
+    {
+      "name": "pot_hopper_positive",
+      "status": "PASS",
+      "inputViaTopHopper": true,
+      "manualOwner": false,
+      "heatThroughUnmodifiedHopperConductorTag": true,
+      "outputViaVanillaHopper": 1,
+      "nativeRecipe": "farmersdelight:cooking/vegetable_soup",
+      "bowlsViaSideHopper": true
+    },
+    {
+      "name": "pot_hopper_protected_blocked",
+      "status": "PASS",
+      "inputHopperEmptied": true,
+      "worldTicks": 420,
+      "threeInputsUnconsumed": true,
+      "manualOwner": false,
+      "forbiddenOutput": 0,
+      "nativeRecipe": "farmersdelight:cooking/beef_stew"
+    },
+    {
+      "name": "mixer_permitted_fluid_output",
+      "status": "PASS",
+      "inputViaVanillaHopper": "minecraft:gravel",
+      "restrictedLavaRecipeStillAbsent": true,
+      "waterInputMb": 100,
+      "waterOutputMb": 50
+    }
+  ]
+}

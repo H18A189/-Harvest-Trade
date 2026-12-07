@@ -16,7 +16,8 @@
     "BoardMixin",
     "OutputMixin",
     "SkilletMixin",
-    "PotRemovalMixin"
+    "PotRemovalMixin",
+    "LootFillMixin"
   ],
   "injectors": {
     "defaultRequire": 1

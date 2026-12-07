@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "status": "single_trial_idle_dedicated_comparison",
+  "sourcePolicy": "clean summaries only; raw logs/worlds/session files remain local",
+  "dedicated": [
+    {
+      "arm": "baseline",
+      "environment": {
+        "logicalCpuCount": 16,
+        "physicalMemoryBytes": 17125429248,
+        "otherJavaProcessCountBeforeLaunch": 0
+      },
+      "workload": "new flat seed 20261204, view/simulation distance 2, no players, 90 seconds idle after Done",
+      "sparkInBothArms": true,
+      "startupSeconds": 31.625,
+      "steadySecondsRequested": 90,
+      "exitCode": 0,
+      "rssPeakBytes": 1761947648,
+      "rssSteadyMeanBytes": 1719055813,
+      "heapCommittedKiB": 1256448,
+      "heapUsedKiB": 848308,
+      "consoleMetrics": [
+        "[22:12:58] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] TPS from last 5s, 10s, 1m, 5m, 15m:",
+        "[22:12:58] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?]  20.0, 20.0, 20.0, 20.0, 20.0",
+        "[22:12:58] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] ",
+        "[22:12:58] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:",
+        "[22:12:58] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?]  1.9/79.1/79.1/79.1;  1.9/79.1/79.1/79.1",
+        "[22:12:58] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] CPU usage from last 10s, 1m, 15m:",
+        "[22:14:28] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] TPS from last 5s, 10s, 1m, 5m, 15m:",
+        "[22:14:28] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?]  *20.0, 20.0, 20.0, *20.0, *20.0",
+        "[22:14:28] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] ",
+        "[22:14:28] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:",
+        "[22:14:29] [Server thread/INFO] [minecraft/MinecraftServer]: Dim minecraft:overworld (minecraft:overworld): Mean tick time: 0,587 ms. Mean TPS: 20,000",
+        "[22:14:29] [Server thread/INFO] [minecraft/MinecraftServer]: Dim minecraft:the_nether (minecraft:the_nether): Mean tick time: 0,014 ms. Mean TPS: 20,000",
+        "[22:14:29] [Server thread/INFO] [minecraft/MinecraftServer]: Dim minecraft:the_end (minecraft:the_end): Mean tick time: 0,007 ms. Mean TPS: 20,000",
+        "[22:14:29] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 0,646 ms. Mean TPS: 20,000",
+        "[22:14:29] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?]  0.5/0.6/1.0/1.4;  0.5/0.6/0.9/7.2",
+        "[22:14:29] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] ",
+        "[22:14:29] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] CPU usage from last 10s, 1m, 15m:"
+      ],
+      "commands": [
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "time set noon",
+        "weather clear",
+        "spark tps",
+        "spark tps",
+        "forge tps",
+        "stop"
+      ],
+      "fps": null,
+      "fpsReason": "dedicated server; no rendered client",
+      "limits": [
+        "one sequential trial per arm",
+        "warm OS/library caches",
+        "idle server only; no survival/player/machine workload",
+        "no claim of gameplay performance or final compatibility",
+        "ordinary non-Java background apps were not closed"
+      ],
+      "diagnostics": {
+        "errorLineCount": 15,
+        "sharedBaselineErrors": [
+          "harness empty flat generator-settings: No key layers (fallback world generated)",
+          "five Cultural Delights loot table parse errors",
+          "eight recipe parse errors (missing item/fluid)",
+          "sob:get_prickly_pear advancement unknown item"
+        ],
+        "newOptimizationCrashObserved": false
+      }
+    },
+    {
+      "arm": "optimized",
+      "environment": {
+        "logicalCpuCount": 16,
+        "physicalMemoryBytes": 17125429248,
+        "otherJavaProcessCountBeforeLaunch": 0
+      },
+      "workload": "new flat seed 20261204, view/simulation distance 2, no players, 90 seconds idle after Done",
+      "sparkInBothArms": true,
+      "startupSeconds": 26.484,
+      "steadySecondsRequested": 90,
+      "exitCode": 0,
+      "rssPeakBytes": 1579671552,
+      "rssSteadyMeanBytes": 1523017963,
+      "heapCommittedKiB": 1091584,
+      "heapUsedKiB": 372736,
+      "consoleMetrics": [
+        "[22:15:07] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] TPS from last 5s, 10s, 1m, 5m, 15m:",
+        "[22:15:07] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?]  20.0, 20.0, 20.0, 20.0, 20.0",
+        "[22:15:07] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] ",
+        "[22:15:07] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:",
+        "[22:15:07] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?]  2.3/30.6/77.1/77.1;  2.3/30.6/77.1/77.1",
+        "[22:15:07] [spark-worker-pool-1-thread-1/INFO] [minecraft/MinecraftServer]: [?] CPU usage from last 10s, 1m, 15m:",
+        "[22:16:38] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] TPS from last 5s, 10s, 1m, 5m, 15m:",
+        "[22:16:38] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?]  *20.0, 20.0, 20.0, *20.0, *20.0",
+        "[22:16:38] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] ",
+        "[22:16:38] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] Tick durations (min/med/95%ile/max ms) from last 10s, 1m:",
+        "[22:16:38] [Server thread/INFO] [minecraft/MinecraftServer]: Dim minecraft:overworld (minecraft:overworld): Mean tick time: 0,553 ms. Mean TPS: 20,000",
+        "[22:16:38] [Server thread/INFO] [minecraft/MinecraftServer]: Dim minecraft:the_end (minecraft:the_end): Mean tick time: 0,010 ms. Mean TPS: 20,000",
+        "[22:16:38] [Server thread/INFO] [minecraft/MinecraftServer]: Dim minecraft:the_nether (minecraft:the_nether): Mean tick time: 0,013 ms. Mean TPS: 20,000",
+        "[22:16:38] [Server thread/INFO] [minecraft/MinecraftServer]: Overall: Mean tick time: 0,608 ms. Mean TPS: 20,000",
+        "[22:16:38] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?]  0.5/0.6/1.2/2.1;  0.5/0.6/1.2/9.0",
+        "[22:16:38] [spark-worker-pool-1-thread-3/INFO] [minecraft/MinecraftServer]: [?] CPU usage from last 10s, 1m, 15m:"
+      ],
+      "commands": [
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "time set noon",
+        "weather clear",
+        "spark tps",
+        "spark tps",
+        "forge tps",
+        "stop"
+      ],
+      "fps": null,
+      "fpsReason": "dedicated server; no rendered client",
+      "limits": [
+        "one sequential trial per arm",
+        "warm OS/library caches",
+        "idle server only; no survival/player/machine workload",
+        "no claim of gameplay performance or final compatibility",
+        "ordinary non-Java background apps were not closed"
+      ],
+      "diagnostics": {
+        "errorLineCount": 15,
+        "sharedBaselineErrors": [
+          "harness empty flat generator-settings: No key layers (fallback world generated)",
+          "five Cultural Delights loot table parse errors",
+          "eight recipe parse errors (missing item/fluid)",
+          "sob:get_prickly_pear advancement unknown item"
+        ],
+        "newOptimizationCrashObserved": false
+      }
+    }
+  ],
+  "client": [
+    {
+      "arm": "baseline",
+      "playerJoinedDedicated": true,
+      "serverExitCode": 0,
+      "guiObserved": true,
+      "fps": null,
+      "fpsReason": "set only from an observed GUI; smoke is not a controlled FPS benchmark",
+      "clientRendererLines": [
+        "[22:17:44] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.1 build 7"
+      ],
+      "limits": "single F3 snapshot; not averaged benchmark",
+      "worldVisible": true,
+      "windowTitle": "Minecraft Forge 1.20.1 Multiplayer (3rd-party Server)",
+      "observedFps": 57,
+      "fpsCap": 60,
+      "renderDistance": 2,
+      "displayPixels": [
+        854,
+        480
+      ],
+      "gpu": "AMD Radeon RX 5600 XT",
+      "cpu": "AMD Ryzen 7 2700 Eight-Core Processor",
+      "coordinates": [
+        -4.5,
+        -60.0,
+        5.5
+      ],
+      "facing": "south",
+      "closedVia": "Alt+F4",
+      "clientExitCode": 0
+    },
+    {
+      "arm": "optimized",
+      "playerJoinedDedicated": true,
+      "serverExitCode": 0,
+      "guiObserved": true,
+      "fps": null,
+      "fpsReason": "set only from an observed GUI; smoke is not a controlled FPS benchmark",
+      "clientRendererLines": [
+        "[22:19:29] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 84 options available, 0 override(s) found",
+        "[22:19:29] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Searching for graphics cards...",
+        "[22:19:29] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=AMD, name=AMD Radeon RX 5600 XT, version=DriverVersion=32.0.21045.29003]",
+        "[22:19:39] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.1 build 7",
+        "[22:19:39] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Vendor: ATI Technologies Inc.",
+        "[22:19:39] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Renderer: AMD Radeon RX 5600 XT",
+        "[22:19:39] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Version: 4.6.0 Core Profile Context 26.11.2.261112",
+        "[22:19:54] [Render thread/ERROR] [Embeddium-MixinTaintDetector/]: Mod mixin into Embeddium internals detected. This instance is now tainted. The Embeddium team does not provide any guarantee of support for issues encountered while such mods are installed.",
+        "[22:19:54] [Render thread/WARN] [Embeddium-MixinTaintDetector/]: Mod(s) [diegesis] are modifying Embeddium class me.jellysquid.mods.sodium.client.world.WorldSlice, which may cause instability.",
+        "[22:19:54] [Render thread/WARN] [Embeddium-MixinTaintDetector/]: Mod(s) [diegesis] are modifying Embeddium class me.jellysquid.mods.sodium.client.render.chunk.compile.pipeline.BlockOcclusionCache, which may cause instability."
+      ],
+      "limits": "single F3 snapshot; spawn/camera not aligned; not averaged benchmark",
+      "worldVisible": true,
+      "windowTitle": "Minecraft Forge 1.20.1 Multiplayer (3rd-party Server)",
+      "observedFps": 59,
+      "fpsCap": 60,
+      "renderDistance": 2,
+      "displayPixels": [
+        854,
+        480
+      ],
+      "renderer": "Embeddium Renderer 0.3.31+mc1.20.1",
+      "coordinates": [
+        -1.5,
+        -60.0,
+        -9.5
+      ],
+      "facing": "south, camera differs from baseline",
+      "closedVia": "Alt+F4",
+      "clientExitCode": 0
+    }
+  ],
+  "interpretation": {
+    "causalSpeedupProven": false,
+    "fpsComparisonValid": false,
+    "reasons": [
+      "one sequential trial and warm caches",
+      "idle server workload only",
+      "heap not normalized by full GC",
+      "FPS capped at 60; single snapshots and different spawn/camera"
+    ],
+    "importantCompatibilityWarning": "Embeddium runtime reports Diegesis mixins into WorldSlice and BlockOcclusionCache; tainted renderer, no support guarantee; world entry succeeded but sustained compatibility unproven"
+  }
+}

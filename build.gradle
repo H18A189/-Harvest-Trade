@@ -127,3 +127,7 @@ tasks.register('verifyEncyclopediaResources', JavaExec) {
     mainClass = 'harvesttrade.encyclopedia.EncyclopediaResourcesTest'
 }
 tasks.named('check').configure { dependsOn tasks.named('verifyEncyclopediaResources') }
+
+// Independent deterministic selection tests for regional chest additions.
+tasks.register("verifyRegionalLoot", JavaExec) { dependsOn tasks.named("testClasses"); classpath = sourceSets.test.runtimeClasspath; mainClass = "harvesttrade.loot.LootSelectionTest" }
+tasks.named("check").configure { dependsOn tasks.named("verifyRegionalLoot") }

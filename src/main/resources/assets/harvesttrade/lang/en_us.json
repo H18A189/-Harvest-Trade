@@ -120,7 +120,7 @@
   "book.harvesttrade.flavor.beef_stew": "A slowly heated stew for a cool evening after a long working day.",
   "gui.harvesttrade.concept": "CONCEPT · not a gameplay feature",
   "cooking.harvesttrade.origin.0": "Verified manual cooking",
-  "cooking.harvesttrade.origin.1": "Allowed external production: grade C policy",
+  "cooking.harvesttrade.origin.1": "External C policy; origin not verified for trade",
   "cooking.harvesttrade.origin.2": "Unconfirmed origin",
   "cooking.harvesttrade.origin.3": "Invalid provenance data",
   "label.harvesttrade.crop_buyer": "Crop Buyer",
@@ -589,5 +589,6 @@
   "encyclopedia.harvesttrade.temperature": "Temperature level: %s",
   "encyclopedia.harvesttrade.keg_authorship": "Keg: drink to discover. Manual fluid authorship is not verified yet.",
   "encyclopedia.harvesttrade.fluid_in": "In: %s mB ",
-  "encyclopedia.harvesttrade.fluid_out": "Out: %s mB "
+  "encyclopedia.harvesttrade.fluid_out": "Out: %s mB ",
+  "cooking.harvesttrade.origin.4": "World loot — not accepted for trade"
 }

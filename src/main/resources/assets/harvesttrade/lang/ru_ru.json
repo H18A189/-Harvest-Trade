@@ -120,7 +120,7 @@
   "book.harvesttrade.flavor.beef_stew": "Медленно прогретое рагу для прохладного вечера после трудового дня.",
   "gui.harvesttrade.concept": "КОНЦЕПТ · не игровая функция",
   "cooking.harvesttrade.origin.0": "Подтверждено ручное приготовление",
-  "cooking.harvesttrade.origin.1": "Разрешённое внешнее производство: политика C",
+  "cooking.harvesttrade.origin.1": "Внешнее производство C; происхождение для торговли не подтверждено",
   "cooking.harvesttrade.origin.2": "Происхождение не подтверждено",
   "cooking.harvesttrade.origin.3": "Недействительные данные происхождения",
   "label.harvesttrade.crop_buyer": "Скупщик урожая",
@@ -589,5 +589,6 @@
   "encyclopedia.harvesttrade.temperature": "Уровень температуры: %s",
   "encyclopedia.harvesttrade.keg_authorship": "Бочонок: изучение при употреблении. Ручное авторство жидкости пока не подтверждается.",
   "encyclopedia.harvesttrade.fluid_in": "Вход: %s mB ",
-  "encyclopedia.harvesttrade.fluid_out": "Выход: %s mB "
+  "encyclopedia.harvesttrade.fluid_out": "Выход: %s mB ",
+  "cooking.harvesttrade.origin.4": "Найдено в мире — не принимается Кулинаром"
 }
