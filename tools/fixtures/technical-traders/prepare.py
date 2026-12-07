@@ -32,5 +32,5 @@ for profile in ['server','client-a','client-b']:
 server=w/'server';(server/'eula.txt').write_text('eula=true\n')
 if not (server/'server.properties').exists():(server/'server.properties').write_text('server-ip=127.0.0.1\nserver-port=25593\nonline-mode=false\nlevel-name=HTTechnicalNew\nlevel-seed=20261207\nlevel-type=minecraft:flat\ngenerate-structures=false\nview-distance=3\nsimulation-distance=3\nspawn-protection=0\nmax-tick-time=120000\n')
 if not (server/'libraries').exists():subprocess.run(['cmd','/c','mklink','/J',str(server/'libraries'),str(r/'work/ency13-server/libraries')],check=True,stdout=subprocess.DEVNULL)
-s=(repo/'tools/fixtures/regional-loot/launch_client.py').read_text('utf-8').replace('-Dhtloot.root=','-Dhttech.root=').replace('127.0.0.1:25594','127.0.0.1:25593');(w/'launch_client.py').write_text(s,'utf-8')
+s=(repo/'tools/fixtures/regional-loot/launch_client.py').read_text('utf-8').replace('-Dhtloot.root=','-Dhttech.root=').replace('127.0.0.1:25594','127.0.0.1:25593').replace("'-Xmx2G', '-Xms512M'", "'-Xmx2G', '-Xms512M', '-Dfml.readTimeout=120'");(w/'launch_client.py').write_text(s,'utf-8')
 print('prepared separate helper and29-mod profiles')

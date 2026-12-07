@@ -9,15 +9,16 @@ for mode in ['main','restart','optional']:
   f=(w/name).open('w',encoding='utf-8');logs.append(f);return f
  for who in ['a','b']:
   for name in ['stop.txt','action.json','ready.json','go.json','sent.json','portrait.txt']:(w/('client-'+who)/name).unlink(missing_ok=True)
- args=[str(java),'-Xms256M','-Xmx2G','-Dhttech.root='+str(w)]
+ args=[str(java),'-Xms256M','-Xmx2G','-Dfml.readTimeout=120','-Dhttech.root='+str(w)]
  if mode!='main':args+=['-Dhttech.'+mode+'=true']
+ if mode=='main' and (w/'resume-matrix.txt').exists():args+=['-Dhttech.resumeMatrix=true']
  args+=['@libraries/net/minecraftforge/forge/1.20.1-47.4.28/win_args.txt','nogui']
  server=subprocess.Popen(args,cwd=directory,stdin=subprocess.PIPE,stdout=log('server-'+mode+'.log'),stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW);start=time.monotonic()
  try:
   while time.monotonic()-start<600:
    text=(w/('server-'+mode+'.log')).read_text('utf-8',errors='replace')
    if 'Done (' in text and not launched and mode!='optional':
-    for who in ['a','b']:children.append(subprocess.Popen([sys.executable,str(w/'launch_client.py'),str(r),who,str(w)],stdout=log('client-'+who+'-'+mode+'.log'),stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW));time.sleep(3)
+    for who in ['a','b']:children.append(subprocess.Popen([sys.executable,str(w/'launch_client.py'),str(r),who,str(w)],stdout=log('client-'+who+'-'+mode+'.log'),stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW));time.sleep(20)
     launched=True
    if server.poll() is not None or (w/'stop-server.txt').exists():break
    time.sleep(2)

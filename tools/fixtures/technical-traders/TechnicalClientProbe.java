@@ -12,5 +12,5 @@ public final class TechnicalClientProbe {
   if(name.equals("emerald")){for(int n=0;n<10;n++)m.getConnection().send(new net.minecraft.network.protocol.game.ServerboundSelectTradePacket(0));}
   else for(int n=0;n<(name.equals("replay")?10:1);n++){if(packet instanceof Mentor.Buy buy)Mentor.CHANNEL.sendToServer(buy);else harvesttrade.trading.BuyerProtocol.CHANNEL.sendToServer(packet);}
   Files.writeString(dir.resolve("sent.json"),"{\"stage\":"+stage+"}");sent=true;
- }catch(Throwable failure){try{Files.writeString(m.gameDirectory.toPath().resolve("client-failure.txt"),failure.toString());}catch(Exception ignored){}m.stop();}}
+ }catch(NoSuchFileException retryNextTick){return;}catch(Throwable failure){try{Files.writeString(m.gameDirectory.toPath().resolve("client-failure.txt"),failure.toString());}catch(Exception ignored){}m.stop();}}
 }

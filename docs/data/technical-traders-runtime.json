@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "version": "0.2.15-alpha",
   "baseCommit": "1d35b8de3c84dadab6e18ce72b99bf528cbd1a2e",
-  "jarSha256": "0c15a8cc7e90287e776eba1a721e7388cfc11112e6577349be6def8768e3f729",
+  "jarSha256": "132e847c3bc04022c84702e922ca1c830ae70729c9fd137cc8aa0931f87f3fdc",
   "testedAndOutputJarIdentical": true,
   "helperClassesInOutput": false,
   "processes": [
@@ -34,15 +34,17 @@
   ],
   "results": {
     "complete": {
-      "cases": 20,
+      "realClients": 2,
       "status": "PASS",
       "aiAssignedProfessions": 3,
-      "realClients": 2
+      "cases": 20,
+      "resumedCases": 6
     },
     "structure-audit": {
-      "status": "PASS",
       "oldOffersHiddenAndPreserved": true,
+      "freshDefaultOffersRetained": 3,
       "restrictedProducersAbsent": true,
+      "status": "PASS",
       "aiProfessions": [
         "mentor",
         "andesite_worker",
@@ -50,385 +52,385 @@
         "brassworker",
         "crop"
       ],
-      "ordinaryFarmerUnaffected": true,
-      "bearingAndShaftCraftable": true
+      "bearingAndShaftCraftable": true,
+      "ordinaryFarmerUnaffected": true
     },
     "results": {
-      "source": "real client open/interact and network buy packets",
       "status": "PASS through completed cases",
       "cases": [
         {
-          "realClients": 2,
-          "status": "PASS",
+          "actors": [
+            {
+              "coins": 975,
+              "productCount": 1,
+              "product": "create:mechanical_harvester"
+            },
+            {
+              "coins": 975,
+              "productCount": 1,
+              "product": "create:mechanical_harvester"
+            }
+          ],
           "case": "harvester",
-          "actors": [
-            {
-              "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
-            },
-            {
-              "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
-            }
-          ]
+          "status": "PASS",
+          "realClients": 2
         },
         {
-          "realClients": 2,
-          "status": "PASS",
+          "actors": [
+            {
+              "coins": 985,
+              "productCount": 1,
+              "product": "create:mechanical_plough"
+            },
+            {
+              "coins": 985,
+              "productCount": 1,
+              "product": "create:mechanical_plough"
+            }
+          ],
           "case": "plough",
-          "actors": [
-            {
-              "product": "create:mechanical_plough",
-              "productCount": 1,
-              "coins": 985
-            },
-            {
-              "product": "create:mechanical_plough",
-              "productCount": 1,
-              "coins": 985
-            }
-          ]
+          "status": "PASS",
+          "realClients": 2
         },
         {
-          "realClients": 2,
-          "status": "PASS",
+          "actors": [
+            {
+              "coins": 950,
+              "productCount": 1,
+              "product": "create:millstone"
+            },
+            {
+              "coins": 950,
+              "productCount": 1,
+              "product": "create:millstone"
+            }
+          ],
           "case": "millstone",
-          "actors": [
-            {
-              "product": "create:millstone",
-              "productCount": 1,
-              "coins": 950
-            },
-            {
-              "product": "create:millstone",
-              "productCount": 1,
-              "coins": 950
-            }
-          ]
+          "status": "PASS",
+          "realClients": 2
         },
         {
-          "realClients": 2,
-          "status": "PASS",
+          "actors": [
+            {
+              "coins": 960,
+              "productCount": 1,
+              "product": "create:mechanical_bearing"
+            },
+            {
+              "coins": 960,
+              "productCount": 1,
+              "product": "create:mechanical_bearing"
+            }
+          ],
           "case": "bearing",
-          "actors": [
-            {
-              "product": "create:mechanical_bearing",
-              "productCount": 1,
-              "coins": 960
-            },
-            {
-              "product": "create:mechanical_bearing",
-              "productCount": 1,
-              "coins": 960
-            }
-          ]
+          "status": "PASS",
+          "realClients": 2
         },
         {
-          "realClients": 2,
-          "status": "PASS",
+          "actors": [
+            {
+              "coins": 920,
+              "productCount": 1,
+              "product": "create:windmill_bearing"
+            },
+            {
+              "coins": 920,
+              "productCount": 1,
+              "product": "create:windmill_bearing"
+            }
+          ],
           "case": "windmill",
-          "actors": [
-            {
-              "product": "create:windmill_bearing",
-              "productCount": 1,
-              "coins": 920
-            },
-            {
-              "product": "create:windmill_bearing",
-              "productCount": 1,
-              "coins": 920
-            }
-          ]
+          "status": "PASS",
+          "realClients": 2
         },
         {
-          "realClients": 2,
-          "status": "PASS",
+          "actors": [
+            {
+              "coins": 996,
+              "productCount": 1,
+              "product": "create:white_sail"
+            },
+            {
+              "coins": 996,
+              "productCount": 1,
+              "product": "create:white_sail"
+            }
+          ],
           "case": "sail",
-          "actors": [
-            {
-              "product": "create:white_sail",
-              "productCount": 1,
-              "coins": 996
-            },
-            {
-              "product": "create:white_sail",
-              "productCount": 1,
-              "coins": 996
-            }
-          ]
+          "status": "PASS",
+          "realClients": 2
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "sail_frame",
           "actors": [
             {
+              "coins": 998,
               "product": "create:sail_frame",
-              "productCount": 1,
-              "coins": 998
+              "productCount": 1
             },
             {
+              "coins": 998,
               "product": "create:sail_frame",
-              "productCount": 1,
-              "coins": 998
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "glue",
           "actors": [
             {
+              "coins": 988,
               "product": "create:super_glue",
-              "productCount": 1,
-              "coins": 988
+              "productCount": 1
             },
             {
+              "coins": 988,
               "product": "create:super_glue",
-              "productCount": 1,
-              "coins": 988
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "slicer",
           "actors": [
             {
+              "coins": 900,
               "product": "sliceanddice:slicer",
-              "productCount": 1,
-              "coins": 900
+              "productCount": 1
             },
             {
+              "coins": 900,
               "product": "sliceanddice:slicer",
-              "productCount": 1,
-              "coins": 900
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "poor",
           "actors": [
             {
+              "coins": 1,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1
+              "productCount": 0
             },
             {
+              "coins": 1,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1
+              "productCount": 0
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "full",
           "actors": [
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             },
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "hotbar",
           "actors": [
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
+              "productCount": 1
             },
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "partial",
           "actors": [
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 64,
-              "coins": 975
+              "productCount": 64
             },
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 64,
-              "coins": 975
+              "productCount": 64
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "replay",
           "actors": [
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
+              "productCount": 1
             },
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "forged",
           "actors": [
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             },
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "stale",
           "actors": [
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             },
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "emerald",
           "actors": [
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             },
             {
+              "coins": 1000,
               "product": "create:mechanical_harvester",
-              "productCount": 0,
-              "coins": 1000
+              "productCount": 0
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "mentor",
           "actors": [
             {
+              "coins": 980,
               "product": "farmersdelight:cutting_board",
-              "productCount": 1,
-              "coins": 980
+              "productCount": 1
             },
             {
+              "coins": 980,
               "product": "farmersdelight:cutting_board",
-              "productCount": 1,
-              "coins": 980
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "crop",
-          "actors": []
+          "actors": [],
+          "realClients": 2,
+          "status": "PASS"
         },
         {
-          "realClients": 2,
-          "status": "PASS",
           "case": "harvester",
           "actors": [
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
+              "productCount": 1
             },
             {
+              "coins": 975,
               "product": "create:mechanical_harvester",
-              "productCount": 1,
-              "coins": 975
+              "productCount": 1
             }
-          ]
+          ],
+          "realClients": 2,
+          "status": "PASS"
         }
-      ]
+      ],
+      "source": "real client open/interact and network buy packets"
     },
     "restart": {
-      "realClients": 2,
-      "status": "PASS",
       "harvesterEach": 1,
       "marketRetained": true,
-      "coinsEach": 975
+      "coinsEach": 975,
+      "realClients": 2,
+      "status": "PASS"
     },
     "optional": {
-      "status": "PASS",
+      "noExtraRestrictions": true,
       "dedicatedWithoutCBV": true,
-      "noExtraRestrictions": true
+      "status": "PASS"
     },
     "sail": {
-      "paintedBlock": "create:red_sail",
       "status": "PASS",
       "serverNativeUseAndDestroy": true,
       "whiteSailDrops": 1,
       "registeredSailItems": [
         "create:white_sail"
-      ]
+      ],
+      "paintedBlock": "create:red_sail"
     }
   },
   "supplyRestrictions": {
     "removed": [
-      "create:crafting/kinetics/sail_frame_from_conversion",
-      "create:crafting/kinetics/white_sail_from_conversion",
-      "farmersdelight:cooking_pot",
+      "brewinandchewin:keg",
+      "fruitsdelight:durian_upper_to_bowl",
+      "create:crafting/kinetics/super_glue",
+      "farmersdelight:skillet",
+      "create:crafting/kinetics/windmill_bearing",
+      "create:crafting/kinetics/millstone",
+      "farmersdelight:cutting_board",
+      "create:crafting/kinetics/white_sail",
       "create:crafting/kinetics/mechanical_harvester",
       "farmersdelight:stove",
-      "farmersdelight:skillet",
-      "farmersdelight:cutting_board",
-      "create:crafting/kinetics/windmill_bearing",
-      "brewinandchewin:keg",
-      "sliceanddice:slicer",
-      "create:crafting/kinetics/white_sail",
-      "create:crafting/kinetics/super_glue",
-      "create:crafting/kinetics/mechanical_plough",
       "minecraft:bowl",
-      "fruitsdelight:durian_upper_to_bowl",
+      "create:crafting/kinetics/sail_frame_from_conversion",
+      "create:crafting/kinetics/white_sail_from_conversion",
+      "create:crafting/kinetics/mechanical_plough",
+      "farmersdelight:cooking_pot",
       "fruitsdelight:durian_lower_to_bowl",
-      "create:crafting/kinetics/millstone"
+      "sliceanddice:slicer"
     ],
     "requires_review": [],
     "remaining": 5414
@@ -440,5 +442,52 @@
     "Sail uses native server block interaction/destruction, not a human mouse action",
     "Optional profile checked on dedicated only",
     "Full natural Stoneholm worldgen and other optional mod combinations not certified"
-  ]
+  ],
+  "gameplayCommit": "f5972b2075aca6a91de92e43e0225b4820cb44f8",
+  "finalMatrixSegments": [
+    6,
+    14
+  ],
+  "sameGameplayJarAcrossSegments": true,
+  "fixtureRaceFixedWithoutGameplayChange": true,
+  "restartLoginRetry": {
+    "firstAttempt": "incomplete: second client disconnected during login; no PASS asserted",
+    "retry": "same saved world and gameplay JAR; clients launched 20 seconds apart; fml.readTimeout=120 on test JVMs",
+    "cause": "not conclusively established"
+  },
+  "screenshots": [
+    {
+      "file": "docs/images/technical-npcs.png",
+      "type": "actual_game_capture",
+      "gameplayCommit": "f5972b2",
+      "sha256": "e96b25bbd5fa666d3d71faa8facd2d6989f4aa15247886dcf4a033352c8f573a"
+    },
+    {
+      "file": "docs/images/technical-harvester.png",
+      "type": "actual_game_capture",
+      "gameplayCommit": "f5972b2",
+      "sha256": "79f2513fb28377b927a34ab1a52e4b3e12a9c286fe285bc28df109b0004ee151"
+    },
+    {
+      "file": "docs/images/technical-windmill.png",
+      "type": "actual_game_capture",
+      "gameplayCommit": "0b04cbe",
+      "sha256": "7ce3691b23b19416a37909948b76a3a325f19675428aeebf64ad4ca93e769510"
+    },
+    {
+      "file": "docs/images/technical-slicer.png",
+      "type": "actual_game_capture",
+      "gameplayCommit": "f5972b2",
+      "sha256": "430ac2ae64cf92f1b088cefe762550ee8d00881d3f9c225d1bcf4a3363085cd5"
+    }
+  ],
+  "discardedCapture": {
+    "file": "technical-windmill.png",
+    "finalRunDimensions": [
+      1,
+      1
+    ],
+    "published": false,
+    "replacement": "Earlier real capture; unchanged UI; clearly captioned"
+  }
 }
