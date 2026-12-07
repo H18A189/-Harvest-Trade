@@ -141,6 +141,13 @@ public final class VillageBuyerSpawner {
                 && chunk.getBlockState(position).getValue(TradingScalesBlock.MARKET);
     }
 
+    /** Existing official village only; never creates a market for an extra workstation. */
+    public static BlockPos marketNear(ServerLevel level,BlockPos position,int radius) {
+        if(!Level.OVERWORLD.equals(level.dimension()))return null;
+        var site=VillageBuyerData.get(level).nearestSite(position,radius);
+        return site!=null&&isMarketSite(level,site)?site:null;
+    }
+
     private static void ensureStall(ServerLevel level, StructureStart start, ResourceLocation structureId,
                                     Map<UUID, VillageStall.Search> pending) {
         ChunkPos startChunk = start.getChunkPos();

@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "platform": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.28",
+    "java": 17,
+    "create": "6.0.8"
+  },
+  "baselineManifest": "planned-core-no-numismatics.json",
+  "newThirdPartyFiles": [
+    {
+      "project": "Create: Better Villagers",
+      "projectId": "kS90mr4y",
+      "versionId": "82P3Yf7d",
+      "version": "1.3.2",
+      "file": "create_better_villagers-1.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/kS90mr4y/versions/82P3Yf7d/create_better_villagers-1.3.2.jar",
+      "sha256": "f02c3785908584a3589b0fc4a08a07fbf80e69cef8f509932f5d4359271dc21d",
+      "sha512": "b60d5188f13531482e67890c6da515ad9448bbe5bbe61c422adb7593cab4fedfcc686070e5c1507fa7312a68efcac19bfaaf090661f600719198f8a69677189b",
+      "officialSha512Verified": true,
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "license": {
+        "id": "LicenseRef-All-Rights-Reserved",
+        "name": "",
+        "url": null
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "LNytGWDc",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "9s6osm5g",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "KmyhssPl",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "project": "Underground Village, Stoneholm",
+      "projectId": "KmyhssPl",
+      "versionId": "I07aEBPp",
+      "version": "1.5.5",
+      "file": "underground_village-1.5.5.jar",
+      "url": "https://cdn.modrinth.com/data/KmyhssPl/versions/I07aEBPp/underground_village-1.5.5.jar",
+      "sha256": "5b31376676326e327dfd5cf08b45a93c0358f6996c12718c377a0fd17263fdbf",
+      "sha512": "c2f00457920d8eebf0b6a804b220940e730ac5272a8ed5d022f706b971351321a4f4e03630f3f87b8d98ff495082a61bb9cb9b5f6102d955e52219e23ac7e89d",
+      "officialSha512Verified": true,
+      "gameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "license": {
+        "id": "MIT",
+        "name": "MIT License",
+        "url": null
+      },
+      "dependencies": [
+        {
+          "version_id": null,
+          "project_id": "9s6osm5g",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ]
+    },
+    {
+      "project": "Cloth Config API",
+      "projectId": "9s6osm5g",
+      "versionId": "t8TXrZvZ",
+      "version": "11.1.136+forge",
+      "file": "cloth-config-11.1.136-forge.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef",
+      "officialSha512Verified": true,
+      "gameVersions": [
+        "1.20",
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "license": {
+        "id": "LGPL-3.0-only",
+        "name": "GNU Lesser General Public License v3.0 only",
+        "url": null
+      },
+      "dependencies": []
+    }
+  ],
+  "redistribution": "No third-party JAR included; optional isolated test profile only",
+  "registryProfiles": [
+    {
+      "profession": "create_better_villagers:andesite_worker",
+      "workstation": "create:basin"
+    },
+    {
+      "profession": "create_better_villagers:brassworker",
+      "workstation": "create:rotation_speed_controller"
+    },
+    {
+      "profession": "create_better_villagers:copperworker",
+      "workstation": "create:steam_engine"
+    }
+  ]
+}

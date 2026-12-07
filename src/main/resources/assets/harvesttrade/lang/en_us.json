@@ -590,5 +590,7 @@
   "encyclopedia.harvesttrade.keg_authorship": "Keg: drink to discover. Manual fluid authorship is not verified yet.",
   "encyclopedia.harvesttrade.fluid_in": "In: %s mB ",
   "encyclopedia.harvesttrade.fluid_out": "Out: %s mB ",
-  "cooking.harvesttrade.origin.4": "World loot — not accepted for trade"
+  "cooking.harvesttrade.origin.4": "World loot — not accepted for trade",
+  "trader.harvesttrade.equipment": "Equipment for your farm. Payment uses the HT wallet.",
+  "trader.harvesttrade.no_market": "A valid workstation and an existing official village market must be nearby."
 }

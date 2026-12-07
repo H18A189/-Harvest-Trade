@@ -54,6 +54,13 @@ final class VillageBuyerData extends SavedData {
     }
 
     @Nullable
+    BlockPos nearestSite(BlockPos position,int radius) {
+        return marketSites.values().stream().map(MarketSite::position)
+                .filter(p->p.distSqr(position)<=(double)radius*radius)
+                .min(java.util.Comparator.<BlockPos>comparingDouble(p->p.distSqr(position)).thenComparingLong(BlockPos::asLong)).orElse(null);
+    }
+
+    @Nullable
     UUID villageAt(BlockPos position) {
         return villagesByPosition.get(position);
     }

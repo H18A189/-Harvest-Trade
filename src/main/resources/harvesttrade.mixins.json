@@ -17,7 +17,8 @@
     "OutputMixin",
     "SkilletMixin",
     "PotRemovalMixin",
-    "LootFillMixin"
+    "LootFillMixin",
+    "ExternalTraderMixin"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -133,6 +133,7 @@ public final class Mentor {
     }
 
     static boolean access(ServerPlayer player, Villager villager) {
+        if(villager.getVillagerData().getProfession()!=JOB.get())return TraderAdapters.access(player,villager);
         if(!villager.isAlive() || villager.isBaby() || villager.isSleeping() || villager.getVillagerData().getProfession()!=JOB.get()
                 || !player.isAlive() || player.isSpectator() || player.level()!=villager.level() || player.distanceToSqr(villager)>64) return false;
         return villager.getBrain().getMemory(MemoryModuleType.JOB_SITE).filter(pos -> pos.dimension().equals(player.level().dimension())
@@ -140,14 +141,16 @@ public final class Mentor {
     }
 
     @SubscribeEvent public static void interact(PlayerInteractEvent.EntityInteract event) {
-        if(event.getHand()!=InteractionHand.MAIN_HAND || !(event.getTarget() instanceof Villager villager) || villager.getVillagerData().getProfession()!=JOB.get()) return;
+        if(!(event.getTarget() instanceof Villager villager) || villager.getVillagerData().getProfession()!=JOB.get() && TraderAdapters.profile(villager)==null) return;
+        if(event.getHand()!=InteractionHand.MAIN_HAND){event.setCanceled(true);event.setCancellationResult(InteractionResult.SUCCESS);return;}
         if(event.getEntity() instanceof ServerPlayer player && access(player,villager)) {
-            List<Offer> visible=offers.stream().filter(row -> row.tab().equals("supplies") && available(player,row)).toList();
+            var profile=TraderAdapters.profile(villager);
+            List<Offer> visible=(profile==null?offers:profile.offers()).stream().filter(row -> row.tab().equals("supplies") && available(player,row)).toList();
             long token=player.getRandom().nextLong();
-            NetworkHooks.openScreen(player,new SimpleMenuProvider((id,inv,p) -> new Menu(id,inv,villager,token,visible),Component.translatable("menu.harvesttrade.mentor")),buf -> {
+            NetworkHooks.openScreen(player,new SimpleMenuProvider((id,inv,p) -> new Menu(id,inv,villager,token,visible),profile==null?Component.translatable("menu.harvesttrade.mentor"):villager.getDisplayName()),buf -> {
                 buf.writeLong(token); buf.writeUtf(new Gson().toJson(visible),100000);
             });
-        }
+        } else if(event.getEntity() instanceof ServerPlayer player && TraderAdapters.profile(villager)!=null)player.displayClientMessage(Component.translatable("trader.harvesttrade.no_market"),true);
         event.setCanceled(true);event.setCancellationResult(InteractionResult.sidedSuccess(event.getLevel().isClientSide));
     }
 
@@ -192,13 +195,20 @@ public final class Mentor {
         public final long token;
         private final Player owner;
         private final Villager villager;
+        private final VillagerProfession profession;
+        private final TraderAdapters.Binding binding;
         public int nextSequence;
         private int expected;
         private final ContainerData data;
         public Menu(int id,Inventory inventory,FriendlyByteBuf buf){this(id,inventory,null,buf.readLong(),Arrays.asList(new Gson().fromJson(buf.readUtf(100000),Offer[].class)));}
         Menu(int id,Inventory inventory,Villager villager,long token){this(id,inventory,villager,token,offers);}
-        private Menu(int id,Inventory inventory,Villager villager,long token,List<Offer> rows){super(MENU.get(),id);this.rows=List.copyOf(rows);this.token=token;this.owner=inventory.player;this.villager=villager;data=new SimpleContainerData(6+rows.size());addDataSlots(data);}
-        @Override public boolean stillValid(Player player){return player==owner && (player.level().isClientSide || player instanceof ServerPlayer server && villager!=null && access(server,villager));}
+        private Menu(int id,Inventory inventory,Villager villager,long token,List<Offer> rows){super(MENU.get(),id);this.rows=List.copyOf(rows);this.token=token;this.owner=inventory.player;this.villager=villager;this.profession=villager==null?null:villager.getVillagerData().getProfession();this.binding=villager!=null&&TraderAdapters.profile(villager)!=null?TraderAdapters.binding((net.minecraft.server.level.ServerLevel)inventory.player.level(),villager):null;data=new SimpleContainerData(6+rows.size());addDataSlots(data);}
+        @Override public boolean stillValid(Player player){
+            if(player!=owner)return false;
+            if(player.level().isClientSide)return true;
+            return player instanceof ServerPlayer server && villager!=null && villager.getVillagerData().getProfession()==profession && access(server,villager)
+                    && (binding==null || binding.equals(TraderAdapters.binding(server.serverLevel(),villager)));
+        }
         @Override public ItemStack quickMoveStack(Player player,int slot){return ItemStack.EMPTY;}
         public int status(){return data.get(5);}
         public int rowStatus(int index){return data.get(6+index);}

@@ -36,8 +36,9 @@ public final class RecipeRestrictions {
                     Path file=FMLPaths.CONFIGDIR.get().resolve("harvesttrade-supply-restrictions.json");
                     Gson gson=new GsonBuilder().setPrettyPrinting().create();
                     if(!Files.exists(file)) Files.writeString(file,gson.toJson(new Config(true,List.of("minecraft:bowl","farmersdelight:cutting_board","farmersdelight:skillet","farmersdelight:cooking_pot","farmersdelight:stove","brewinandchewin:keg"),List.of(),List.of("minecraft:bowl","fruitsdelight:durian_lower_to_bowl","fruitsdelight:durian_upper_to_bowl"))));
-                    Config config=gson.fromJson(Files.readString(file),Config.class);
-                    Objects.requireNonNull(config.restrictedItems());Objects.requireNonNull(config.preserveRecipeIds());Objects.requireNonNull(config.disableRecipeIds());
+                    Config original=gson.fromJson(Files.readString(file),Config.class);
+                    Objects.requireNonNull(original.restrictedItems());Objects.requireNonNull(original.preserveRecipeIds());Objects.requireNonNull(original.disableRecipeIds());
+                    TraderAdapters.load();var restricted=new HashSet<>(original.restrictedItems());restricted.addAll(TraderAdapters.restrictedItems());Config config=new Config(original.enabled(),List.copyOf(restricted),original.preserveRecipeIds(),original.disableRecipeIds());
                     harvesttrade.production.ProductionControl.capture(manager,registries);
                     List<Recipe<?>> kept=new ArrayList<>();List<String> removed=new ArrayList<>(),review=new ArrayList<>();
                     for(Recipe<?> recipe:manager.getRecipes()) {
