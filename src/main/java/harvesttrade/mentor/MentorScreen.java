@@ -61,7 +61,7 @@ public final class MentorScreen extends AbstractContainerScreen<Mentor.Menu>{
             UiArt.text(g,Component.translatable("foodtrade.harvesttrade.accepted",quoted(index)?state.accepted():0),half+18,127,half-36,UiArt.INK);
             UiArt.text(g,Component.translatable("foodtrade.harvesttrade.payment",quoted(index)?money(state.payment()):"—"),half+18,139,half-36,UiArt.GOLD);
         }
-        var message=Component.translatable("foodtrade.harvesttrade.status."+state.status());var lines=font.split(message,half-36);for(int i=0;i<Math.min(3,lines.size());i++)g.drawString(font,lines.get(i),half+18,imageHeight-39+i*9,UiArt.MUTED,false);
+        String status=state.status();if(index>=0&&state.rows().get(index).available()==0&&status.equals("ready"))status=state.rows().get(index).untrusted()>0?"unverified":"empty";var message=Component.translatable("foodtrade.harvesttrade.status."+status);var lines=font.split(message,half-36);for(int i=0;i<Math.min(3,lines.size());i++)g.drawString(font,lines.get(i),half+18,imageHeight-39+i*9,UiArt.MUTED,false);
     }
     @Mod.EventBusSubscriber(modid="harvesttrade",value=Dist.CLIENT)public static class Updates{@SubscribeEvent public static void update(harvesttrade.economy.food.FoodTrading.Update event){var p=net.minecraft.client.Minecraft.getInstance().player;var s=event.state;if(p!=null&&p.containerMenu instanceof Mentor.Menu m&&m.containerId==s.container()&&m.token==s.token())m.foodState=s;}}
     @Mod.EventBusSubscriber(modid="harvesttrade",bus=Mod.EventBusSubscriber.Bus.MOD,value=Dist.CLIENT)public static class Setup{@SubscribeEvent public static void setup(FMLClientSetupEvent event){event.enqueueWork(()->net.minecraft.client.gui.screens.MenuScreens.register(Mentor.MENU.get(),MentorScreen::new));}}

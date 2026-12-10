@@ -616,5 +616,6 @@
   "foodtrade.harvesttrade.status.stale": "Котировка устарела. Рассчитайте заново.",
   "foodtrade.harvesttrade.status.inventory": "Инвентарь изменился. Рассчитайте заново.",
   "foodtrade.harvesttrade.status.sold": "Блюда проданы, деньги зачислены.",
-  "foodtrade.harvesttrade.status.account": "Сделка отклонена. Предметы сохранены."
+  "foodtrade.harvesttrade.status.account": "Сделка отклонена. Предметы сохранены.",
+  "foodtrade.harvesttrade.status.empty": "Нет этого блюда и качества в инвентаре."
 }

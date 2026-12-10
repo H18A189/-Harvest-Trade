@@ -616,5 +616,6 @@
   "foodtrade.harvesttrade.status.stale": "Quote expired. Request a new quote.",
   "foodtrade.harvesttrade.status.inventory": "Inventory changed. Request a new quote.",
   "foodtrade.harvesttrade.status.sold": "Food sold; wallet credited.",
-  "foodtrade.harvesttrade.status.account": "Trade rejected. Items retained."
+  "foodtrade.harvesttrade.status.account": "Trade rejected. Items retained.",
+  "foodtrade.harvesttrade.status.empty": "No matching dish and quality in inventory."
 }

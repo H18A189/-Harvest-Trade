@@ -227,3 +227,10 @@ VillageMarketData/FoodMarket, спрос/запасы/бюджеты, дейст
 Глобальный аудит71кандидата не повторялся. [Create: Better Villagers1.3.2](https://modrinth.com/mod/create-better-villagers/version/82P3Yf7d) проверен по конкретному Forge1.20.1 JAR: Create-range включает6.0.8; обязательны Stoneholm>=1.5.2 и ClothConfig через выбранную1.5.5. Переиспользуются профессии/вид/AI/POI, оплата и ограничения — существующие HT. Не нужны VillagersTradingPlus и второе экономическое ядро. [Текущий протокол и риски](TECHNICAL_TRADERS.md), [проверенные хеши](data/technical-traders-mods.json).
 
 Следующая очередь из нового задания: Wares (первый для складов/опта/приёмки), Pueblo Vivo (поселения), Bountiful/Cozy Contracts (контракты), Observant Villagers/Reputated Villagers/Village Diplomacy (репутация), штатная Create6 logistics и Additional Logistics при необходимости, VillagersPlus/ReWorked/More Villagers (альтернативные профессии). Это не новые обязательные направления и не готовые проверенные интеграции; ссылки/статусы собраны в TECHNICAL_TRADERS.md.
+
+
+## Очередь владельца от 10 декабря 2026 — без установки
+
+Кандидаты следующего формирования сборки: Fusion с подходящим ресурспаком вместо Continuity; Just Zoom вместо Zoomify; Create: Enchantment Industry; Create: Structures и альтернативы; Create: Structures Arise; Create: Escalated; Create: Vibrant Vaults; CTOV — Create: Structures; Immersive Aircraft + Man of Many Planes и Create-датапак; Create: Rustic Structures.
+
+Это очередь последующей адресной проверки Forge 1.20.1 / Create 6.0.8, прогрессии технических торговцев и регионального лута. Совместимость и одновременная установка не утверждены, новые файлы не скачивались. Wares/Pueblo/репутация/D20/контракты вне 0.2.16. Дворфы, гоблины, переводы денег и голосовой чат не входят в обязательную Beta.
