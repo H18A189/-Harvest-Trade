@@ -10,7 +10,7 @@ import net.minecraft.world.level.saveddata.SavedData;
 public final class FoodMarkets extends SavedData {
     private final Map<UUID, Entry> markets = new HashMap<>();
     private record Entry(BlockPos desk, FoodMarket market) { }
-    public static boolean publicTradingEnabled() { return false; }
+    public static boolean publicTradingEnabled() { return FoodTrading.enabled(); }
 
     public static FoodMarkets get(ServerLevel level) {
         requireThread(level);
@@ -25,6 +25,8 @@ public final class FoodMarkets extends SavedData {
                                    FoodMarket.Quality quality, int amount) {
         return resolve(level, desk).quote(product, quality, amount);
     }
+
+    public FoodMarket.State snapshot(ServerLevel level,BlockPos desk){return resolve(level,desk).snapshot();}
 
     FoodMarket.Result commitFixture(ServerLevel level, BlockPos desk, FoodMarket.Quote quote,
                                       int confirmedQuantity, FoodMarket.Account account) {
@@ -42,7 +44,7 @@ public final class FoodMarkets extends SavedData {
 
     public FoodMarket.Result commitVerified(ServerLevel level, BlockPos desk, FoodMarket.Quote quote, int confirmed, net.minecraft.server.level.ServerPlayer player) {
         requireThread(level);
-        if(player.level()!=level || !player.isAlive() || player.isSpectator() || player.distanceToSqr(desk.getX()+.5,desk.getY()+.5,desk.getZ()+.5)>64)return FoodMarket.Result.ACCOUNT_REJECTED;
+        if(player.level()!=level || !player.isAlive() || player.isSpectator() || (player.distanceToSqr(desk.getX()+.5,desk.getY()+.5,desk.getZ()+.5)>64 && !(player.containerMenu instanceof harvesttrade.mentor.Mentor.Menu menu && menu.foodAccess(player,desk))))return FoodMarket.Result.ACCOUNT_REJECTED;
         var result=resolve(level,desk).commit(quote,confirmed,new VerifiedFoodAccount(player));
         if(result==FoodMarket.Result.SOLD)setDirty();return result;
     }

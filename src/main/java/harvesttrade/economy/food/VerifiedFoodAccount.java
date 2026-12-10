@@ -5,7 +5,7 @@ import harvesttrade.currency.TestWalletCurrency;
 import java.util.*;
 import net.minecraft.server.level.ServerPlayer;
 
-/** Server-only inventory adapter for the P1 market; no public trade UI or packet is enabled. */
+/** Server-only inventory adapter shared by the P1 market and Culinarian quotations. */
 final class VerifiedFoodAccount implements FoodMarket.Account {
     private final ServerPlayer player;
     VerifiedFoodAccount(ServerPlayer player){this.player=player;}

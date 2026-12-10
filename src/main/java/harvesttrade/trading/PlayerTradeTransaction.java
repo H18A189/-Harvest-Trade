@@ -52,7 +52,10 @@ public final class PlayerTradeTransaction {
             if(fraction==null)persisted.remove(FRACTION);else persisted.put(FRACTION,fraction);
             player.getPersistentData().put(Player.PERSISTED_NBT_TAG,persisted);
         }
-        inventory.setChanged();sync(player);return success;
+        inventory.setChanged();
+        // Network notification failure must not undo the committed server outcome.
+        try{sync(player);}catch(RuntimeException failure){com.mojang.logging.LogUtils.getLogger().warn("Trade committed; inventory notification failed",failure);}
+        return success;
     }
     /** -2 addresses the player inventory directly, even while a slotless merchant menu is open. */
     public static void sync(ServerPlayer player){

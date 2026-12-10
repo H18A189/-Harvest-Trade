@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "version": "0.2.16-alpha",
+  "baseCommit": "92c8923f0efada4a520ee45b0654c03722883561",
+  "jarSha256": "db7bb79eed6682b7c9f6744feaaa7aff7327c5bebfc95f2dfa14f5ebc87b83b9",
+  "matrixArtifact": {
+    "sha256": "fdf9039f03970fb754a906a46d99d5cd12fdefbb630c18a62a35820fc72dbcb8",
+    "gameplayCommit": "8a343cf",
+    "configuration": "enabled=true only in isolated profiles",
+    "cases": 32,
+    "cycle": "PASS",
+    "restart": "PASS"
+  },
+  "changedClassesAfterMatrix": [
+    "harvesttrade/economy/food/FoodTrading.class"
+  ],
+  "changeAfterMatrix": "Only default for a new configuration file false -> true; explicit false retained",
+  "matrix": [
+    {
+      "revision": 2,
+      "payment": 21969,
+      "case": "egg_B",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 30756,
+      "case": "egg_S",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 26363,
+      "case": "egg_A",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 17575,
+      "case": "egg_C",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 13181,
+      "case": "egg_D",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 21969,
+      "case": "salad",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 32953,
+      "case": "chicken",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 39544,
+      "case": "beef",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 2,
+      "payment": 1154016,
+      "case": "batch",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 128
+    },
+    {
+      "revision": 1,
+      "payment": 1148,
+      "case": "partial",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 6
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "capacity",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "budget",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 1,
+      "payment": 11000,
+      "case": "budget_partial",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 1
+    },
+    {
+      "revision": 1,
+      "payment": 11000,
+      "case": "race",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 1
+    },
+    {
+      "revision": 1,
+      "payment": 11000,
+      "case": "replay",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 1
+    },
+    {
+      "revision": 1,
+      "payment": 11000,
+      "case": "replay_new",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 1
+    },
+    {
+      "revision": 1,
+      "payment": 0,
+      "case": "stale",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "forged_quote",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "forged_price",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "inventory",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "unmarked",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "loot",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "tampered",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "overflow",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "oldmenu",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "distance",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "death",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 2,
+      "payment": 21969,
+      "case": "replace",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 2
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "supply",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "technical",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "crop",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    },
+    {
+      "revision": 0,
+      "payment": 0,
+      "case": "disconnect",
+      "status": "PASS",
+      "realClients": 2,
+      "sold": 0
+    }
+  ],
+  "ai": {
+    "initialChefAcquiredStove": true,
+    "status": "PASS"
+  },
+  "replacement": {
+    "replacementAcquiredStove": true,
+    "status": "PASS"
+  },
+  "cycle": {
+    "furnaceFriedEggs": 8,
+    "nativeBread": 4,
+    "starterResources": "mature wheat crops, raw eggs and coal; not a full survival playthrough",
+    "manualHTPortions": 4,
+    "quality": "B",
+    "saleMicrocoins": 43813,
+    "status": "PASS",
+    "equipmentMicrocoins": 20000,
+    "equipment": "create:sail_frame",
+    "harvestedWheat": 12
+  },
+  "restart": {
+    "realClients": 2,
+    "marketAndWalletsRetained": true,
+    "status": "PASS"
+  },
+  "final": {
+    "salesAndSupply": true,
+    "freshDefaultEnabled": true,
+    "realClients": 2,
+    "status": "PASS",
+    "saleMicrocoins": 21719,
+    "savedMarketAndWalletsLoaded": true
+  },
+  "processes": {
+    "cycleAndRestart": [
+      {
+        "mode": "main",
+        "serverExit": 0,
+        "clientExit": [
+          0,
+          0
+        ],
+        "failure": false
+      },
+      {
+        "mode": "restart",
+        "serverExit": 0,
+        "clientExit": [
+          0,
+          0
+        ],
+        "failure": false
+      }
+    ],
+    "final": [
+      {
+        "mode": "final",
+        "serverExit": 0,
+        "clientExit": [
+          0,
+          0
+        ],
+        "failure": false
+      }
+    ]
+  },
+  "attempts": [
+    "Helper startup rejected JPMS split-package; fixed helper namespace only",
+    "32 cases passed; cycle fixture initially assumed wrong egg quantity; derived ingredients from active recipe, resumed only cycle on identical gameplay JAR",
+    "Restart client login disconnected before join; native reconnect in same JVM succeeded; cause not established"
+  ],
+  "limits": [
+    "Automated real clients over loopback, not human or WAN tests",
+    "Starter mature crops, eggs, fuel and rank supplied; not survival from scratch",
+    "Bread uses native matches/assemble plus exact debit; furnace ticks normally; HT ingredients use client click packets",
+    "Four pilots only, not all 442; no hard-crash durability claim; owner worlds not opened",
+    "Unchanged 1110 loot, 15 P6 and full technical matrix not repeated"
+  ],
+  "artifactVerification": {
+    "productionClassCount": 174,
+    "matchesDiagnosticCompilation": true,
+    "identicalFinalJarCopies": 6,
+    "cleanLauncherPreparedNotSeparatelyRun": true,
+    "finalBuild": "PASS in35s",
+    "networkStall": "ForgeGradle EnvironmentChecks.testServerConnection; bounded15000ms timeouts on retry; TLS checks not disabled"
+  },
+  "publication": {
+    "draftPR": "https://github.com/H18A189/-Harvest-Trade/pull/6",
+    "base": "feature/technical-traders-20261207",
+    "gameplaySourcesCommit": "46b4974e2c9f238d9384731733d3a0bc6f2c9d03",
+    "mainChanged": false,
+    "releasePublished": false
+  }
+}
