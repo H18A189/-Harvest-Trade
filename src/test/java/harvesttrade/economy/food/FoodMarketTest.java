@@ -64,7 +64,7 @@ public final class FoodMarketTest {
         try { MicroMoney.credit(Long.MAX_VALUE, 9999, 1); } catch (ArithmeticException expected) { rejected = true; }
         check(rejected, "wallet overflow");
         persistence();
-        check(!FoodMarkets.publicTradingEnabled(), "public food trade enabled");
+        check(!FoodMarkets.publicTradingEnabled(), "food trading must remain closed until server configuration is loaded");
         System.out.println("FOOD_P1 PASS checks=" + checks);
     }
 

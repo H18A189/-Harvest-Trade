@@ -23,7 +23,7 @@ public final class FoodTrading {
         try {
             var file=FMLPaths.CONFIGDIR.get().resolve("harvesttrade-food-trading.json");
             var gson=new GsonBuilder().setPrettyPrinting().create();
-            if(!Files.exists(file)) Files.writeString(file,gson.toJson(new Config(1,false)));
+            if(!Files.exists(file)) Files.writeString(file,gson.toJson(new Config(1,true)));
             config=gson.fromJson(Files.readString(file),Config.class);
             if(config==null || config.schema()!=1) throw new IllegalArgumentException("Unsupported food trading config");
         } catch(Exception failure) { throw new IllegalStateException("Fix harvesttrade-food-trading.json",failure); }

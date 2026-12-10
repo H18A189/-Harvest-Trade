@@ -34,7 +34,7 @@ chef_mentor принимает старый mentor POI и mentor_stove на вс
 
 PlayerTradeTransaction строит план по всем 36 слотам: совместимые неполные стаки, затем пустые. Полная вместимость, снимок инвентаря и баланс проверяются до оплаты. Ошибка/исключение откатывает предметы и деньги; оплаченный остаток не выбрасывается. ClientboundContainerSetSlotPacket(-2, ...) синхронизирует основной инвентарь при полном хотбаре. Повторный sequence/token не выполняет действие снова.
 
-Продажа сырья ограничена единицей/одним фактическим стаком, наличием игрока и ёмкостью рынка. P1 использует revision-based quote: принятая котировка одноразовая, устаревшая отклоняется. Публичный food-транзакционный путь пока не включён.
+Продажа сырья ограничена единицей/одним фактическим стаком, наличием игрока и ёмкостью рынка. P1 использует revision-based quote: принятая котировка одноразовая, устаревшая отклоняется. Публичный food-транзакционный путь включён для четырёх подтверждённых пилотов в0.2.16; протокол FoodTrading описан ниже.
 
 ## Сохранение и миграции
 
@@ -85,3 +85,7 @@ docs/encyclopedia_catalog.json — компактный schema4, не игров
 `TraderAdapters` читает server JSON с external profession/workstation/Offer/ограничениями. `Mentor.Menu` и `PlayerTradeTransaction` остаются единственным покупочным путём:36слотов, серверный snapshot каталога, token/sequence/профессия/рабочее место/жизнь/дистанция, полный план до debit и rollback. Для адаптера фиксируется Binding(UUID деревни,официальные весы); `marketNear` только читает сохранённые рынки. Нет новых NPC/block RegistryID и отдельного экономического SavedData.
 
 `ExternalTraderMixin` скрывает offers у подключённых server Villager, но возвращает исходные Offers в сериализованный NBT; обычные NPC не затронуты.0.2.15 использует проверенный runtime selector `m_7380_` записи, не `m_7378_` чтения. Дополнительные ограничения8товаров поступают в P3 только при доступном профиле/товаре. Без CBV нет прямых ссылок на его классы, дополнительных ограничений и ложных рынков. [Игровая матрица](TECHNICAL_TRADERS.md).
+
+## FoodTrading /0.2.16
+
+Mentor.Menu сохранён: supplies используют общий authorize/token/sequence; Culinarian имеет серверную FoodTrading.Session. Request/Confirm/State зарегистрированы в Mentor.CHANNEL (protocol2), server-owned quote хранит snapshot36/revision/quality/accepted/payment/expiry, removed инвалидирует pending. Client получает представление и просит расчёт/подтверждает сумму. FoodMarkets/VerifiedFoodAccount/PlayerTradeTransaction проводят изменение на серверном потоке; SavedData schema1 и FoodProvenance не изменены. Market binding — существующий village UUID/официальные весы, не NPC. Дополнительные печки не создают рынки. Конфиг читается при старте. Непрерывная crash-safe запись нескольких vanilla файлов не заявляется.
