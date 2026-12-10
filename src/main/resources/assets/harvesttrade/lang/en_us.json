@@ -617,5 +617,19 @@
   "foodtrade.harvesttrade.status.inventory": "Inventory changed. Request a new quote.",
   "foodtrade.harvesttrade.status.sold": "Food sold; wallet credited.",
   "foodtrade.harvesttrade.status.account": "Trade rejected. Items retained.",
-  "foodtrade.harvesttrade.status.empty": "No matching dish and quality in inventory."
+  "foodtrade.harvesttrade.status.empty": "No matching dish and quality in inventory.",
+  "warehouse.harvesttrade.agreement": "Harvest & Trade warehouse",
+  "warehouse.harvesttrade.owner": "This warehouse belongs to another player. Its payee is server-owned.",
+  "warehouse.harvesttrade.bound": "Warehouse linked to HT market. Load goods, then Shift-use empty-handed or press Delivery to request a quote.",
+  "warehouse.harvesttrade.empty_agreement": "Binding needs an empty agreement slot and paper in your main hand.",
+  "warehouse.harvesttrade.no_market": "No loaded official HT market nearby.",
+  "warehouse.harvesttrade.owner_or_market": "Invalid agreement, owner, table or village market.",
+  "warehouse.harvesttrade.empty": "Warehouse input slots are empty.",
+  "warehouse.harvesttrade.origin": "The first product is unsupported or unverified. Goods retained.",
+  "warehouse.harvesttrade.full": "No demand, budget or market space. Goods retained.",
+  "warehouse.harvesttrade.quote": "HT · %s · quality %s · requested %s, accepted %s · payment %s coins.",
+  "warehouse.harvesttrade.confirm": "[Accept %s for %s]",
+  "warehouse.harvesttrade.confirm_hint": "Open chat and click to confirm. Single-use quote; expires after 30 seconds.",
+  "warehouse.harvesttrade.stale": "Invalid quote or goods/market changed. Items and money retained; request a fresh quote.",
+  "warehouse.harvesttrade.sold": "Accepted %s; credited %s coins to the HT wallet."
 }

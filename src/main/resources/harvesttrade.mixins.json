@@ -18,7 +18,9 @@
     "SkilletMixin",
     "PotRemovalMixin",
     "LootFillMixin",
-    "ExternalTraderMixin"
+    "ExternalTraderMixin",
+    "WaresTableMixin",
+    "WaresMenuMixin"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -617,5 +617,19 @@
   "foodtrade.harvesttrade.status.inventory": "Инвентарь изменился. Рассчитайте заново.",
   "foodtrade.harvesttrade.status.sold": "Блюда проданы, деньги зачислены.",
   "foodtrade.harvesttrade.status.account": "Сделка отклонена. Предметы сохранены.",
-  "foodtrade.harvesttrade.status.empty": "Нет этого блюда и качества в инвентаре."
+  "foodtrade.harvesttrade.status.empty": "Нет этого блюда и качества в инвентаре.",
+  "warehouse.harvesttrade.agreement": "Торговый склад Harvest & Trade",
+  "warehouse.harvesttrade.owner": "Это чужой склад. Владелец и получатель оплаты закреплены сервером.",
+  "warehouse.harvesttrade.bound": "Склад привязан к рынку HT. Загрузите товар, затем Shift+ПКМ пустой рукой или кнопка доставки — котировка.",
+  "warehouse.harvesttrade.empty_agreement": "Для привязки нужен пустой слот договора и бумага в основной руке.",
+  "warehouse.harvesttrade.no_market": "Рядом нет загруженного официального рынка HT.",
+  "warehouse.harvesttrade.owner_or_market": "Недействительный договор, владелец, рабочий стол или рынок.",
+  "warehouse.harvesttrade.empty": "Входные ячейки склада пусты.",
+  "warehouse.harvesttrade.origin": "Первый товар не поддерживается или его происхождение не подтверждено. Товар сохранён.",
+  "warehouse.harvesttrade.full": "Нет спроса, бюджета или свободной ёмкости рынка. Товар сохранён.",
+  "warehouse.harvesttrade.quote": "HT · %s · качество %s · заявлено %s, принято %s · оплата %s мон.",
+  "warehouse.harvesttrade.confirm": "[Принять %s за %s]",
+  "warehouse.harvesttrade.confirm_hint": "Откройте чат и нажмите подтверждение. Котировка одноразовая, срок 30 секунд.",
+  "warehouse.harvesttrade.stale": "Котировка недействительна или товар/рынок изменился. Предметы и деньги сохранены; запросите новую цену.",
+  "warehouse.harvesttrade.sold": "Принято %s; зачислено %s монет в кошелёк HT."
 }

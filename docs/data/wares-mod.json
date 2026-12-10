@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "version": "0.2.17-alpha",
+  "baseline": "culinarian 29 third-party JAR unchanged",
+  "added": {
+    "modId": "wares",
+    "version": "1.2.10",
+    "file": "wares-1.20.1-1.2.10.jar",
+    "url": "https://cdn.modrinth.com/data/Jz71ddli/versions/WHCeHSSI/wares-1.20.1-1.2.10.jar",
+    "sha512": "69896625d1a7d19bfb3c4258f2795909a42a835abc99ce22090a197dff3225077d5eb0c80ddbbe4ce87d930a1e657755b016e97f5f3194f072dbb5a945b048d4",
+    "sha256": "c7d5a09392a7c19f17925ec0de3abb2e524860294fdd106238341eefa74e7050",
+    "gameVersions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "modrinthVersion": "WHCeHSSI",
+    "curseForgeFile": "7404731",
+    "mandatoryExternalDependencies": [],
+    "license": "MIT",
+    "sourceCommit": "875e7465a7bfd5d9e08a6e72866fcc4997766bd1"
+  },
+  "redistribution": "No third-party JARs committed; own adapter only"
+}

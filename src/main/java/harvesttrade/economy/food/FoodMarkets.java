@@ -28,6 +28,9 @@ public final class FoodMarkets extends SavedData {
 
     public FoodMarket.State snapshot(ServerLevel level,BlockPos desk){return resolve(level,desk).snapshot();}
 
+    /** Trusted server accounts, including verified physical deliveries. Callers authorize ownership and origin. */
+    public FoodMarket.Result commitDelivery(ServerLevel level,BlockPos desk,FoodMarket.Quote quote,int confirmed,FoodMarket.Account account){requireThread(level);var result=resolve(level,desk).commit(quote,confirmed,account);if(result==FoodMarket.Result.SOLD)setDirty();return result;}
+
     FoodMarket.Result commitFixture(ServerLevel level, BlockPos desk, FoodMarket.Quote quote,
                                       int confirmedQuantity, FoodMarket.Account account) {
         FoodMarket.Result result = resolve(level, desk).commit(quote, confirmedQuantity, account);
