@@ -50,7 +50,7 @@ public final class Mentor {
     public static final RegistryObject<PoiType> STOVE_POI=POIS.register("mentor_stove", () -> new PoiType(stoveStates(),1,1));
     public static final RegistryObject<VillagerProfession> JOB=JOBS.register("chef_mentor", () -> new VillagerProfession("chef_mentor", Mentor::isMentorPoi, Mentor::isMentorPoi, com.google.common.collect.ImmutableSet.of(),com.google.common.collect.ImmutableSet.of(),SoundEvents.VILLAGER_WORK_LIBRARIAN));
     public static final RegistryObject<MenuType<Menu>> MENU=MENUS.register("mentor", () -> IForgeMenuType.create(Menu::new));
-    public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(new ResourceLocation("harvesttrade","mentor"), () -> "1", "1"::equals,"1"::equals);
+    public static final SimpleChannel CHANNEL=NetworkRegistry.newSimpleChannel(new ResourceLocation("harvesttrade","mentor"), () -> "2", "2"::equals,"2"::equals);
     public record Offer(String id, String title, String description, List<String> recipes, long microcoins, String icon, String tab, int quantity) {
         public Offer(String id,String title,String description,List<String> recipes,long microcoins,String icon,String tab) {
             this(id,title,description,recipes,microcoins,icon,tab,1);
@@ -68,6 +68,7 @@ public final class Mentor {
 
     public static void register(net.minecraftforge.eventbus.api.IEventBus bus) {
         BLOCKS.register(bus);ITEMS.register(bus);POIS.register(bus);JOBS.register(bus);MENUS.register(bus);
+        harvesttrade.economy.food.FoodTrading.register();
         CHANNEL.registerMessage(0, Buy.class, Buy::write, Buy::read, (packet, context) -> {
             var ctx=context.get();
             if(ctx.getDirection()!=NetworkDirection.PLAY_TO_SERVER) {ctx.setPacketHandled(true);return;}
@@ -77,6 +78,7 @@ public final class Mentor {
     }
 
     @SubscribeEvent public static void start(ServerAboutToStartEvent event) {
+        harvesttrade.economy.food.FoodTrading.load();
         Path file=FMLPaths.CONFIGDIR.get().resolve("harvesttrade-mentor.json");
         try {
             Gson gson=new GsonBuilder().setPrettyPrinting().create();
@@ -148,7 +150,7 @@ public final class Mentor {
             List<Offer> visible=(profile==null?offers:profile.offers()).stream().filter(row -> row.tab().equals("supplies") && available(player,row)).toList();
             long token=player.getRandom().nextLong();
             NetworkHooks.openScreen(player,new SimpleMenuProvider((id,inv,p) -> new Menu(id,inv,villager,token,visible),profile==null?Component.translatable("menu.harvesttrade.mentor"):villager.getDisplayName()),buf -> {
-                buf.writeLong(token); buf.writeUtf(new Gson().toJson(visible),100000);
+                buf.writeLong(token); buf.writeUtf(new Gson().toJson(visible),100000);buf.writeBoolean(profile==null);
             });
         } else if(event.getEntity() instanceof ServerPlayer player && TraderAdapters.profile(villager)!=null)player.displayClientMessage(Component.translatable("trader.harvesttrade.no_market"),true);
         event.setCanceled(true);event.setCancellationResult(InteractionResult.sidedSuccess(event.getLevel().isClientSide));
@@ -198,11 +200,15 @@ public final class Mentor {
         private final VillagerProfession profession;
         private final TraderAdapters.Binding binding;
         public int nextSequence;
+        public final boolean culinarian;
+        public final harvesttrade.economy.food.FoodTrading.Session food;
+        public harvesttrade.economy.food.FoodTrading.State foodState;
         private int expected;
         private final ContainerData data;
-        public Menu(int id,Inventory inventory,FriendlyByteBuf buf){this(id,inventory,null,buf.readLong(),Arrays.asList(new Gson().fromJson(buf.readUtf(100000),Offer[].class)));}
-        Menu(int id,Inventory inventory,Villager villager,long token){this(id,inventory,villager,token,offers);}
-        private Menu(int id,Inventory inventory,Villager villager,long token,List<Offer> rows){super(MENU.get(),id);this.rows=List.copyOf(rows);this.token=token;this.owner=inventory.player;this.villager=villager;this.profession=villager==null?null:villager.getVillagerData().getProfession();this.binding=villager!=null&&TraderAdapters.profile(villager)!=null?TraderAdapters.binding((net.minecraft.server.level.ServerLevel)inventory.player.level(),villager):null;data=new SimpleContainerData(6+rows.size());addDataSlots(data);}
+        public Menu(int id,Inventory inventory,FriendlyByteBuf buf){this(id,inventory,null,buf.readLong(),Arrays.asList(new Gson().fromJson(buf.readUtf(100000),Offer[].class)),buf.readBoolean());}
+        Menu(int id,Inventory inventory,Villager villager,long token){this(id,inventory,villager,token,offers,true);}
+        private Menu(int id,Inventory inventory,Villager villager,long token,List<Offer> rows){this(id,inventory,villager,token,rows,villager.getVillagerData().getProfession()==JOB.get());}
+        private Menu(int id,Inventory inventory,Villager villager,long token,List<Offer> rows,boolean culinarian){super(MENU.get(),id);this.rows=List.copyOf(rows);this.token=token;this.owner=inventory.player;this.villager=villager;this.profession=villager==null?null:villager.getVillagerData().getProfession();this.culinarian=culinarian;this.binding=villager!=null?TraderAdapters.binding((net.minecraft.server.level.ServerLevel)inventory.player.level(),villager):null;data=new SimpleContainerData(6+rows.size());addDataSlots(data);this.food=culinarian&&inventory.player instanceof ServerPlayer server?new harvesttrade.economy.food.FoodTrading.Session(this,server):null;}
         @Override public boolean stillValid(Player player){
             if(player!=owner)return false;
             if(player.level().isClientSide)return true;
@@ -210,18 +216,24 @@ public final class Mentor {
                     && (binding==null || binding.equals(TraderAdapters.binding(server.serverLevel(),villager)));
         }
         @Override public ItemStack quickMoveStack(Player player,int slot){return ItemStack.EMPTY;}
+        public BlockPos foodDesk(){return binding==null?null:binding.market();}
+        public boolean foodAccess(ServerPlayer player,BlockPos desk){return culinarian && desk!=null && binding!=null && desk.equals(binding.market()) && player.containerMenu==this && !player.hasDisconnected() && stillValid(player);}
+        public boolean authorize(ServerPlayer player,int container,long requestToken,int sequence){
+            if(!player.server.isSameThread())throw new IllegalStateException("Trade requires server thread");
+            if(player.containerMenu!=this||player.hasDisconnected()||expected==Integer.MAX_VALUE||!MentorRules.sessionMatches(containerId,token,expected,container,requestToken,sequence,stillValid(player)))return false;expected++;return true;
+        }
+        @Override public void removed(Player player){if(food!=null)food.close();super.removed(player);}
         public int status(){return data.get(5);}
         public int rowStatus(int index){return data.get(6+index);}
         public String balance(){long coins=0;for(int part=0;part<4;part++) coins|=(data.get(part)&65535L)<<(part*16);return coins+String.format(java.util.Locale.ROOT,".%04d",data.get(4)&65535);}
         @Override public void broadcastChanges(){
             if(owner instanceof ServerPlayer player){var persisted=player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG);long balance=persisted.getLong("harvesttrade_test_wallet");for(int part=0;part<4;part++)data.set(part,(short)(balance>>>(part*16)));data.set(4,persisted.getInt("harvesttrade_wallet_remainder"));
                 for(int index=0;index<rows.size();index++){var row=rows.get(index);data.set(6+index,!available(player,row)?0:row.tab().equals("supplies")?1:row.recipes().stream().allMatch(id -> knows(persisted,id))?2:1);}}
-            super.broadcastChanges();
+            super.broadcastChanges();if(food!=null)food.refresh(false);
         }
         void buy(ServerPlayer player,Buy packet){
             if(!player.server.isSameThread())throw new IllegalStateException("Purchases require server thread");
-            if(player.containerMenu!=this || player.hasDisconnected() || !MentorRules.sessionMatches(containerId,token,expected,packet.container(),packet.token(),packet.sequence(),stillValid(player)))return;
-            if(expected==Integer.MAX_VALUE)return;expected++;
+            if(!authorize(player,packet.container(),packet.token(),packet.sequence()))return;
             if(packet.row()<0 || packet.row()>=rows.size()){data.set(5,4);broadcastChanges();return;}
             var row=rows.get(packet.row());
             if(!row.tab().equals("supplies") || row.microcoins()==0 || !available(player,row)){data.set(5,4);broadcastChanges();return;}
