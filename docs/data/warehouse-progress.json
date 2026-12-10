@@ -1,0 +1,168 @@
+{
+  "cases": [
+    {
+      "sold": 16,
+      "paymentMicrocoins": 480000,
+      "case": "wheat",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 800000,
+      "case": "carrot",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 480000,
+      "case": "potato",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 206704,
+      "case": "egg",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 206704,
+      "case": "salad",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 310052,
+      "case": "chicken",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 372064,
+      "case": "beef",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 2,
+      "paymentMicrocoins": 20000,
+      "case": "partial_raw",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 2,
+      "paymentMicrocoins": 197,
+      "case": "partial_food",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "budget",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "full_food",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "full_raw",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "worldloot",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "unmarked",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "tamper",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "forged_doc",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "copied",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "foreign",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 480000,
+      "case": "replay",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 0,
+      "paymentMicrocoins": 0,
+      "case": "changed",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 480000,
+      "case": "native_owner",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 16,
+      "paymentMicrocoins": 480000,
+      "case": "owner_B",
+      "realClients": 2,
+      "status": "PASS"
+    },
+    {
+      "sold": 1,
+      "paymentMicrocoins": 13200,
+      "case": "concurrent_food",
+      "realClients": 2,
+      "status": "PASS"
+    }
+  ],
+  "status": "IN_PROGRESS",
+  "retainedCases": 23,
+  "scope": "Two real clients; unchanged production classes. Later scenarios and automation still pending."
+}
