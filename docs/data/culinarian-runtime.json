@@ -359,5 +359,12 @@
     "cleanLauncherPreparedNotSeparatelyRun": true,
     "finalBuild": "PASS in35s",
     "networkStall": "ForgeGradle EnvironmentChecks.testServerConnection; bounded15000ms timeouts on retry; TLS checks not disabled"
+  },
+  "publication": {
+    "draftPR": "https://github.com/H18A189/-Harvest-Trade/pull/6",
+    "base": "feature/technical-traders-20261207",
+    "gameplaySourcesCommit": "46b4974e2c9f238d9384731733d3a0bc6f2c9d03",
+    "mainChanged": false,
+    "releasePublished": false
   }
 }
